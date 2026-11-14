@@ -9,6 +9,8 @@ LIBROS = {
       resumen="Gregor Samsa amanece convertido en un insecto monstruoso. Test de lectura para el examen."),
   "len-lectura-quiroga": dict(titulo="Cuentos de amor de locura y de muerte", autor="Horacio Quiroga", anio="1917",
       resumen="El almohadón de plumas, A la deriva, La gallina degollada y el resto del libro. Test de lectura."),
+  "len-lectura-adversario": dict(titulo="El adversario", autor="Emmanuel Carrère", anio="2000",
+      resumen="Jean-Claude Romand y dieciocho años de mentira. Resumen del libro y test de lectura."),
 }
 def validar(id, pregs):
     ids, enun = set(), set()
@@ -24,6 +26,8 @@ def montar(id):
     validar(id, pregs)
     datos = json.dumps(dict(id=id, titulo=m["titulo"], autor=m["autor"], preguntas=pregs), ensure_ascii=False, separators=(",",":")).replace("</", "<\\/")
     t = html.escape(m["titulo"])
+    rf = RAIZ/"libros-fuente"/f"{id}.resumen.html"
+    res = f'<details class="caja idea resumen-libro" open><summary><b>Resumen del libro</b> (pliégalo para ir a las preguntas)</summary>\n{rf.read_text(encoding="utf-8")}\n</details>\n  <h2>Test</h2>' if rf.exists() else ""
     pag = f'''<!DOCTYPE html>
 <html lang="es">
 <head>
@@ -45,6 +49,7 @@ def montar(id):
   <span class="etiqueta">Lengua y Literatura · lectura · {m["anio"]}</span>
   <h1>{t}</h1>
   <p class="mini">{html.escape(m["autor"])} · {len(pregs)} preguntas tipo test. Respondes y la página te dice al momento si estás en lo cierto o cuál era la respuesta y por qué.</p>
+  {res}
   <div id="quiz"></div>
 </main>
 <script>window.LIBRO = {datos};</script>

@@ -181,6 +181,8 @@ const CURRICULO = {
       saber:"Lectura de obras completas y comentario de textos literarios.",
       entra:["Autor y contexto","Los cuentos del libro","Temas: amor, locura y muerte","El cuento como género"],
       generadores:[] },
+    { id:"len-lectura-adversario", trimestre:2, bloque:"Literatura", titulo:"Lectura: El adversario (Carrère)",
+      saber:"Lectura guiada de una novela de no ficción.", entra:["Argumento","Personajes","Temas","Narrador y estructura"], generadores:[] },
   ],
 
   /* ══════════════ INGLÉS (4º ESO, nivel B2+) ══════════════ */
