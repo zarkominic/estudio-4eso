@@ -27,7 +27,7 @@ def montar(id):
     datos = json.dumps(dict(id=id, titulo=m["titulo"], autor=m["autor"], preguntas=pregs), ensure_ascii=False, separators=(",",":")).replace("</", "<\\/")
     t = html.escape(m["titulo"])
     rf = RAIZ/"libros-fuente"/f"{id}.resumen.html"
-    res = f'<details class="caja idea resumen-libro" open><summary><b>Resumen del libro</b> (pliégalo para ir a las preguntas)</summary>\n{rf.read_text(encoding="utf-8")}\n</details>\n  <h2>Test</h2>' if rf.exists() else ""
+    res = f'<details class="caja idea resumen-libro" open><summary><b>Resumen del libro</b></summary>\n{rf.read_text(encoding="utf-8")}\n</details>\n  <h2>Test</h2>' if rf.exists() else ""
     pag = f'''<!DOCTYPE html>
 <html lang="es">
 <head>

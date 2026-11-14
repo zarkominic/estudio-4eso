@@ -87,7 +87,7 @@ const TEMAS = [
     estado:"listo" },
   { id:"len-lectura-adversario", asignatura:"Lengua y Literatura", titulo:"Lectura: El adversario (Carrère)",
     resumen:"Resumen del libro y 150 preguntas de test: Romand, la mentira de dieciocho años, el juicio y cómo lo cuenta Carrère.",
-    estado:"en camino" },
+    estado:"listo" },
   { id:"mat-b-ecuaciones", asignatura:"Matemáticas", titulo:"Ecuaciones de segundo grado y otras",
     resumen:"La fórmula y el discriminante, incompletas sin fórmula, bicuadradas, con radicales, con fracciones y problemas.",
     estado:"listo" },
