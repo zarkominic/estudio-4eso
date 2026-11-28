@@ -74,14 +74,14 @@ function startSim(i){const root=document.getElementById('simroot');if(!root)retu
  if(typeof THREE==='undefined'){root.innerHTML='<p class="muted">No se pudo cargar la librería 3D. Comprueba la conexión.</p>';return}
  SIM=SIMS[i](root);const w=root.querySelector('.simwrap');const f=document.createElement('div');f.className='box';f.innerHTML='<b>Fórmulas y símbolos</b><br>'+FORMS[i];w.after(f)}
 const FORMS=[
-'<b>Δx</b> (se lee «incremento de x») es el <b>desplazamiento</b>: la flecha verde, en línea recta del punto de salida al de llegada. <span class="f">Δx = x − x₀</span><br>La <b>distancia recorrida</b> (amarillo) es lo que mide el camino. Solo coinciden si el movimiento es en línea recta y sin dar la vuelta.',
-'<span class="f">x = x₀ + v·t</span><br>Coche azul: x = v·t (sale de 0 m). Coche rojo: x = 200 − v·t (sale de 200 m y va hacia atrás, por eso resta).<br>Se cruzan cuando <span class="f">x_azul = x_rojo</span>, es decir t = 200 / (v_azul + v_rojo).',
-'<span class="f">x = x₀ + v₀·t + ½·a·t²</span> &nbsp; <span class="f">v = v₀ + a·t</span><br><b>v</b> = velocidad (flecha verde), <b>a</b> = aceleración (flecha naranja). Si a y v apuntan en sentidos opuestos, el coche frena.',
-'<span class="f">y = y₀ + v₀·t − ½·g·t²</span> &nbsp; <span class="f">v = v₀ − g·t</span> &nbsp; g = 9,8 m/s²<br>Altura máxima cuando <b>v = 0</b>: t = v₀/g. La flecha <b>g</b> nunca cambia: la aceleración es siempre −9,8 m/s², también arriba.',
-'<span class="f">ω = rpm · 2π/60</span> &nbsp; <span class="f">f = 1/T</span> &nbsp; <span class="f">v = ω·r</span> &nbsp; <span class="f">aₙ = v²/r = ω²·r</span><br><b>ω</b> = velocidad angular (rad/s), <b>v</b> = velocidad lineal (tangente, verde), <b>aₙ</b> = aceleración normal (hacia el centro, roja). La tangencial aₜ = 0.',
-'<span class="f">P = m·g</span> &nbsp; <span class="f">Px = P·sin α</span> &nbsp; <span class="f">Py = P·cos α</span> &nbsp; <span class="f">N = Py</span> &nbsp; <span class="f">Fr = μ·N</span><br><span class="f">a = (Px − Fr) / m</span>. <b>P</b> peso, <b>N</b> normal, <b>Fr</b> rozamiento, <b>α</b> ángulo del plano, <b>μ</b> coeficiente de rozamiento.',
-'<span class="f">Fe = k·Δx</span> (ley de Hooke) &nbsp; <span class="f">P = m·g</span><br>En equilibrio <span class="f">k·Δx = m·g</span>, así que Δx = m·g/k. <b>Δx</b> es lo que se estira el muelle (desde la línea amarilla), <b>k</b> la constante del muelle (N/m), <b>Fe</b> la fuerza elástica.',
-'<span class="f">Ec = ½·m·v²</span> &nbsp; <span class="f">Ep = m·g·h</span> &nbsp; <span class="f">Em = Ec + Ep</span><br>Sin rozamiento Em se conserva y la bola vuelve a la misma altura. Con rozamiento: <span class="f">W_roz = Em_final − Em_inicial</span>, y esa energía se convierte en calor.'
+'<b>Δx</b> (se lee «incremento de x») es el <b>desplazamiento (displacement)</b>: la flecha verde, en línea recta del punto de salida al de llegada. <span class="f">Δx = x − x₀</span><br>La <b>distancia recorrida</b> (distance travelled, amarillo) va sobre la <b>trayectoria (path)</b>. Esa distancia es lo que mide el camino. Solo coinciden si el movimiento es en línea recta y sin dar la vuelta.',
+'<span class="f">x = x₀ + v·t</span><br>Coche azul: x = v·t (sale de 0 m). Coche rojo: x = 200 − v·t (sale de 200 m y va hacia atrás, por eso resta).<br>Se cruzan (they meet) cuando <span class="f">x_azul = x_rojo</span>, es decir t = 200 / (v_azul + v_rojo).',
+'<span class="f">x = x₀ + v₀·t + ½·a·t²</span> &nbsp; <span class="f">v = v₀ + a·t</span><br><b>v</b> = velocidad (velocity, flecha verde), <b>a</b> = aceleración (acceleration, flecha naranja). Si a y v apuntan en sentidos opuestos, el coche frena.',
+'<span class="f">y = y₀ + v₀·t − ½·g·t²</span> &nbsp; <span class="f">v = v₀ − g·t</span> &nbsp; g = 9,8 m/s²<br>Altura máxima (maximum height) cuando <b>v = 0</b>: t = v₀/g. La flecha <b>g</b> nunca cambia: la aceleración es siempre −9,8 m/s², también arriba.',
+'<span class="f">ω = rpm · 2π/60</span> &nbsp; <span class="f">f = 1/T</span> &nbsp; <span class="f">v = ω·r</span> &nbsp; <span class="f">aₙ = v²/r = ω²·r</span><br><b>ω</b> = velocidad angular (angular velocity, rad/s), <b>v</b> = velocidad lineal (linear velocity, tangente, verde), <b>aₙ</b> = aceleración normal (normal acceleration, hacia el centro, roja). La tangencial (tangential) aₜ = 0. <b>T</b> periodo (period), <b>f</b> frecuencia (frequency).',
+'<span class="f">P = m·g</span> &nbsp; <span class="f">Px = P·sin α</span> &nbsp; <span class="f">Py = P·cos α</span> &nbsp; <span class="f">N = Py</span> &nbsp; <span class="f">Fr = μ·N</span><br><span class="f">a = (Px − Fr) / m</span>. <b>P</b> peso (weight), <b>N</b> normal (normal force), <b>Fr</b> rozamiento (friction), <b>α</b> ángulo del plano (slope), <b>μ</b> coeficiente de rozamiento (friction coefficient).',
+'<span class="f">Fe = k·Δx</span> (ley de Hooke, Hooke's law) &nbsp; <span class="f">P = m·g</span><br>En equilibrio <span class="f">k·Δx = m·g</span>, así que Δx = m·g/k. <b>Δx</b> es lo que se estira el muelle (desde la línea amarilla), <b>k</b> la constante del muelle (spring constant, N/m), <b>Fe</b> la fuerza elástica (elastic force).',
+'<span class="f">Ec = ½·m·v²</span> &nbsp; <span class="f">Ep = m·g·h</span> &nbsp; <span class="f">Em = Ec + Ep</span><br>Ec cinética (kinetic), Ep potencial (potential), Em mecánica (mechanical). Sin rozamiento (friction) Em se conserva y la bola vuelve a la misma altura. Con rozamiento: <span class="f">W_roz = Em_final − Em_inicial</span>, y esa energía se convierte en calor (heat).'
 ];
 
 /* ---------- utilidades ---------- */
@@ -166,7 +166,7 @@ root=>{const q=ui(root,shell('si la bola da la vuelta entera y vuelve al punto d
   if(doneTube){S.scene.remove(doneTube);doneTube.geometry.dispose()}
   if(u>0.005){const pts=curve.getPoints(200).slice(0,Math.max(2,Math.round(200*u)+1));doneTube=new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts),120,0.16,8),doneMat);doneTube.position.y=0.1;S.scene.add(doneTube)}
   const d=new THREE.Vector3(p.x-p0.x,0,p.z-p0.z);disp.set(new THREE.Vector3(p0.x,0.6,p0.z),d);
-  q('hud').innerHTML=`Distancia recorrida (amarillo): <b>${fmt(full*u,1)} m</b><br>Desplazamiento Δx (verde): <b>${fmt(d.length(),1)} m</b>`}
+  q('hud').innerHTML=`Distancia recorrida (distance): <b>${fmt(full*u,1)} m</b><br>Desplazamiento Δx (displacement): <b>${fmt(d.length(),1)} m</b>`}
  let run=false,U=0;const pr=playReset(q,r=>run=r,()=>{U=0;q('sp').value=0;q('spv').textContent='0';upd()});
  bindSliders(q,['sp'],upd);q('ty').onchange=build;build();
  q('sp').addEventListener('input',()=>U=+q('sp').value);S.onStep(dt=>{if(!pr.run)return;U+=dt*14;if(U>=100){U=100;pr.stop()}q('sp').value=U;q('spv').textContent=fmt(U,0);upd()});return S},
@@ -185,7 +185,7 @@ root=>{const q=ui(root,shell('si los dos coches van a la misma velocidad, ¿dón
  function upd(){const {va,vb,tm,xm}=info();const xa=Math.min(va*t,D),xb=Math.max(D-vb*t,0);
   A.position.x=-D*sc/2+xa*sc;B.position.x=-D*sc/2+xb*sc;A.wheels.concat(B.wheels).forEach(w=>w.rotation.y=-t*6);
   flag.visible=t>=tm;flag.position.set(-D*sc/2+xm*sc,0.7,0);
-  q('hud').innerHTML=`t = ${fmt(t,1)} s<br>x azul = ${fmt(xa,1)} m<br>x rojo = ${fmt(xb,1)} m${t>=tm?`<br><b>¡Se cruzan! t = ${fmt(tm,2)} s, x = ${fmt(xm,1)} m</b>`:''}`;
+  q('hud').innerHTML=`t = ${fmt(t,1)} s<br>x azul = ${fmt(xa,1)} m<br>x rojo = ${fmt(xb,1)} m${t>=tm?`<br><b>¡Se cruzan (they meet)! t = ${fmt(tm,2)} s, x = ${fmt(xm,1)} m</b>`:''}`;
   const T2=Math.max(tm*1.4,5),N=60;graph(q('g'),{xmax:T2,ymin:0,ymax:D,xl:'t (s)',yl:'x (m)',
    series:[{color:'#4ea1ff',pts:[...Array(N+1)].map((_,k)=>{const s=T2*k/N;return[s,Math.min(va*s,D)]}).filter(p=>p[0]<=t)},{color:'#ff5a5a',pts:[...Array(N+1)].map((_,k)=>{const s=T2*k/N;return[s,Math.max(D-vb*s,0)]}).filter(p=>p[0]<=t)}],
    marks:t>=tm?[{x:tm,y:xm,color:'#ffd24a',t:`encuentro (${fmt(tm,1)} s, ${fmt(xm,0)} m)`}]:[]})}
@@ -195,7 +195,7 @@ root=>{const q=ui(root,shell('si los dos coches van a la misma velocidad, ¿dón
 /* 3. MRUA */
 root=>{const q=ui(root,shell('si la aceleración es negativa y la velocidad inicial positiva, ¿qué le pasa al coche? ¿Qué forma tendrá la gráfica v–t?',
  slider('v0','Velocidad inicial v₀',0,25,1,5,'m/s')+slider('ac','Aceleración a',-4,4,0.5,2,'m/s²'),
- `<div class="chk"><label><input type="checkbox" id="cv" checked> Vector velocidad</label><label><input type="checkbox" id="ca" checked> Vector aceleración</label></div>`+buttons+
+ `<div class="chk"><label><input type="checkbox" id="cv" checked> Vector velocidad (velocity)</label><label><input type="checkbox" id="ca" checked> Vector aceleración (acceleration)</label></div>`+buttons+
  `<canvas class="graph" id="g1"></canvas><div class="leg"><span><i style="background:#4ea1ff"></i>x–t: parábola</span></div><canvas class="graph" id="g2"></canvas><div class="leg"><span><i style="background:#3fd27f"></i>v–t: recta (su pendiente es a)</span></div>`));
  const S=stage(root,[0,5,11],[4,0.5,0]);ground(S.scene,90);const X0=-10,sc=0.2,TM=8;
  const road=new THREE.Mesh(new THREE.BoxGeometry(80,0.05,3.4),mat(0x1b1f27,{roughness:.9}));road.position.set(20,0.03,0);road.receiveShadow=true;S.scene.add(road);
@@ -207,7 +207,7 @@ root=>{const q=ui(root,shell('si la aceleración es negativa y la velocidad inic
  function upd(){const {x,v,a,v0}=st(t);C.position.x=X0+x*sc;S.cam.position.x=C.position.x+1;S.cam.lookAt(C.position.x+3,0.8,0);C.wheels.forEach(w=>w.rotation.y=-x*1.5);
   av.set(new THREE.Vector3(C.position.x,2.1,0),new THREE.Vector3(v*0.18,0,0));aa.set(new THREE.Vector3(C.position.x,2.8,0),new THREE.Vector3(a*0.6,0,0));
   if(!q('cv').checked)av.show(false);if(!q('ca').checked)aa.show(false);
-  q('hud').innerHTML=`t = ${fmt(t,1)} s<br>x = ${fmt(x,1)} m<br>v = ${fmt(v,1)} m/s<br>a = ${fmt(a,1)} m/s²${v<=0.001&&a<0&&t>0?'<br><b>Se ha parado (v = 0)</b>':''}`;
+  q('hud').innerHTML=`t = ${fmt(t,1)} s<br>x = ${fmt(x,1)} m<br>v = ${fmt(v,1)} m/s<br>a = ${fmt(a,1)} m/s²${v<=0.001&&a<0&&t>0?'<br><b>Se ha parado (it stops, v = 0)</b>':''}`;
   const N=80,P=[...Array(N+1)].map((_,k)=>TM*k/N).filter(s=>s<=t);
   const xs=[...Array(N+1)].map((_,k)=>st(TM*k/N).x),vs=[...Array(N+1)].map((_,k)=>st(TM*k/N).v);
   graph(q('g1'),{xmax:TM,ymin:0,ymax:Math.max(10,...xs),xl:'t (s)',yl:'x (m)',series:[{color:'#4ea1ff',pts:P.map(s=>[s,st(s).x])}]});
@@ -234,7 +234,7 @@ root=>{const q=ui(root,shell('en el punto más alto, ¿cuánto vale la velocidad
   tower.scale.y=Math.max(0.01,y0*sc);tower.position.y=y0*sc/2;ball.position.set(0,y*sc+0.35,0);top.position.set(0,hm*sc+0.35,0);top.visible=t>=tm&&v0>0;
   av.set(new THREE.Vector3(0.9,y*sc+0.35,0),new THREE.Vector3(0,v*0.12,0));ag.set(new THREE.Vector3(-0.9,y*sc+0.35,0),new THREE.Vector3(0,-g*0.12,0));
   if(!q('cv').checked)av.show(false);if(!q('ca').checked)ag.show(false);
-  q('hud').innerHTML=`t = ${fmt(tt,2)} s<br>y = ${fmt(y,2)} m<br>v = ${fmt(v,2)} m/s ${v>0.05?'(sube)':v<-0.05?'(baja)':'(<b>v = 0: altura máxima</b>)'}<br>a = −9,8 m/s² (siempre)${t>=tm&&v0>0?`<br>Altura máxima ${fmt(hm,2)} m en ${fmt(tm,2)} s`:''}${t>=tf?`<br><b>Suelo: t = ${fmt(tf,2)} s, v = ${fmt(v0-g*tf,2)} m/s</b>`:''}`;
+  q('hud').innerHTML=`t = ${fmt(tt,2)} s<br>y = ${fmt(y,2)} m<br>v = ${fmt(v,2)} m/s ${v>0.05?'(sube)':v<-0.05?'(baja)':'(<b>v = 0: altura máxima, maximum height</b>)'}<br>a = −9,8 m/s² (siempre)${t>=tm&&v0>0?`<br>Altura máxima ${fmt(hm,2)} m en ${fmt(tm,2)} s`:''}${t>=tf?`<br><b>Suelo: t = ${fmt(tf,2)} s, v = ${fmt(v0-g*tf,2)} m/s</b>`:''}`;
   const N=80,TM=Math.max(tf,1),P=[...Array(N+1)].map((_,k)=>TM*k/N).filter(s=>s<=tt);
   graph(q('g'),{xmax:TM,ymin:Math.min(-g*tf+v0,-1),ymax:Math.max(hm,v0,1),xl:'t (s)',yl:'y (m) · v (m/s)',
    series:[{color:'#4ea1ff',pts:P.map(s=>[s,y0+v0*s-0.5*g*s*s])},{color:'#3fd27f',pts:P.map(s=>[s,v0-g*s])}]})}
@@ -246,7 +246,7 @@ root=>{const q=ui(root,shell('en el punto más alto, ¿cuánto vale la velocidad
 /* 5. MCU */
 root=>{const q=ui(root,shell('si duplicas el radio sin cambiar las rpm, ¿qué le pasa a la velocidad lineal v? ¿Y a ω?',
  slider('rpm','Velocidad angular',5,120,5,30,'rpm')+slider('r','Radio',0.2,1.5,0.1,0.8,'m'),
- `<div class="chk"><label><input type="checkbox" id="cv" checked> Velocidad lineal (tangente)</label><label><input type="checkbox" id="ca" checked> Aceleración normal (al centro)</label></div>`+buttons));
+ `<div class="chk"><label><input type="checkbox" id="cv" checked> Velocidad lineal (linear velocity)</label><label><input type="checkbox" id="ca" checked> Aceleración normal (normal acceleration)</label></div>`+buttons));
  const S=stage(root,[0,6.5,6.5],[0,0.5,0]);ground(S.scene,30);
  const base=new THREE.Mesh(new THREE.CylinderGeometry(0.25,0.4,1,24),mat(0x6b7a99));base.position.y=0.5;S.scene.add(base);
  const rot=new THREE.Group();rot.position.y=1.05;S.scene.add(rot);
@@ -273,7 +273,7 @@ root=>{const q=ui(root,shell('si duplicas el radio sin cambiar las rpm, ¿qué l
 /* 6. Fuerzas en plano inclinado */
 root=>{const q=ui(root,shell('si aumentas el ángulo, ¿la normal sube o baja? ¿Y la componente del peso que lo hace bajar?',
  slider('al','Ángulo del plano',0,50,1,25,'°')+slider('mu','Coeficiente de rozamiento μ',0,1,0.05,0.3,'')+slider('m','Masa',1,20,1,5,'kg'),
- `<div class="chk"><label><input type="checkbox" id="cp" checked> Peso P</label><label><input type="checkbox" id="cc" checked> Componentes Pₓ y P_y</label><label><input type="checkbox" id="cn" checked> Normal N</label><label><input type="checkbox" id="cr" checked> Rozamiento F_r</label></div>`+buttons+
+ `<div class="chk"><label><input type="checkbox" id="cp" checked> Peso P (weight)</label><label><input type="checkbox" id="cc" checked> Componentes Pₓ y P_y</label><label><input type="checkbox" id="cn" checked> Normal N (normal force)</label><label><input type="checkbox" id="cr" checked> Rozamiento F_r (friction)</label></div>`+buttons+
  `<div class="leg"><span><i style="background:#ff5a5a"></i>P</span><span><i style="background:#ffb020"></i>Pₓ, P_y</span><span><i style="background:#4ea1ff"></i>N</span><span><i style="background:#c77dff"></i>F_r</span></div>`));
  const S=stage(root,[0.5,4.5,12],[0,2,0]);ground(S.scene,40);const g=9.8,Lw=9;
  let wedge;const box=new THREE.Mesh(new THREE.BoxGeometry(1.2,0.8,1.2),mat(0xf2b134,{roughness:.5}));box.castShadow=true;S.scene.add(box);
@@ -290,7 +290,7 @@ root=>{const q=ui(root,shell('si aumentas el ángulo, ¿la normal sube o baja? �
   aP.set(pos,new THREE.Vector3(0,-P*k,0));aPx.set(pos,dir.clone().multiplyScalar(Px*k));aPy.set(pos,nrm.clone().multiplyScalar(-Py*k));
   aN.set(pos,nrm.clone().multiplyScalar(N*k));aF.set(pos.clone().addScaledVector(nrm,-0.35),dir.clone().multiplyScalar(-Fr*k));
   if(!q('cp').checked)aP.show(false);if(!q('cc').checked){aPx.show(false);aPy.show(false)}if(!q('cn').checked)aN.show(false);if(!q('cr').checked)aF.show(false);
-  q('hud').innerHTML=`P = m·g = ${fmt(P,1)} N<br>Pₓ = P·sin α = ${fmt(Px,1)} N<br>N = P_y = P·cos α = ${fmt(N,1)} N<br>F_r máx = μ·N = ${fmt(Frmax,1)} N<br>${slides?`<b>Desliza: a = (Pₓ − F_r)/m = ${fmt(acc,2)} m/s²</b>`:'<b>No desliza: Pₓ ≤ μ·N</b>'}<br>v = ${fmt(v,2)} m/s`;
+  q('hud').innerHTML=`P = m·g = ${fmt(P,1)} N<br>Pₓ = P·sin α = ${fmt(Px,1)} N<br>N = P_y = P·cos α = ${fmt(N,1)} N<br>F_r máx = μ·N = ${fmt(Frmax,1)} N<br>${slides?`<b>Desliza (it slides): a = (Pₓ − F_r)/m = ${fmt(acc,2)} m/s²</b>`:'<b>No desliza (it does not slide): Pₓ ≤ μ·N</b>'}<br>v = ${fmt(v,2)} m/s`;
   return{acc,Lp}}
  const pr=playReset(q,()=>{},()=>{s=0;v=0;upd()});bindSliders(q,['al','mu','m'],()=>{s=0;v=0;pr.stop();build();upd()});['cp','cc','cn','cr'].forEach(id=>q(id).onchange=upd);build();upd();
  S.onStep(dt=>{if(!pr.run)return;const {acc,Lp}=upd();v+=acc*dt;s+=v*dt*0.6;if(s>Lp-2){s=Lp-2;pr.stop()}upd()});return S},
@@ -298,7 +298,7 @@ root=>{const q=ui(root,shell('si aumentas el ángulo, ¿la normal sube o baja? �
 /* 7. Muelles, tensión y fuerza centrípeta */
 root=>{const q=ui(root,shell('si duplicas la masa colgada, ¿cuánto más se estira el muelle? ¿Y si duplicas k?',
  slider('m','Masa colgada',0.1,3,0.1,1,'kg')+slider('k','Constante del muelle k',20,200,10,100,'N/m'),
- `<div class="chk"><label><input type="checkbox" id="cf" checked> Fuerzas (peso y elástica)</label></div>`+buttons));
+ `<div class="chk"><label><input type="checkbox" id="cf" checked> Fuerzas: peso (weight) y elástica (elastic force)</label></div>`+buttons));
  const S=stage(root,[3,3.5,7.5],[0,3.4,0]);ground(S.scene,30);const g=9.8;
  const beam=new THREE.Mesh(new THREE.BoxGeometry(4,0.25,1),mat(0x6b7a99));beam.position.y=6.2;beam.castShadow=true;S.scene.add(beam);
  const post=new THREE.Mesh(new THREE.BoxGeometry(0.25,6.2,0.25),mat(0x6b7a99));post.position.set(-1.9,3.1,0);S.scene.add(post);
@@ -320,7 +320,7 @@ root=>{const q=ui(root,shell('si duplicas la masa colgada, ¿cuánto más se est
 /* 8. Energía */
 root=>{const q=ui(root,shell('sin rozamiento, si sueltas la bola desde 4 m, ¿hasta qué altura sube por el otro lado? ¿Y con rozamiento?',
  slider('h','Altura inicial',1,6,0.5,4,'m')+slider('mu','Rozamiento μ',0,0.3,0.02,0,'')+slider('m','Masa',1,10,1,2,'kg'),
- buttons+`<canvas class="graph" id="g" style="height:150px"></canvas><div class="leg"><span><i style="background:#4ea1ff"></i>E. cinética</span><span><i style="background:#3fd27f"></i>E. potencial</span><span><i style="background:#ff8a3d"></i>Calor (rozamiento)</span><span><i style="background:#ccc"></i>E. mecánica</span></div>`));
+ buttons+`<canvas class="graph" id="g" style="height:150px"></canvas><div class="leg"><span><i style="background:#4ea1ff"></i>E. cinética (kinetic)</span><span><i style="background:#3fd27f"></i>E. potencial (potential)</span><span><i style="background:#ff8a3d"></i>Calor (heat)</span><span><i style="background:#ccc"></i>E. mecánica (mechanical)</span></div>`));
  const S=stage(root,[0,5.5,14],[0,2.5,0]);ground(S.scene,40);const g=9.8,K=0.18,XM=Math.sqrt(6.5/K);
  const f=x=>K*x*x,df=x=>2*K*x;
  const pts=[];for(let k=0;k<=200;k++){const x=-XM+2*XM*k/200;pts.push(new THREE.Vector3(x,f(x),0))}
@@ -357,130 +357,130 @@ const T=[
 <p><b>Trayectoria (path)</b>: la línea que dibuja el cuerpo. <b>Desplazamiento (displacement)</b>: vector en línea recta del punto inicial al final. Si das una vuelta completa a la pista, recorres mucho pero tu desplazamiento es 0.</p>
 <h3>Rapidez y velocidad</h3>
 <p><b>Rapidez (speed)</b>: escalar, solo un número. <b>Velocidad (velocity)</b>: vector, con módulo, dirección y sentido. El signo de v indica el sentido.</p>
-<p>Velocidad media: <span class="f">v = Δx / Δt</span> &nbsp; Aceleración: <span class="f">a = Δv / Δt</span> (m/s²).</p>
-<div class="warn">Antes de operar, todo al Sistema Internacional: m, s, kg, m/s. De km/h a m/s se divide entre 3,6.</div>`,
+<p>Velocidad media (average velocity): <span class="f">v = Δx / Δt</span> &nbsp; Aceleración (acceleration): <span class="f">a = Δv / Δt</span> (m/s²).</p>
+<div class="warn">Antes de operar, todo al Sistema Internacional (International System, SI): m, s, kg, m/s. De km/h a m/s se divide entre 3,6.</div>`,
 qs:[
 {q:"Un coche va a 72 km/h. ¿Cuánto es en m/s?",o:["20 m/s","259,2 m/s","7,2 m/s","72 m/s"],a:0,e:"72 ÷ 3,6 = 20 m/s."},
-{q:"Das una vuelta completa a una pista de 400 m. ¿Cuál es tu desplazamiento?",o:["400 m","0 m","200 m","No se puede saber"],a:1,e:"Acabas en el mismo punto donde empezaste: el desplazamiento (de inicio a fin en línea recta) es 0. La trayectoria sí mide 400 m."},
+{q:"Das una vuelta completa a una pista de 400 m. ¿Cuál es tu desplazamiento (displacement)?",o:["400 m","0 m","200 m","No se puede saber"],a:1,e:"Acabas en el mismo punto donde empezaste: el desplazamiento (de inicio a fin en línea recta) es 0. La trayectoria sí mide 400 m."},
 {q:"¿Qué diferencia hay entre rapidez (speed) y velocidad (velocity)?",o:["Ninguna","La velocidad es un vector y la rapidez un escalar","La rapidez es un vector","La velocidad no tiene unidades"],a:1,e:"La velocidad tiene módulo, dirección y sentido. La rapidez es solo un número."},
 {q:"Un guepardo parte del reposo con a = 10 m/s². ¿Qué velocidad tiene a los 1,1 s?",o:["9,1 m/s","11 m/s","10 m/s","110 m/s"],a:1,e:"v = v₀ + a·t = 0 + 10·1,1 = 11 m/s (39,6 km/h)."},
-{q:"¿Qué indica una velocidad negativa?",o:["Que el cuerpo está frenando","Que el cuerpo se mueve en sentido contrario al eje positivo","Que hay un error","Que está parado"],a:1,e:"El signo de la velocidad indica el sentido del movimiento, no que frene."}
+{q:"¿Qué indica una velocidad (velocity) negativa?",o:["Que el cuerpo está frenando","Que el cuerpo se mueve en sentido contrario al eje positivo","Que hay un error","Que está parado"],a:1,e:"El signo de la velocidad indica el sentido del movimiento, no que frene."}
 ]},
 {id:"ulm",name:"MRU",lesson:`
-<p><b>MRU (ULM)</b>: trayectoria recta y velocidad constante, así que a = 0.</p>
+<p><b>MRU (ULM, Uniform Linear Motion)</b>: trayectoria recta (straight path) y velocidad constante (constant velocity), así que a = 0.</p>
 <div class="box"><span class="f">x = x₀ + v·t</span></div>
 <p>Gráfica x–t: <b>recta</b>, y su pendiente es la velocidad. Gráfica v–t: <b>línea horizontal</b>.</p>
-<h3>Leer una gráfica x–t</h3>
-<ul><li>Donde corta el eje x está x₀.</li><li>Tramo horizontal: el cuerpo está parado.</li><li>Pendiente negativa: vuelve hacia atrás.</li></ul>
-<h3>Encuentros</h3>
+<h3>Leer una gráfica x–t (position–time graph)</h3>
+<ul><li>Donde corta el eje x está x₀.</li><li>Tramo horizontal: el cuerpo está parado (at rest).</li><li>Pendiente negativa: vuelve hacia atrás.</li></ul>
+<h3>Encuentros (when and where they meet)</h3>
 <p>1) Un mismo origen y un mismo reloj para los dos. 2) Una ecuación para cada uno (si va hacia el origen, v negativa). 3) Se igualan las posiciones: x₁ = x₂.</p>
 <div class="box">Madrid–Barcelona, 600 km. Un tren sale de Madrid a 120 km/h y otro de Barcelona a 80 km/h.<br>x₁ = 120t ; x₂ = 600 − 80t → 120t = 600 − 80t → t = 3 h, x = 360 km de Madrid.</div>`,
 qs:[
-{q:"En un MRU, ¿cuánto vale la aceleración?",o:["9,8 m/s²","0","Depende de la velocidad","1 m/s²"],a:1,e:"La velocidad es constante, así que no hay aceleración."},
-{q:"¿Qué forma tiene la gráfica x–t de un MRU?",o:["Parábola","Recta","Línea horizontal siempre","Circunferencia"],a:1,e:"x = x₀ + v·t es una recta. Su pendiente es la velocidad."},
+{q:"En un MRU (ULM), ¿cuánto vale la aceleración (acceleration)?",o:["9,8 m/s²","0","Depende de la velocidad","1 m/s²"],a:1,e:"La velocidad es constante, así que no hay aceleración."},
+{q:"¿Qué forma tiene la gráfica x–t (position–time graph) de un MRU?",o:["Parábola","Recta","Línea horizontal siempre","Circunferencia"],a:1,e:"x = x₀ + v·t es una recta. Su pendiente es la velocidad."},
 {q:"Un ciclista sale de x₀ = 50 m con v = 5 m/s. ¿Dónde está a los 10 s?",o:["50 m","100 m","500 m","55 m"],a:1,e:"x = 50 + 5·10 = 100 m."},
 {q:"Dos coches salen a la vez de dos pueblos separados 300 km, uno hacia el otro, a 90 y 60 km/h. ¿Cuándo se cruzan?",o:["2 h","3,3 h","5 h","1,5 h"],a:0,e:"x₁ = 90t ; x₂ = 300 − 60t → 150t = 300 → t = 2 h."},
 {q:"En una gráfica x–t hay un tramo horizontal. ¿Qué significa?",o:["Velocidad máxima","El cuerpo está parado","Acelera","Va hacia atrás"],a:1,e:"La posición no cambia con el tiempo: v = 0."},
 {q:"Un tren sale una hora después que otro, desde el mismo sitio. ¿Qué se pone en su ecuación?",o:["t + 1","t − 1","t · 1","Nada cambia"],a:1,e:"Su tiempo en movimiento es una hora menor: x = v·(t − 1)."}
 ]},
 {id:"ualm",name:"MRUA",lesson:`
-<p><b>MRUA (UALM)</b>: trayectoria recta y aceleración constante.</p>
+<p><b>MRUA (UALM, Uniformly Accelerated Linear Motion)</b>: trayectoria recta y aceleración constante (constant acceleration).</p>
 <div class="box"><span class="f">x = x₀ + v₀t + ½at²</span> &nbsp; <span class="f">v = v₀ + at</span> &nbsp; <span class="f">v² = v₀² + 2aΔx</span></div>
-<p>Gráfica x–t: <b>parábola</b>. Gráfica v–t: <b>recta inclinada</b>, y su pendiente es la aceleración.</p>
-<p>Si frena, a es negativa. Se para cuando v = 0.</p>
+<p>Gráfica x–t: <b>parábola</b>. Gráfica v–t (velocity–time graph): <b>recta inclinada</b>, y su pendiente (slope) es la aceleración.</p>
+<p>Si frena (brakes), a es negativa. Se para (stops) cuando v = 0.</p>
 <p>La fórmula <span class="f">v² = v₀² + 2aΔx</span> sirve cuando no te dan el tiempo ni te lo piden.</p>
-<div class="box">Una moto arranca con a = 2 m/s² y la adelanta un coche a 15 m/s.<br>Moto: x = t². Coche: x = 15t. Se igualan: t² = 15t → t = 15 s (t = 0 es la salida). x = 225 m. La moto va a 30 m/s.</div>
+<div class="box">Una moto arranca con a = 2 m/s² y la adelanta (overtakes) un coche a 15 m/s.<br>Moto: x = t². Coche: x = 15t. Se igualan: t² = 15t → t = 15 s (t = 0 es la salida). x = 225 m. La moto va a 30 m/s.</div>
 <div class="warn">Si uno sale más tarde, en su ecuación se pone (t − retraso). Al resolver la de 2.º grado, descarta los tiempos negativos o anteriores a su salida.</div>`,
 qs:[
 {q:"Un coche parte del reposo con a = 2 m/s². ¿Cuánto tarda en llegar a 90 km/h?",o:["45 s","12,5 s","25 s","180 s"],a:1,e:"90 km/h = 25 m/s. t = (25 − 0) / 2 = 12,5 s."},
 {q:"Un coche a 20 m/s frena con a = −4 m/s². ¿Qué distancia recorre hasta parar?",o:["50 m","5 m","80 m","100 m"],a:0,e:"0 = 20² − 2·4·Δx → Δx = 400 / 8 = 50 m."},
-{q:"¿Qué forma tiene la gráfica v–t de un MRUA?",o:["Parábola","Recta inclinada","Horizontal","Hipérbola"],a:1,e:"v = v₀ + at es una recta. Su pendiente es a."},
+{q:"¿Qué forma tiene la gráfica v–t (velocity–time graph) de un MRUA (UALM)?",o:["Parábola","Recta inclinada","Horizontal","Hipérbola"],a:1,e:"v = v₀ + at es una recta. Su pendiente es a."},
 {q:"Desde el reposo, con a = 3 m/s², ¿qué distancia recorre en 4 s?",o:["12 m","24 m","48 m","6 m"],a:1,e:"x = ½·3·4² = 24 m."},
 {q:"Al resolver un encuentro sale t = 19 s y t = 0,8 s, pero uno de los móviles sale en t = 4 s. ¿Qué haces?",o:["Me quedo con los dos","Me quedo con t = 19 s","Me quedo con t = 0,8 s","Los sumo"],a:1,e:"En t = 0,8 s el segundo móvil aún no había salido: esa solución no tiene sentido físico."},
 {q:"Si la aceleración es negativa y la velocidad positiva, el cuerpo…",o:["acelera","frena","va hacia atrás","está parado"],a:1,e:"La aceleración va contra la velocidad, así que el módulo de v disminuye: frena."}
 ]},
 {id:"fall",name:"Caída libre",lesson:`
-<p>Es un MRUA con <b>a = −g = −9,8 m/s²</b> si tomamos hacia arriba como positivo.</p>
+<p>La caída libre (free fall) y el lanzamiento vertical (vertical throw) son un MRUA con <b>a = −g = −9,8 m/s²</b> si tomamos hacia arriba como positivo.</p>
 <div class="box"><span class="f">y = y₀ + v₀t − 4,9t²</span> &nbsp; <span class="f">v = v₀ − 9,8t</span></div>
-<ul><li><b>Se deja caer (dropped)</b>: v₀ = 0.</li><li><b>Se lanza hacia arriba (thrown upwards)</b>: v₀ positiva.</li><li><b>Altura máxima</b>: cuando v = 0.</li><li><b>Llega al suelo</b>: cuando y = 0 (sale una ecuación de 2.º grado; el tiempo negativo se descarta).</li><li>Velocidad negativa: está bajando.</li><li>A una misma altura pasa dos veces, con la misma velocidad y distinto signo.</li></ul>
+<ul><li><b>Se deja caer (dropped)</b>: v₀ = 0.</li><li><b>Se lanza hacia arriba (thrown upwards)</b>: v₀ positiva.</li><li><b>Altura máxima (maximum height)</b>: cuando v = 0.</li><li><b>Llega al suelo (reaches the floor)</b>: cuando y = 0 (sale una ecuación de 2.º grado; el tiempo negativo se descarta).</li><li>Velocidad negativa: está bajando.</li><li>A una misma altura pasa dos veces, con la misma velocidad y distinto signo.</li></ul>
 <div class="box">Lanzada desde 1 m a 30 m/s: en la altura máxima 0 = 30 − 9,8t → t = 3,06 s; y = 46,9 m.</div>`,
 qs:[
-{q:"Se deja caer una manzana. ¿Cuánto vale su velocidad inicial?",o:["9,8 m/s","0","Depende de la altura","1 m/s"],a:1,e:"Dejar caer (dropped) significa que no se lanza: v₀ = 0."},
+{q:"Se deja caer (is dropped) una manzana. ¿Cuánto vale su velocidad inicial (initial velocity)?",o:["9,8 m/s","0","Depende de la altura","1 m/s"],a:1,e:"Dejar caer (dropped) significa que no se lanza: v₀ = 0."},
 {q:"Se lanza una pelota hacia arriba a 19,6 m/s. ¿Cuánto tarda en llegar a la altura máxima?",o:["1 s","2 s","19,6 s","4 s"],a:1,e:"En la altura máxima v = 0: 0 = 19,6 − 9,8t → t = 2 s."},
 {q:"Con la misma pelota (19,6 m/s desde el suelo), ¿cuál es la altura máxima?",o:["19,6 m","39,2 m","9,8 m","4,9 m"],a:0,e:"y = 19,6·2 − 4,9·2² = 39,2 − 19,6 = 19,6 m."},
 {q:"Al llegar al suelo sale v = −15 m/s. ¿Qué significa el signo?",o:["Hay un error","Que va hacia abajo","Que frena","Que sube"],a:1,e:"Con hacia arriba positivo, una velocidad negativa indica que se mueve hacia abajo."},
 {q:"Se deja caer un objeto desde 20 m. ¿Cuánto tarda en llegar al suelo?",o:["2,02 s","4,08 s","1 s","20 s"],a:0,e:"0 = 20 − 4,9t² → t = √(20/4,9) ≈ 2,02 s."},
-{q:"¿En qué momento se calcula la altura máxima?",o:["Cuando y = 0","Cuando v = 0","Cuando a = 0","Cuando t = 0"],a:1,e:"En el punto más alto, el cuerpo se detiene un instante: v = 0. La aceleración sigue siendo −9,8."}
+{q:"¿En qué momento se calcula la altura máxima (maximum height)?",o:["Cuando y = 0","Cuando v = 0","Cuando a = 0","Cuando t = 0"],a:1,e:"En el punto más alto, el cuerpo se detiene un instante: v = 0. La aceleración sigue siendo −9,8."}
 ]},
 {id:"ucm",name:"MCU",lesson:`
-<p><b>MCU (UCM)</b>: trayectoria circular con velocidad angular ω constante. Los ángulos van en radianes: 1 vuelta = 2π rad = 360°.</p>
+<p><b>MCU (UCM, Uniform Circular Motion)</b>: trayectoria circular con velocidad angular (angular velocity) ω constante. Los ángulos van en radianes (radians): 1 vuelta = 2π rad = 360°.</p>
 <div class="box">
 <span class="f">T = 1/f</span> &nbsp; <span class="f">ω = 2πf = 2π/T</span> &nbsp; <span class="f">v = ω·r</span><br><br>
 <span class="f">aₙ = v²/r = ω²·r</span> &nbsp; <span class="f">aₜ = 0</span> &nbsp; <span class="f">φ = φ₀ + ω·t</span></div>
-<ul><li><b>Periodo T</b>: tiempo de una vuelta (s). <b>Frecuencia f</b>: vueltas por segundo (Hz).</li><li>De rpm a rad/s: multiplica por 2π/60.</li><li><b>Velocidad lineal v</b>: tangente a la circunferencia.</li><li><b>Aceleración normal (centrípeta)</b>: apunta al centro y cambia la dirección. La <b>tangencial</b> vale 0 en un MCU porque el módulo de v no cambia.</li><li>Para el ángulo final, quita las vueltas completas.</li></ul>
+<ul><li><b>Periodo T (period)</b>: tiempo de una vuelta (revolution), en s. <b>Frecuencia f (frequency)</b>: vueltas por segundo, en Hz.</li><li>De rpm a rad/s: multiplica por 2π/60.</li><li><b>Velocidad lineal v (linear velocity)</b>: tangente a la circunferencia.</li><li><b>Aceleración normal o centrípeta (normal / centripetal acceleration)</b>: apunta al centro y cambia la dirección. La <b>tangencial (tangential acceleration)</b> vale 0 en un MCU porque el módulo de v no cambia.</li><li>Para el ángulo final, quita las vueltas completas.</li></ul>
 <div class="warn">El radio siempre en metros: 30 cm = 0,3 m.</div>`,
 qs:[
 {q:"Una rueda gira a 60 rpm. ¿Cuál es su ω en rad/s?",o:["60 rad/s","2π ≈ 6,28 rad/s","1 rad/s","π rad/s"],a:1,e:"60 rpm = 1 vuelta por segundo = 2π rad/s."},
-{q:"Si f = 4 Hz, ¿cuánto vale el periodo?",o:["4 s","0,25 s","8π s","2 s"],a:1,e:"T = 1/f = 1/4 = 0,25 s."},
-{q:"ω = 10 rad/s y r = 50 cm. ¿Cuál es la velocidad lineal?",o:["500 m/s","5 m/s","0,5 m/s","20 m/s"],a:1,e:"v = ω·r = 10·0,5 = 5 m/s (radio en metros)."},
-{q:"En un MCU, ¿cuánto vale la aceleración tangencial?",o:["ω²r","0","v²/r","g"],a:1,e:"El módulo de la velocidad no cambia, así que aₜ = 0. Solo hay aceleración normal."},
-{q:"¿Hacia dónde apunta la aceleración normal?",o:["Tangente a la trayectoria","Hacia el centro","Hacia fuera","Hacia abajo"],a:1,e:"La aceleración normal o centrípeta apunta siempre al centro de la circunferencia."},
+{q:"Si la frecuencia (frequency) es f = 4 Hz, ¿cuánto vale el periodo (period)?",o:["4 s","0,25 s","8π s","2 s"],a:1,e:"T = 1/f = 1/4 = 0,25 s."},
+{q:"ω = 10 rad/s y r = 50 cm. ¿Cuál es la velocidad lineal (linear velocity)?",o:["500 m/s","5 m/s","0,5 m/s","20 m/s"],a:1,e:"v = ω·r = 10·0,5 = 5 m/s (radio en metros)."},
+{q:"En un MCU (UCM), ¿cuánto vale la aceleración tangencial (tangential acceleration)?",o:["ω²r","0","v²/r","g"],a:1,e:"El módulo de la velocidad no cambia, así que aₜ = 0. Solo hay aceleración normal."},
+{q:"¿Hacia dónde apunta la aceleración normal (normal acceleration)?",o:["Tangente a la trayectoria","Hacia el centro","Hacia fuera","Hacia abajo"],a:1,e:"La aceleración normal o centrípeta apunta siempre al centro de la circunferencia."},
 {q:"ω = 4π rad/s. Empieza en 30° con la vertical. ¿Qué ángulo forma a los 5 s?",o:["30°","20π°","120°","0°"],a:0,e:"Gira 4π·5 = 20π rad, que son 10 vueltas exactas: vuelve a estar a 30°."},
 {q:"Con r = 0,2 m y ω = 5 rad/s, ¿cuál es aₙ?",o:["5 m/s²","1 m/s²","25 m/s²","0,2 m/s²"],a:0,e:"aₙ = ω²·r = 25·0,2 = 5 m/s²."}
 ]},
 {id:"forces",name:"Fuerzas y Newton",lesson:`
-<p>Una <b>fuerza</b> produce deformaciones o cambios en el movimiento. Se mide en newtons (N) con un <b>dinamómetro</b>. Es un vector: módulo, dirección, sentido y punto de aplicación.</p>
-<h3>Sumar fuerzas</h3>
+<p>Una <b>fuerza (force)</b> produce deformaciones o cambios en el movimiento. Se mide en newtons (N) con un <b>dinamómetro (dynamometer)</b>. Es un vector: módulo (modulus), dirección (direction), sentido (sense) y punto de aplicación (application point).</p>
+<h3>Sumar fuerzas (net force)</h3>
 <p>Mismo sentido: se suman. Sentidos opuestos: se restan. Si son perpendiculares: <span class="f">F = √(Fx² + Fy²)</span>. Una fuerza inclinada se descompone: <span class="f">Fx = F·cos α</span> <span class="f">Fy = F·sin α</span>.</p>
 <h3>Leyes de Newton</h3>
-<ul><li><b>1.ª, inercia</b>: si la fuerza neta es 0, sigue en reposo o con MRU.</li><li><b>2.ª, fundamental</b>: <span class="f">ΣF = m·a</span>.</li><li><b>3.ª, acción–reacción</b>: fuerzas iguales y opuestas sobre cuerpos distintos.</li></ul>
+<ul><li><b>1.ª, inercia (law of inertia)</b>: si la fuerza neta es 0, sigue en reposo o con MRU.</li><li><b>2.ª, fundamental (fundamental law of dynamics)</b>: <span class="f">ΣF = m·a</span>.</li><li><b>3.ª, acción–reacción (action–reaction law)</b>: fuerzas iguales y opuestas sobre cuerpos distintos.</li></ul>
 <h3>Fuerzas</h3>
-<ul><li><b>Peso</b> <span class="f">P = m·g</span>, hacia abajo.</li><li><b>Normal</b> N: perpendicular a la superficie. Se saca del eje perpendicular, donde las fuerzas suman 0.</li><li><b>Rozamiento</b> <span class="f">Fr = μ·N</span>, contra el movimiento.</li><li><b>Elástica (Hooke)</b> <span class="f">F = k·Δx</span>.</li><li><b>Tensión</b> T: la fuerza de una cuerda. Se saca de ΣF = m·a.</li><li><b>Centrípeta</b> <span class="f">Fc = m·v²/r</span>, hacia el centro. Es la resultante de las otras, no una fuerza más.</li></ul>
+<ul><li><b>Peso (weight)</b> <span class="f">P = m·g</span>, hacia abajo.</li><li><b>Normal (normal force)</b> N: perpendicular a la superficie. Se saca del eje perpendicular, donde las fuerzas suman 0.</li><li><b>Rozamiento (friction)</b> <span class="f">Fr = μ·N</span>, contra el movimiento; μ es el coeficiente de rozamiento (friction coefficient).</li><li><b>Elástica, ley de Hooke (elastic force)</b> <span class="f">F = k·Δx</span>.</li><li><b>Tensión (tension)</b> T: la fuerza de una cuerda (rope). Se saca de ΣF = m·a.</li><li><b>Centrípeta (centripetal force)</b> <span class="f">Fc = m·v²/r</span>, hacia el centro. Es la resultante de las otras, no una fuerza más.</li></ul>
 <div class="box"><b>Método</b>: 1) Dibuja todas las fuerzas. 2) Un eje en la dirección del movimiento. 3) En el eje perpendicular las fuerzas suman 0: de ahí sale N. 4) En el eje del movimiento: ΣF = m·a.</div>`,
 qs:[
-{q:"Un cuerpo se mueve con velocidad constante en línea recta. ¿Cuánto vale la fuerza neta?",o:["Es grande","0","Igual al peso","Depende de la masa"],a:1,e:"Primera ley (inercia): MRU o reposo si la fuerza neta es 0."},
+{q:"Un cuerpo se mueve con velocidad constante en línea recta. ¿Cuánto vale la fuerza neta (net force)?",o:["Es grande","0","Igual al peso","Depende de la masa"],a:1,e:"Primera ley (inercia): MRU o reposo si la fuerza neta es 0."},
 {q:"Sobre 4 kg actúan 20 N a la derecha y 8 N a la izquierda. ¿Cuál es la aceleración?",o:["7 m/s²","3 m/s²","5 m/s²","2 m/s²"],a:1,e:"F neta = 20 − 8 = 12 N; a = 12 / 4 = 3 m/s² hacia la derecha."},
 {q:"Dos fuerzas perpendiculares de 3 N y 4 N. ¿Cuál es la resultante?",o:["7 N","1 N","5 N","12 N"],a:2,e:"F = √(3² + 4²) = √25 = 5 N."},
-{q:"¿Qué dice la tercera ley de Newton?",o:["F = m·a","Toda acción tiene una reacción igual y opuesta","Los cuerpos tienden a pararse","El peso es m·g"],a:1,e:"Acción–reacción: actúan sobre cuerpos distintos, por eso no se anulan."},
-{q:"¿Cuánto pesa una masa de 10 kg?",o:["10 N","98 N","9,8 N","1 N"],a:1,e:"P = m·g = 10·9,8 = 98 N."},
-{q:"Una caja de 10 kg en el suelo horizontal, μ = 0,3. ¿Cuál es la fuerza de rozamiento máxima?",o:["3 N","29,4 N","98 N","0,3 N"],a:1,e:"N = P = 98 N; Fr = 0,3·98 = 29,4 N."},
-{q:"Tiras de una caja con una cuerda inclinada hacia arriba. La normal…",o:["es mayor que el peso","es menor que el peso","es igual al peso","es 0"],a:1,e:"La componente vertical de la fuerza ayuda a levantar: N = P − F·sin α."}
+{q:"¿Qué dice la tercera ley de Newton (action–reaction law)?",o:["F = m·a","Toda acción tiene una reacción igual y opuesta","Los cuerpos tienden a pararse","El peso es m·g"],a:1,e:"Acción–reacción: actúan sobre cuerpos distintos, por eso no se anulan."},
+{q:"¿Cuánto pesa (weight) una masa de 10 kg?",o:["10 N","98 N","9,8 N","1 N"],a:1,e:"P = m·g = 10·9,8 = 98 N."},
+{q:"Una caja de 10 kg en el suelo horizontal, μ = 0,3. ¿Cuál es la fuerza de rozamiento (friction) máxima?",o:["3 N","29,4 N","98 N","0,3 N"],a:1,e:"N = P = 98 N; Fr = 0,3·98 = 29,4 N."},
+{q:"Tiras de una caja con una cuerda inclinada hacia arriba. La normal (normal force)…",o:["es mayor que el peso","es menor que el peso","es igual al peso","es 0"],a:1,e:"La componente vertical de la fuerza ayuda a levantar: N = P − F·sin α."}
 ]},
 {id:"cases",name:"Planos, muelles y cuerdas",lesson:`
-<h3>Plano horizontal con fuerza inclinada</h3>
+<h3>Plano horizontal con fuerza inclinada (horizontal plane)</h3>
 <div class="box">5 kg, F = 20 N a 20°, μ = 0,2.<br>N = mg − F·sin20° = 49 − 6,84 = 42,2 N → Fr = 8,43 N<br>a = (F·cos20° − Fr)/m = (18,8 − 8,43)/5 = 2,07 m/s²</div>
-<h3>Plano inclinado (ángulo α)</h3>
+<h3>Plano inclinado (inclined plane), ángulo α (slope)</h3>
 <p>El peso se descompone: <span class="f">Px = mg·sin α</span> (paralela, lo hace bajar) y <span class="f">Py = mg·cos α</span> (perpendicular). Además <span class="f">N = mg·cos α</span>.</p>
 <p>Bajando con rozamiento: <span class="f">a = (Px − Fr)/m</span>. Sin rozamiento: <span class="f">a = g·sin α</span>. Longitud del plano: <span class="f">L = h / sin α</span>.</p>
-<h3>Muelles</h3>
+<h3>Muelles (springs)</h3>
 <p><span class="f">F = k·Δx</span>. Colgando en equilibrio: k·Δx = m·g. En un plano inclinado sin rozamiento: k·Δx = m·g·sin α.</p>
-<h3>Cuerdas (sin polea)</h3>
+<h3>Cuerdas sin polea (ropes, tension)</h3>
 <p>Subir a velocidad constante: T = P. Subir acelerando: <span class="f">T = m(g + a)</span>.</p>
-<h3>Fuerza centrípeta</h3>
-<p>Bola girando con una cuerda en círculo horizontal: <span class="f">T = m·v²/r</span>. Pared de la muerte: la normal es la centrípeta y el rozamiento sujeta el peso. No cae si μ·v²/r ≥ g.</p>`,
+<h3>Fuerza centrípeta (centripetal force)</h3>
+<p>Bola girando con una cuerda en círculo horizontal: <span class="f">T = m·v²/r</span>. Pared de la muerte (Death wall): la normal es la centrípeta y el rozamiento sujeta el peso. No cae si μ·v²/r ≥ g.</p>`,
 qs:[
-{q:"En un plano inclinado sin rozamiento de 30°, ¿cuál es la aceleración?",o:["9,8 m/s²","4,9 m/s²","8,5 m/s²","0"],a:1,e:"a = g·sin 30° = 9,8·0,5 = 4,9 m/s²."},
+{q:"En un plano inclinado (inclined plane) sin rozamiento de 30°, ¿cuál es la aceleración?",o:["9,8 m/s²","4,9 m/s²","8,5 m/s²","0"],a:1,e:"a = g·sin 30° = 9,8·0,5 = 4,9 m/s²."},
 {q:"En un plano inclinado, la normal vale…",o:["m·g","m·g·sin α","m·g·cos α","0"],a:2,e:"La normal compensa la componente perpendicular del peso: N = mg·cos α."},
-{q:"Al colgar 2 kg, un muelle se estira 10 cm. ¿Cuál es k?",o:["0,2 N/m","19,6 N/m","196 N/m","20 N/m"],a:2,e:"k = mg/Δx = 19,6 / 0,1 = 196 N/m (Δx en metros)."},
-{q:"Subes 10 kg con una cuerda a velocidad constante. ¿Cuánto vale la tensión?",o:["0","98 N","10 N","108 N"],a:1,e:"Velocidad constante: a = 0, así que T = P = 98 N."},
+{q:"Al colgar 2 kg, un muelle (spring) se estira 10 cm. ¿Cuál es la constante elástica k (elastic constant)?",o:["0,2 N/m","19,6 N/m","196 N/m","20 N/m"],a:2,e:"k = mg/Δx = 19,6 / 0,1 = 196 N/m (Δx en metros)."},
+{q:"Subes 10 kg con una cuerda a velocidad constante. ¿Cuánto vale la tensión (tension)?",o:["0","98 N","10 N","108 N"],a:1,e:"Velocidad constante: a = 0, así que T = P = 98 N."},
 {q:"Subes los mismos 10 kg con a = 2 m/s². ¿Cuál es la tensión?",o:["98 N","118 N","78 N","20 N"],a:1,e:"T − P = m·a → T = 98 + 10·2 = 118 N."},
 {q:"Una bola de 0,5 kg gira con una cuerda, v = 4 m/s, r = 2 m. ¿Cuál es la tensión?",o:["4 N","1 N","8 N","2 N"],a:0,e:"T = m·v²/r = 0,5·16/2 = 4 N."},
 {q:"Un plano inclinado mide 6 m de largo y forma 30°. ¿A qué altura empieza?",o:["6 m","3 m","5,2 m","12 m"],a:1,e:"h = L·sin 30° = 6·0,5 = 3 m."}
 ]},
 {id:"energy",name:"Energía y calor",lesson:`
 <div class="box"><span class="f">Ec = ½mv²</span> &nbsp; <span class="f">Ep = mgh</span> &nbsp; <span class="f">Em = Ec + Ep</span> &nbsp; <span class="f">W = F·d·cos α</span></div>
-<ul><li>La energía se mide en <b>julios (J)</b>. Es un escalar.</li><li><b>Fuerzas internas</b> (siempre actúan: peso, elástica, eléctrica) y <b>externas</b> (rozamiento, normal, una persona).</li><li><b>Conservación</b>: sin fuerzas externas que trabajen, Em inicial = Em final. Al caer desde h: <span class="f">v = √(2gh)</span>.</li><li>Con rozamiento: <span class="f">W_roz = Em final − Em inicial</span> (sale negativo).</li></ul>
-<h3>Calor</h3>
-<ul><li>Cambiar la temperatura: <span class="f">Q = m·c·ΔT</span> (c, calor específico).</li><li>Cambiar de estado: <span class="f">Q = m·L</span> (L, calor latente). Mientras cambia de estado, <b>la temperatura no varía</b>.</li><li>Mezclas: <span class="f">Q cedido + Q absorbido = 0</span>, y se despeja la temperatura final.</li><li>Al calentarse, los cuerpos se dilatan; al enfriarse, se contraen.</li></ul>
+<ul><li>La energía (energy) se mide en <b>julios (joules, J)</b>. Es un escalar (scalar). Cinética (kinetic energy), potencial (potential energy), mecánica (mechanical energy); trabajo (work).</li><li><b>Fuerzas internas (internal forces)</b> (siempre actúan: peso, elástica, eléctrica) y <b>externas (external forces)</b> (rozamiento, normal, una persona).</li><li><b>Conservación (law of conservation of energy)</b>: sin fuerzas externas que trabajen, Em inicial = Em final. Al caer desde h: <span class="f">v = √(2gh)</span>.</li><li>Con rozamiento: <span class="f">W_roz = Em final − Em inicial</span> (sale negativo).</li></ul>
+<h3>Calor (heat)</h3>
+<ul><li>Cambiar la temperatura: <span class="f">Q = m·c·ΔT</span> (c, calor específico, specific heat).</li><li>Cambiar de estado (change of state): <span class="f">Q = m·L</span> (L, calor latente, latent heat). Mientras cambia de estado, <b>la temperatura no varía</b>.</li><li>Mezclas (mixtures): <span class="f">Q cedido + Q absorbido = 0</span>, y se despeja la temperatura final.</li><li>Al calentarse, los cuerpos se dilatan (thermal expansion); al enfriarse, se contraen (thermal contraction).</li></ul>
 <div class="box">Hielo de −20 °C a agua a 15 °C (1 kg): 41 800 J (calentar el hielo) + 334 000 J (fundir) + 62 700 J (calentar el agua) = 438 500 J.</div>`,
 qs:[
-{q:"¿Cuál es la energía cinética de 2 kg a 3 m/s?",o:["6 J","9 J","18 J","3 J"],a:1,e:"Ec = ½·2·3² = 9 J."},
+{q:"¿Cuál es la energía cinética (kinetic energy) de 2 kg a 3 m/s?",o:["6 J","9 J","18 J","3 J"],a:1,e:"Ec = ½·2·3² = 9 J."},
 {q:"Se deja caer un cuerpo desde 5 m. ¿Con qué velocidad llega al suelo (sin rozamiento)?",o:["9,9 m/s","49 m/s","5 m/s","98 m/s"],a:0,e:"v = √(2·9,8·5) = √98 ≈ 9,9 m/s. La masa no influye."},
-{q:"Un niño de 30 kg baja un tobogán de 2 m y llega a 5 m/s. ¿Cuál es el trabajo del rozamiento?",o:["−213 J","213 J","375 J","−588 J"],a:0,e:"Em inicial = 30·9,8·2 = 588 J; Em final = ½·30·25 = 375 J; W = 375 − 588 = −213 J."},
-{q:"Mientras el hielo se funde a 0 °C, la temperatura…",o:["sube","baja","no cambia","sube y baja"],a:2,e:"En un cambio de estado todo el calor se usa en cambiar el estado: la temperatura se mantiene."},
-{q:"¿Qué calor hace falta para calentar 2 kg de agua de 20 °C a 30 °C? (c = 4180 J/kg·K)",o:["8360 J","83 600 J","41 800 J","836 J"],a:1,e:"Q = 2·4180·10 = 83 600 J."},
+{q:"Un niño de 30 kg baja un tobogán de 2 m y llega a 5 m/s. ¿Cuál es el trabajo (work) del rozamiento?",o:["−213 J","213 J","375 J","−588 J"],a:0,e:"Em inicial = 30·9,8·2 = 588 J; Em final = ½·30·25 = 375 J; W = 375 − 588 = −213 J."},
+{q:"Mientras el hielo se funde (melts) a 0 °C, la temperatura…",o:["sube","baja","no cambia","sube y baja"],a:2,e:"En un cambio de estado todo el calor se usa en cambiar el estado: la temperatura se mantiene."},
+{q:"¿Qué calor (heat) hace falta para calentar 2 kg de agua de 20 °C a 30 °C? (c = 4180 J/kg·K)",o:["8360 J","83 600 J","41 800 J","836 J"],a:1,e:"Q = 2·4180·10 = 83 600 J."},
 {q:"Mezclas 1 kg de agua a 20 °C con 1 kg a 60 °C. ¿Qué temperatura final alcanzan?",o:["40 °C","80 °C","30 °C","50 °C"],a:0,e:"Misma masa y mismo líquido: es la media, 40 °C."},
-{q:"Sin rozamiento, cuando un cuerpo cae, la energía mecánica…",o:["aumenta","disminuye","se conserva","es cero"],a:2,e:"La potencial se transforma en cinética, pero la suma se mantiene."}
+{q:"Sin rozamiento, cuando un cuerpo cae, la energía mecánica (mechanical energy)…",o:["aumenta","disminuye","se conserva","es cero"],a:2,e:"La potencial se transforma en cinética, pero la suma se mantiene."}
 ]}
 ];
 let st={};try{st=JSON.parse(localStorage.getItem('fis4')||'{}')}catch(e){}
