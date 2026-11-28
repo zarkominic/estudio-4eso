@@ -1,0 +1,512 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Física 4º ESO</title>
+<style>
+:root{--bg:#f7f7f4;--card:#ffffff;--ink:#1d2330;--muted:#5d6675;--line:#e3e3dc;--acc:#1f4fa3;--acc2:#e8eefb;--ok:#1d7a46;--okbg:#e6f4ec;--bad:#b3261e;--badbg:#fbeaea;--warn:#fff6db}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14171d;--card:#1c2029;--ink:#e8eaee;--muted:#9aa3b2;--line:#2c3240;--acc:#7da6f0;--acc2:#22304a;--ok:#5cc58b;--okbg:#17301f;--bad:#f08b84;--badbg:#3a1d1b;--warn:#332c14}}
+:root[data-theme="dark"]{--bg:#14171d;--card:#1c2029;--ink:#e8eaee;--muted:#9aa3b2;--line:#2c3240;--acc:#7da6f0;--acc2:#22304a;--ok:#5cc58b;--okbg:#17301f;--bad:#f08b84;--badbg:#3a1d1b;--warn:#332c14}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{padding:20px 16px 8px;max-width:960px;margin:auto}
+h1{margin:0;font-size:1.5rem}
+.sub{color:var(--muted);font-size:.95rem}
+.bar{height:8px;background:var(--line);border-radius:99px;margin:12px 0 4px;overflow:hidden}
+.bar>i{display:block;height:100%;background:var(--acc);width:0;transition:width .3s}
+nav{max-width:960px;margin:auto;padding:8px 16px;display:flex;gap:8px;flex-wrap:wrap}
+nav button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:6px 12px;font-size:.9rem;cursor:pointer}
+nav button.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+nav button .dot{display:inline-block;margin-left:6px;font-size:.8rem;opacity:.8}
+main{max-width:960px;margin:auto;padding:8px 16px 48px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;margin:12px 0}
+.tabs{display:flex;gap:8px;margin:8px 0}
+.tabs button{flex:1;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-weight:600;cursor:pointer}
+.tabs button.on{background:var(--acc2);border-color:var(--acc);color:var(--acc)}
+h2{margin:.2em 0 .4em;font-size:1.25rem}
+h3{margin:1em 0 .3em;font-size:1.05rem;color:var(--acc)}
+.f{font-family:ui-monospace,Menlo,Consolas,monospace;background:var(--acc2);padding:2px 6px;border-radius:5px;white-space:nowrap}
+.box{border-left:4px solid var(--acc);background:var(--acc2);padding:8px 12px;border-radius:6px;margin:8px 0}
+.warn{border-left:4px solid var(--bad);background:var(--warn);padding:8px 12px;border-radius:6px;margin:8px 0}
+.q{font-weight:600;margin-bottom:10px}
+.opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;font-size:1rem}
+.opt:hover:not(:disabled){border-color:var(--acc)}
+.opt.ok{background:var(--okbg);border-color:var(--ok)}
+.opt.bad{background:var(--badbg);border-color:var(--bad)}
+.exp{margin-top:10px;padding:10px 12px;border-radius:10px;background:var(--acc2);font-size:.95rem}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.btn{border:0;background:var(--acc);color:#fff;padding:10px 16px;border-radius:10px;font-weight:600;cursor:pointer}
+.btn.sec{background:var(--card);color:var(--acc);border:1px solid var(--acc)}
+.muted{color:var(--muted);font-size:.9rem}
+ul{padding-left:20px}
+.simwrap{position:relative;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#dde7f3}
+.simwrap canvas.gl{display:block;width:100%;height:420px}
+.hud{background:#151c2c;color:#eef2f8;padding:10px 12px;font:15px/1.6 ui-monospace,Menlo,Consolas,monospace;border-top:1px solid #2a3550}
+@media (max-width:600px){.simwrap canvas.gl{height:62vh;min-height:360px;max-height:520px}.hud{font-size:14px}main{padding:8px 8px 48px}.card{padding:12px}}
+.ctrl{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px 16px;margin:12px 0}
+.ctrl label{font-size:.9rem;color:var(--muted);display:block}
+.ctrl input[type=range]{width:100%;accent-color:var(--acc)}
+.ctrl .val{font-weight:700;color:var(--ink)}
+.chk{display:flex;gap:14px;flex-wrap:wrap;font-size:.9rem;margin:6px 0}
+.graph{width:100%;height:220px;display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;margin-top:10px}
+.pred{border-left:4px solid #c88a00;background:var(--warn);padding:8px 12px;border-radius:6px;margin:8px 0;font-size:.95rem}
+.leg{display:flex;gap:12px;flex-wrap:wrap;font-size:.85rem;margin-top:6px}
+.leg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:4px;vertical-align:-1px}
+</style>
+</head>
+<body>
+<header>
+<h1>Física 4º ESO</h1>
+<div class="sub">Cinemática, dinámica, energía y calor. Lee la lección y luego pon a prueba lo que sabes.</div>
+<div class="bar"><i id="pbar"></i></div>
+<div class="muted" id="ptext"></div>
+</header>
+<nav id="nav"></nav>
+<main id="main"></main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+/* Simulaciones three.js: una por tema */
+let SIM=null;
+function stopSim(){if(SIM){SIM.stop();SIM=null}}
+function fmt(x,d=2){return (Math.abs(x)<1e-9?0:x).toFixed(d).replace('.',',')}
+function startSim(i){const root=document.getElementById('simroot');if(!root)return;
+ if(typeof THREE==='undefined'){root.innerHTML='<p class="muted">No se pudo cargar la librería 3D. Comprueba la conexión.</p>';return}
+ SIM=SIMS[i](root);const w=root.querySelector('.simwrap');const f=document.createElement('div');f.className='box';f.innerHTML='<b>Fórmulas y símbolos</b><br>'+FORMS[i];w.after(f)}
+const FORMS=[
+'<b>Δx</b> (se lee «incremento de x») es el <b>desplazamiento</b>: la flecha verde, en línea recta del punto de salida al de llegada. <span class="f">Δx = x − x₀</span><br>La <b>distancia recorrida</b> (amarillo) es lo que mide el camino. Solo coinciden si el movimiento es en línea recta y sin dar la vuelta.',
+'<span class="f">x = x₀ + v·t</span><br>Coche azul: x = v·t (sale de 0 m). Coche rojo: x = 200 − v·t (sale de 200 m y va hacia atrás, por eso resta).<br>Se cruzan cuando <span class="f">x_azul = x_rojo</span>, es decir t = 200 / (v_azul + v_rojo).',
+'<span class="f">x = x₀ + v₀·t + ½·a·t²</span> &nbsp; <span class="f">v = v₀ + a·t</span><br><b>v</b> = velocidad (flecha verde), <b>a</b> = aceleración (flecha naranja). Si a y v apuntan en sentidos opuestos, el coche frena.',
+'<span class="f">y = y₀ + v₀·t − ½·g·t²</span> &nbsp; <span class="f">v = v₀ − g·t</span> &nbsp; g = 9,8 m/s²<br>Altura máxima cuando <b>v = 0</b>: t = v₀/g. La flecha <b>g</b> nunca cambia: la aceleración es siempre −9,8 m/s², también arriba.',
+'<span class="f">ω = rpm · 2π/60</span> &nbsp; <span class="f">f = 1/T</span> &nbsp; <span class="f">v = ω·r</span> &nbsp; <span class="f">aₙ = v²/r = ω²·r</span><br><b>ω</b> = velocidad angular (rad/s), <b>v</b> = velocidad lineal (tangente, verde), <b>aₙ</b> = aceleración normal (hacia el centro, roja). La tangencial aₜ = 0.',
+'<span class="f">P = m·g</span> &nbsp; <span class="f">Px = P·sin α</span> &nbsp; <span class="f">Py = P·cos α</span> &nbsp; <span class="f">N = Py</span> &nbsp; <span class="f">Fr = μ·N</span><br><span class="f">a = (Px − Fr) / m</span>. <b>P</b> peso, <b>N</b> normal, <b>Fr</b> rozamiento, <b>α</b> ángulo del plano, <b>μ</b> coeficiente de rozamiento.',
+'<span class="f">Fe = k·Δx</span> (ley de Hooke) &nbsp; <span class="f">P = m·g</span><br>En equilibrio <span class="f">k·Δx = m·g</span>, así que Δx = m·g/k. <b>Δx</b> es lo que se estira el muelle (desde la línea amarilla), <b>k</b> la constante del muelle (N/m), <b>Fe</b> la fuerza elástica.',
+'<span class="f">Ec = ½·m·v²</span> &nbsp; <span class="f">Ep = m·g·h</span> &nbsp; <span class="f">Em = Ec + Ep</span><br>Sin rozamiento Em se conserva y la bola vuelve a la misma altura. Con rozamiento: <span class="f">W_roz = Em_final − Em_inicial</span>, y esa energía se convierte en calor.'
+];
+
+/* ---------- utilidades ---------- */
+function ui(root,html){root.innerHTML=html;return id=>root.querySelector('#'+id)}
+function stage(root,camPos,target){
+ const wrap=root.querySelector('.simwrap');const cv=document.createElement('canvas');cv.className='gl';wrap.prepend(cv);
+ const ren=new THREE.WebGLRenderer({canvas:cv,antialias:true});ren.setPixelRatio(Math.min(devicePixelRatio,2));
+ ren.shadowMap.enabled=true;ren.shadowMap.type=THREE.PCFSoftShadowMap;ren.outputEncoding=THREE.sRGBEncoding;
+ const scene=new THREE.Scene();scene.background=new THREE.Color(0xdde7f3);scene.fog=new THREE.Fog(0xdde7f3,35,80);
+ const cam=new THREE.PerspectiveCamera(45,1,0.1,200);cam.position.set(...camPos);const tg=new THREE.Vector3(...target);cam.lookAt(tg);
+ scene.add(new THREE.HemisphereLight(0xffffff,0x8090a8,0.85));
+ const sun=new THREE.DirectionalLight(0xffffff,0.9);sun.position.set(8,18,10);sun.castShadow=true;sun.shadow.mapSize.set(1024,1024);
+ Object.assign(sun.shadow.camera,{left:-25,right:25,top:25,bottom:-25});scene.add(sun);
+ function size(){const w=cv.clientWidth,h=cv.clientHeight;ren.setSize(w,h,false);cam.aspect=w/h;const k=Math.max(1,1.05/cam.aspect);cam.fov=2*Math.atan(Math.tan(22.5*Math.PI/180)*k)*180/Math.PI;cam.updateProjectionMatrix()}
+ size();addEventListener('resize',size);
+ // arrastrar para girar la cámara (ratón o dedo)
+ let drag=null,yaw=Math.atan2(cam.position.x-tg.x,cam.position.z-tg.z),dist=cam.position.distanceTo(tg),pitch=Math.asin((cam.position.y-tg.y)/dist);
+ function place(){cam.position.set(tg.x+dist*Math.cos(pitch)*Math.sin(yaw),tg.y+dist*Math.sin(pitch),tg.z+dist*Math.cos(pitch)*Math.cos(yaw));cam.lookAt(tg)}
+ cv.addEventListener('pointerdown',e=>{drag=[e.clientX,e.clientY];cv.setPointerCapture(e.pointerId)});
+ cv.addEventListener('pointermove',e=>{if(!drag)return;yaw-=(e.clientX-drag[0])*0.008;pitch=Math.max(0.05,Math.min(1.4,pitch+(e.clientY-drag[1])*0.006));drag=[e.clientX,e.clientY];place()});
+ cv.addEventListener('pointerup',()=>drag=null);cv.style.touchAction='pan-y';
+ let raf=0,last=performance.now(),step=null;
+ function loop(now){const dt=Math.min(0.05,(now-last)/1000);last=now;if(step)step(dt);ren.render(scene,cam);raf=requestAnimationFrame(loop)}
+ raf=requestAnimationFrame(loop);
+ return{scene,cam,ren,onStep(f){step=f},stop(){cancelAnimationFrame(raf);removeEventListener('resize',size);ren.dispose()}}
+}
+function mat(c,o={}){return new THREE.MeshStandardMaterial(Object.assign({color:c,roughness:.55,metalness:.1},o))}
+function ground(scene,w=60,d=30,c=0xc4cfdd){const g=new THREE.Mesh(new THREE.PlaneGeometry(w,d),mat(c,{roughness:.95}));g.rotation.x=-Math.PI/2;g.receiveShadow=true;scene.add(g);
+ const grid=new THREE.GridHelper(w,w/2,0xa9b6c8,0xb6c1d1);grid.position.y=0.01;scene.add(grid);return g}
+function label(txt,color){const c=document.createElement('canvas');c.width=256;c.height=128;const x=c.getContext('2d');x.font='bold 80px system-ui,sans-serif';x.textAlign='center';x.textBaseline='middle';x.lineWidth=12;x.strokeStyle='#ffffff';x.strokeText(txt,128,64);x.fillStyle=color;x.fillText(txt,128,64);
+ const sp=new THREE.Sprite(new THREE.SpriteMaterial({map:new THREE.CanvasTexture(c),depthTest:false}));sp.scale.set(2.2,1.1,1);sp.renderOrder=10;return sp}
+function arrow(scene,color,txt){const a=new THREE.ArrowHelper(new THREE.Vector3(1,0,0),new THREE.Vector3(),1,color,0.5,0.3);const lb=txt?label(txt,'#'+new THREE.Color(color).getHexString()):null;if(lb)scene.add(lb);
+ a.line.material.linewidth=3;scene.add(a);
+ // flecha gruesa: cilindro
+ const shaft=new THREE.Mesh(new THREE.CylinderGeometry(0.11,0.11,1,12),new THREE.MeshBasicMaterial({color,depthTest:false}));a.cone.scale.set(1.6,1,1.6);a.cone.material.depthTest=false;a.line.material.depthTest=false;a.renderOrder=shaft.renderOrder=a.cone.renderOrder=9;scene.add(shaft);
+ return{set(from,vec){const L=vec.length();if(L<0.02){a.visible=shaft.visible=false;if(lb)lb.visible=false;return}a.visible=shaft.visible=true;if(lb){lb.visible=true;lb.position.copy(from).addScaledVector(vec.clone().normalize(),L+0.55)}
+  const dir=vec.clone().normalize();const head=Math.min(0.6,L*0.45);a.position.copy(from);a.setDirection(dir);a.setLength(L,head,head*0.6);
+  shaft.scale.set(1,Math.max(0.001,L-head),1);shaft.position.copy(from).addScaledVector(dir,(L-head)/2);shaft.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),dir)},
+  show(v){if(!v){a.visible=shaft.visible=false;if(lb)lb.visible=false}}}}
+function car(color){const g=new THREE.Group();const b=new THREE.Mesh(new THREE.BoxGeometry(2.2,0.7,1.1),mat(color,{metalness:.3,roughness:.35}));b.position.y=0.65;b.castShadow=true;g.add(b);
+ const t=new THREE.Mesh(new THREE.BoxGeometry(1.2,0.5,1),mat(0xdde6f5,{metalness:.5,roughness:.15}));t.position.set(-0.1,1.2,0);t.castShadow=true;g.add(t);
+ const wg=new THREE.CylinderGeometry(0.32,0.32,0.25,20);const wm=mat(0x111111);g.wheels=[];
+ for(const [x,z] of [[-0.7,0.55],[0.7,0.55],[-0.7,-0.55],[0.7,-0.55]]){const w=new THREE.Mesh(wg,wm);w.rotation.x=Math.PI/2;w.position.set(x,0.32,z);w.castShadow=true;g.add(w);g.wheels.push(w)}
+ return g}
+function graph(cv,{series,xmax,ymin,ymax,xl,yl,marks=[]}){
+ const r=Math.min(devicePixelRatio,2),W=cv.clientWidth,H=cv.clientHeight;cv.width=W*r;cv.height=H*r;const c=cv.getContext('2d');c.scale(r,r);
+ const cs=getComputedStyle(document.documentElement),ink=cs.getPropertyValue('--muted'),line=cs.getPropertyValue('--line');
+ const L=48,R=12,Tp=12,B=30,px=x=>L+(W-L-R)*x/xmax,py=y=>Tp+(H-Tp-B)*(1-(y-ymin)/(ymax-ymin||1));
+ c.strokeStyle=line;c.lineWidth=1;c.font='13px system-ui';c.fillStyle=ink;
+ for(let k=0;k<=4;k++){const y=ymin+(ymax-ymin)*k/4;c.beginPath();c.moveTo(L,py(y));c.lineTo(W-R,py(y));c.stroke();c.fillText(fmt(y,ymax-ymin<10?1:0),4,py(y)+4)}
+ for(let k=0;k<=5;k++){const x=xmax*k/5;c.fillText(fmt(x,xmax<10?1:0),px(x)-6,H-12)}
+ c.fillText(xl,W-R-28,H-2);c.save();c.translate(10,Tp+40);c.fillText(yl,0,0);c.restore();
+ if(ymin<0&&ymax>0){c.strokeStyle=ink;c.beginPath();c.moveTo(L,py(0));c.lineTo(W-R,py(0));c.stroke()}
+ for(const s of series){c.strokeStyle=s.color;c.lineWidth=3.5;c.beginPath();s.pts.forEach((p,k)=>k?c.lineTo(px(p[0]),py(p[1])):c.moveTo(px(p[0]),py(p[1])));c.stroke()}
+ for(const m of marks){c.fillStyle=m.color||'#fff';c.beginPath();c.arc(px(m.x),py(m.y),5,0,7);c.fill();if(m.t){c.fillStyle=ink;c.fillText(m.t,Math.min(px(m.x)+8,W-120),py(m.y)-8)}}
+}
+function slider(id,label,min,max,step,val,unit){return `<div><label>${label}: <span class="val" id="${id}v">${fmt(val,step<1?(step<0.1?2:1):0)}</span> ${unit}</label><input type="range" id="${id}" min="${min}" max="${max}" step="${step}" value="${val}"></div>`}
+function bindSliders(q,ids,cb){ids.forEach(id=>{const el=q(id);const st=parseFloat(el.step);el.addEventListener('input',()=>{q(id+'v').textContent=fmt(+el.value,st<1?(st<0.1?2:1):0);cb()})})}
+const shell=(pred,ctrl,extra='')=>`<div class="pred"><b>Antes de empezar, predice:</b> ${pred}</div>
+<div class="simwrap"><div class="hud" id="hud"></div></div><div class="muted" style="margin-top:4px">Arrastra la escena con el dedo para girar la cámara.</div>
+<div class="ctrl">${ctrl}</div>${extra}`;
+const buttons=`<div class="row"><button class="btn" id="play">▶ Empezar</button><button class="btn sec" id="reset">↺ Reiniciar</button></div>`;
+function playReset(q,onPlay,onReset){let run=false;q('play').onclick=()=>{run=!run;q('play').textContent=run?'⏸ Pausa':'▶ Seguir';onPlay(run)};
+ q('reset').onclick=()=>{run=false;q('play').textContent='▶ Empezar';onReset()};return{get run(){return run},stop(){run=false;q('play').textContent='▶ Empezar'}}}
+
+const SIMS=[
+/* 1. Trayectoria vs desplazamiento */
+root=>{const q=ui(root,shell('si la bola da la vuelta entera y vuelve al punto de salida, ¿cuánto valdrá su desplazamiento? ¿Y la distancia recorrida?',
+ slider('sp','Recorrido',0,100,1,0,'%')+`<div><label>Trayectoria</label><select id="ty" style="width:100%;padding:8px;border-radius:8px"><option value="0">Curva abierta</option><option value="1">Vuelta cerrada</option></select></div>`,
+ `<div class="leg"><span><i style="background:#ffb020"></i>Trayectoria (path)</span><span><i style="background:#18a058"></i>Δx: desplazamiento (displacement)</span></div>`+buttons));
+ const S=stage(root,[0,19,12],[0,0,0]);ground(S.scene);
+ const ball=new THREE.Mesh(new THREE.SphereGeometry(0.6,32,16),mat(0x2f7df6,{metalness:.2,roughness:.25}));ball.castShadow=true;S.scene.add(ball);
+ const start=new THREE.Mesh(new THREE.CylinderGeometry(0.5,0.5,0.1,24),mat(0xff5577));S.scene.add(start);
+ const disp=arrow(S.scene,0x18a058,'Δx');let curve,full,done;
+ const pathMat=new THREE.LineDashedMaterial({color:0x51607a,dashSize:0.4,gapSize:0.25}),doneMat=new THREE.MeshBasicMaterial({color:0xf59e0b});let pathLine,doneTube;
+ function build(){if(pathLine)S.scene.remove(pathLine);
+  const P=q('ty').value==='1'?[[-6,0,2],[-2,0,-5],[5,0,-4],[7,0,2],[1,0,5]]:[[-8,0,3],[-4,0,-4],[0,0,2],[4,0,-5],[8,0,1]];
+  curve=new THREE.CatmullRomCurve3(P.map(p=>new THREE.Vector3(...p)),q('ty').value==='1');full=curve.getLength();
+  pathLine=new THREE.Line(new THREE.BufferGeometry().setFromPoints(curve.getPoints(200)),pathMat);pathLine.computeLineDistances();pathLine.position.y=0.05;S.scene.add(pathLine);upd()}
+ function upd(){const u=+q('sp').value/100;const p=curve.getPointAt(Math.min(u,0.9999));const p0=curve.getPointAt(0);
+  ball.position.set(p.x,0.45,p.z);start.position.set(p0.x,0.05,p0.z);
+  if(doneTube){S.scene.remove(doneTube);doneTube.geometry.dispose()}
+  if(u>0.005){const pts=curve.getPoints(200).slice(0,Math.max(2,Math.round(200*u)+1));doneTube=new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts),120,0.16,8),doneMat);doneTube.position.y=0.1;S.scene.add(doneTube)}
+  const d=new THREE.Vector3(p.x-p0.x,0,p.z-p0.z);disp.set(new THREE.Vector3(p0.x,0.6,p0.z),d);
+  q('hud').innerHTML=`Distancia recorrida (amarillo): <b>${fmt(full*u,1)} m</b><br>Desplazamiento Δx (verde): <b>${fmt(d.length(),1)} m</b>`}
+ let run=false,U=0;const pr=playReset(q,r=>run=r,()=>{U=0;q('sp').value=0;q('spv').textContent='0';upd()});
+ bindSliders(q,['sp'],upd);q('ty').onchange=build;build();
+ q('sp').addEventListener('input',()=>U=+q('sp').value);S.onStep(dt=>{if(!pr.run)return;U+=dt*14;if(U>=100){U=100;pr.stop()}q('sp').value=U;q('spv').textContent=fmt(U,0);upd()});return S},
+
+/* 2. MRU: encuentro */
+root=>{const q=ui(root,shell('si los dos coches van a la misma velocidad, ¿dónde se cruzan? ¿Y si el rojo va el doble de rápido?',
+ slider('va','Velocidad coche azul (sale de 0 m)',1,30,1,12,'m/s')+slider('vb','Velocidad coche rojo (sale de 200 m)',1,30,1,8,'m/s'),
+ buttons+`<canvas class="graph" id="g"></canvas><div class="leg"><span><i style="background:#4ea1ff"></i>x azul = v·t</span><span><i style="background:#ff5a5a"></i>x rojo = 200 − v·t</span></div>`));
+ const S=stage(root,[0,9,18],[0,0,0]);ground(S.scene,70);const D=200,sc=18/D;
+ const road=new THREE.Mesh(new THREE.BoxGeometry(D*sc+4,0.05,3.4),mat(0x1b1f27,{roughness:.9}));road.position.y=0.03;road.receiveShadow=true;S.scene.add(road);
+ for(let k=0;k<=10;k++){const m=new THREE.Mesh(new THREE.BoxGeometry(0.08,0.06,3.4),new THREE.MeshBasicMaterial({color:0x8893a8}));m.position.set(-D*sc/2+k*D*sc/10,0.06,0);S.scene.add(m)}
+ const A=car(0x2f7df6),B=car(0xe5484d);A.scale.setScalar(1.3);B.scale.setScalar(1.3);B.rotation.y=Math.PI;A.position.z=-0.9;B.position.z=0.9;S.scene.add(A,B);
+ const flag=new THREE.Mesh(new THREE.ConeGeometry(0.35,1.4,16),mat(0xffd24a,{emissive:0x553300}));flag.visible=false;S.scene.add(flag);
+ let t=0;const tr=[];
+ function info(){const va=+q('va').value,vb=+q('vb').value,tm=D/(va+vb);return{va,vb,tm,xm:va*tm}}
+ function upd(){const {va,vb,tm,xm}=info();const xa=Math.min(va*t,D),xb=Math.max(D-vb*t,0);
+  A.position.x=-D*sc/2+xa*sc;B.position.x=-D*sc/2+xb*sc;A.wheels.concat(B.wheels).forEach(w=>w.rotation.y=-t*6);
+  flag.visible=t>=tm;flag.position.set(-D*sc/2+xm*sc,0.7,0);
+  q('hud').innerHTML=`t = ${fmt(t,1)} s<br>x azul = ${fmt(xa,1)} m<br>x rojo = ${fmt(xb,1)} m${t>=tm?`<br><b>¡Se cruzan! t = ${fmt(tm,2)} s, x = ${fmt(xm,1)} m</b>`:''}`;
+  const T2=Math.max(tm*1.4,5),N=60;graph(q('g'),{xmax:T2,ymin:0,ymax:D,xl:'t (s)',yl:'x (m)',
+   series:[{color:'#4ea1ff',pts:[...Array(N+1)].map((_,k)=>{const s=T2*k/N;return[s,Math.min(va*s,D)]}).filter(p=>p[0]<=t)},{color:'#ff5a5a',pts:[...Array(N+1)].map((_,k)=>{const s=T2*k/N;return[s,Math.max(D-vb*s,0)]}).filter(p=>p[0]<=t)}],
+   marks:t>=tm?[{x:tm,y:xm,color:'#ffd24a',t:`encuentro (${fmt(tm,1)} s, ${fmt(xm,0)} m)`}]:[]})}
+ const pr=playReset(q,()=>{},()=>{t=0;upd()});bindSliders(q,['va','vb'],()=>{t=0;pr.stop();upd()});upd();
+ S.onStep(dt=>{if(!pr.run)return;t+=dt*2;const {tm}=info();if(t>Math.max(tm*1.3,1)){pr.stop()}upd()});return S},
+
+/* 3. MRUA */
+root=>{const q=ui(root,shell('si la aceleración es negativa y la velocidad inicial positiva, ¿qué le pasa al coche? ¿Qué forma tendrá la gráfica v–t?',
+ slider('v0','Velocidad inicial v₀',0,25,1,5,'m/s')+slider('ac','Aceleración a',-4,4,0.5,2,'m/s²'),
+ `<div class="chk"><label><input type="checkbox" id="cv" checked> Vector velocidad</label><label><input type="checkbox" id="ca" checked> Vector aceleración</label></div>`+buttons+
+ `<canvas class="graph" id="g1"></canvas><div class="leg"><span><i style="background:#4ea1ff"></i>x–t: parábola</span></div><canvas class="graph" id="g2"></canvas><div class="leg"><span><i style="background:#3fd27f"></i>v–t: recta (su pendiente es a)</span></div>`));
+ const S=stage(root,[0,5,11],[4,0.5,0]);ground(S.scene,90);const X0=-10,sc=0.2,TM=8;
+ const road=new THREE.Mesh(new THREE.BoxGeometry(80,0.05,3.4),mat(0x1b1f27,{roughness:.9}));road.position.set(20,0.03,0);road.receiveShadow=true;S.scene.add(road);
+ for(let k=0;k<=15;k++){const m=new THREE.Mesh(new THREE.BoxGeometry(0.08,0.06,3.4),new THREE.MeshBasicMaterial({color:0x8893a8}));m.position.set(X0+k*10*sc,0.06,0);S.scene.add(m)}
+ const C=car(0x2f7df6);C.scale.setScalar(1.3);S.scene.add(C);const av=arrow(S.scene,0x18a058,'v'),aa=arrow(S.scene,0xe06a00,'a');
+ const ghosts=[];let t=0;
+ function st(t){const v0=+q('v0').value,a=+q('ac').value;let ts=t;if(a<0&&v0>0){const tp=v0/(-a);if(t>tp)ts=tp}
+  return{x:v0*ts+0.5*a*ts*ts,v:v0+a*ts,a,v0}}
+ function upd(){const {x,v,a,v0}=st(t);C.position.x=X0+x*sc;S.cam.position.x=C.position.x+1;S.cam.lookAt(C.position.x+3,0.8,0);C.wheels.forEach(w=>w.rotation.y=-x*1.5);
+  av.set(new THREE.Vector3(C.position.x,2.1,0),new THREE.Vector3(v*0.18,0,0));aa.set(new THREE.Vector3(C.position.x,2.8,0),new THREE.Vector3(a*0.6,0,0));
+  if(!q('cv').checked)av.show(false);if(!q('ca').checked)aa.show(false);
+  q('hud').innerHTML=`t = ${fmt(t,1)} s<br>x = ${fmt(x,1)} m<br>v = ${fmt(v,1)} m/s<br>a = ${fmt(a,1)} m/s²${v<=0.001&&a<0&&t>0?'<br><b>Se ha parado (v = 0)</b>':''}`;
+  const N=80,P=[...Array(N+1)].map((_,k)=>TM*k/N).filter(s=>s<=t);
+  const xs=[...Array(N+1)].map((_,k)=>st(TM*k/N).x),vs=[...Array(N+1)].map((_,k)=>st(TM*k/N).v);
+  graph(q('g1'),{xmax:TM,ymin:0,ymax:Math.max(10,...xs),xl:'t (s)',yl:'x (m)',series:[{color:'#4ea1ff',pts:P.map(s=>[s,st(s).x])}]});
+  graph(q('g2'),{xmax:TM,ymin:Math.min(0,...vs),ymax:Math.max(5,...vs),xl:'t (s)',yl:'v (m/s)',series:[{color:'#3fd27f',pts:P.map(s=>[s,st(s).v])}]})}
+ const pr=playReset(q,()=>{},()=>{t=0;upd()});bindSliders(q,['v0','ac'],()=>{t=0;pr.stop();upd()});['cv','ca'].forEach(id=>q(id).onchange=upd);upd();
+ S.onStep(dt=>{if(!pr.run)return;t+=dt;if(t>=TM){t=TM;pr.stop()}upd()});return S},
+
+/* 4. Lanzamiento vertical */
+root=>{const q=ui(root,shell('en el punto más alto, ¿cuánto vale la velocidad? ¿Y la aceleración? ¿Es cero también?',
+ slider('v0','Velocidad inicial hacia arriba v₀',0,20,1,12,'m/s')+slider('y0','Altura inicial y₀',0,10,0.5,1.5,'m'),
+ `<div class="chk"><label><input type="checkbox" id="cv" checked> Vector velocidad</label><label><input type="checkbox" id="ca" checked> Vector aceleración (g)</label><label><input type="checkbox" id="cg" checked> Rastro cada 0,2 s</label></div>`+buttons+
+ `<canvas class="graph" id="g"></canvas><div class="leg"><span><i style="background:#4ea1ff"></i>altura y–t</span><span><i style="background:#3fd27f"></i>velocidad v–t</span></div>`));
+ const S=stage(root,[5,5,10],[0,3.5,0]);ground(S.scene,40);const g=9.8,sc=0.5;
+ const tower=new THREE.Mesh(new THREE.BoxGeometry(1.6,1,1.6),mat(0x6b7a99));tower.castShadow=tower.receiveShadow=true;S.scene.add(tower);
+ const ruler=new THREE.Group();for(let k=0;k<=30;k+=2){const m=new THREE.Mesh(new THREE.BoxGeometry(k%10?0.3:0.6,0.04,0.04),new THREE.MeshBasicMaterial({color:k%10?0x51607a:0x1d2330}));m.position.set(-2.2,k*sc,0);ruler.add(m)}
+ const pole=new THREE.Mesh(new THREE.BoxGeometry(0.06,30*sc,0.06),new THREE.MeshBasicMaterial({color:0x51607a}));pole.position.set(-2.2,15*sc,0);ruler.add(pole);S.scene.add(ruler);
+ const ball=new THREE.Mesh(new THREE.SphereGeometry(0.5,32,16),mat(0xff7a1a,{roughness:.3}));ball.castShadow=true;S.scene.add(ball);
+ const top=new THREE.Mesh(new THREE.TorusGeometry(0.55,0.05,8,32),new THREE.MeshBasicMaterial({color:0xffd24a}));top.rotation.x=Math.PI/2;S.scene.add(top);
+ const av=arrow(S.scene,0x18a058,'v'),ag=arrow(S.scene,0xd0302a,'g');const gm=new THREE.MeshBasicMaterial({color:0xff8a3d,transparent:true,opacity:.35});const ghosts=[];
+ let t=0,lastG=0;
+ function info(){const v0=+q('v0').value,y0=+q('y0').value,tf=(v0+Math.sqrt(v0*v0+2*g*y0))/g;return{v0,y0,tf,tm:v0/g,hm:y0+v0*v0/(2*g)}}
+ function clearG(){ghosts.forEach(m=>S.scene.remove(m));ghosts.length=0;lastG=0}
+ function upd(){const {v0,y0,tf,tm,hm}=info();const tt=Math.min(t,tf);const y=Math.max(0,y0+v0*tt-0.5*g*tt*tt),v=v0-g*tt;
+  tower.scale.y=Math.max(0.01,y0*sc);tower.position.y=y0*sc/2;ball.position.set(0,y*sc+0.35,0);top.position.set(0,hm*sc+0.35,0);top.visible=t>=tm&&v0>0;
+  av.set(new THREE.Vector3(0.9,y*sc+0.35,0),new THREE.Vector3(0,v*0.12,0));ag.set(new THREE.Vector3(-0.9,y*sc+0.35,0),new THREE.Vector3(0,-g*0.12,0));
+  if(!q('cv').checked)av.show(false);if(!q('ca').checked)ag.show(false);
+  q('hud').innerHTML=`t = ${fmt(tt,2)} s<br>y = ${fmt(y,2)} m<br>v = ${fmt(v,2)} m/s ${v>0.05?'(sube)':v<-0.05?'(baja)':'(<b>v = 0: altura máxima</b>)'}<br>a = −9,8 m/s² (siempre)${t>=tm&&v0>0?`<br>Altura máxima ${fmt(hm,2)} m en ${fmt(tm,2)} s`:''}${t>=tf?`<br><b>Suelo: t = ${fmt(tf,2)} s, v = ${fmt(v0-g*tf,2)} m/s</b>`:''}`;
+  const N=80,TM=Math.max(tf,1),P=[...Array(N+1)].map((_,k)=>TM*k/N).filter(s=>s<=tt);
+  graph(q('g'),{xmax:TM,ymin:Math.min(-g*tf+v0,-1),ymax:Math.max(hm,v0,1),xl:'t (s)',yl:'y (m) · v (m/s)',
+   series:[{color:'#4ea1ff',pts:P.map(s=>[s,y0+v0*s-0.5*g*s*s])},{color:'#3fd27f',pts:P.map(s=>[s,v0-g*s])}]})}
+ const pr=playReset(q,()=>{},()=>{t=0;clearG();upd()});bindSliders(q,['v0','y0'],()=>{t=0;clearG();pr.stop();upd()});['cv','ca'].forEach(id=>q(id).onchange=upd);upd();
+ S.onStep(dt=>{if(!pr.run)return;t+=dt*0.8;const {tf}=info();
+  if(q('cg').checked&&t-lastG>=0.2&&t<tf){lastG+=0.2;const m=new THREE.Mesh(new THREE.SphereGeometry(0.2,12,8),gm);m.position.copy(ball.position);m.position.x=0;S.scene.add(m);ghosts.push(m)}
+  if(t>=tf){t=tf;pr.stop()}upd()});return S},
+
+/* 5. MCU */
+root=>{const q=ui(root,shell('si duplicas el radio sin cambiar las rpm, ¿qué le pasa a la velocidad lineal v? ¿Y a ω?',
+ slider('rpm','Velocidad angular',5,120,5,30,'rpm')+slider('r','Radio',0.2,1.5,0.1,0.8,'m'),
+ `<div class="chk"><label><input type="checkbox" id="cv" checked> Velocidad lineal (tangente)</label><label><input type="checkbox" id="ca" checked> Aceleración normal (al centro)</label></div>`+buttons));
+ const S=stage(root,[0,6.5,6.5],[0,0.5,0]);ground(S.scene,30);
+ const base=new THREE.Mesh(new THREE.CylinderGeometry(0.25,0.4,1,24),mat(0x6b7a99));base.position.y=0.5;S.scene.add(base);
+ const rot=new THREE.Group();rot.position.y=1.05;S.scene.add(rot);
+ let disc,rim,dot,spoke;const av=arrow(S.scene,0x18a058,'v'),aa=arrow(S.scene,0xd0302a,'aₙ');
+ const arc=new THREE.Line(new THREE.BufferGeometry(),new THREE.LineBasicMaterial({color:0xc77700}));arc.position.y=1.12;S.scene.add(arc);
+ function build(){rot.clear();const R=+q('r').value*3;
+  disc=new THREE.Mesh(new THREE.CylinderGeometry(R,R,0.12,64),mat(0x8ea3c8,{metalness:.3,roughness:.4}));disc.castShadow=true;disc.receiveShadow=true;rot.add(disc);
+  rim=new THREE.Mesh(new THREE.TorusGeometry(R,0.06,12,80),mat(0x9fb3d9,{metalness:.6,roughness:.2}));rim.rotation.x=Math.PI/2;rim.position.y=0.07;rot.add(rim);
+  spoke=new THREE.Mesh(new THREE.BoxGeometry(R,0.06,0.08),new THREE.MeshBasicMaterial({color:0x1d2330}));spoke.position.set(R/2,0.1,0);rot.add(spoke);
+  dot=new THREE.Mesh(new THREE.SphereGeometry(0.2,24,12),mat(0xffd24a,{emissive:0x443300}));dot.position.set(R,0.15,0);rot.add(dot)}
+ let ang=0,t=0;
+ function upd(){const rpm=+q('rpm').value,r=+q('r').value,R=r*3,w=rpm*2*Math.PI/60,f=rpm/60,T=1/f,v=w*r,an=w*w*r;
+  rot.rotation.y=ang;const p=new THREE.Vector3(R*Math.cos(-ang),1.2,R*Math.sin(-ang));
+  const tan=new THREE.Vector3(-Math.sin(-ang),0,Math.cos(-ang)).multiplyScalar(-1);
+  av.set(p,tan.multiplyScalar(0.25+v*0.35));aa.set(p,new THREE.Vector3(-p.x,0,-p.z).normalize().multiplyScalar(0.25+Math.min(an,60)*0.05));
+  if(!q('cv').checked)av.show(false);if(!q('ca').checked)aa.show(false);
+  const deg=((ang*180/Math.PI)%360+360)%360,pts=[];for(let k=0;k<=40;k++){const a=-ang*k/40%(2*Math.PI);pts.push(new THREE.Vector3(0.6*Math.cos(a),0,0.6*Math.sin(a)))}
+  arc.geometry.setFromPoints(pts);
+  q('hud').innerHTML=`ω = ${fmt(w,2)} rad/s<br>f = ${fmt(f,2)} Hz · T = ${fmt(T,2)} s<br>v = ω·r = ${fmt(v,2)} m/s<br>aₙ = ω²·r = ${fmt(an,2)} m/s² · aₜ = 0<br>t = ${fmt(t,1)} s · vueltas: ${Math.floor(ang/(2*Math.PI))} · φ = ${fmt(deg,0)}°`}
+ const pr=playReset(q,()=>{},()=>{ang=0;t=0;upd()});bindSliders(q,['rpm','r'],()=>{if(disc&&Math.abs(disc.geometry.parameters.radiusTop-+q('r').value*3)>1e-6)build();upd()});
+ ['cv','ca'].forEach(id=>q(id).onchange=upd);build();upd();pr;
+ S.onStep(dt=>{if(!pr.run)return;const w=+q('rpm').value*2*Math.PI/60;ang+=w*dt*0.5;t+=dt*0.5;upd()});return S},
+
+/* 6. Fuerzas en plano inclinado */
+root=>{const q=ui(root,shell('si aumentas el ángulo, ¿la normal sube o baja? ¿Y la componente del peso que lo hace bajar?',
+ slider('al','Ángulo del plano',0,50,1,25,'°')+slider('mu','Coeficiente de rozamiento μ',0,1,0.05,0.3,'')+slider('m','Masa',1,20,1,5,'kg'),
+ `<div class="chk"><label><input type="checkbox" id="cp" checked> Peso P</label><label><input type="checkbox" id="cc" checked> Componentes Pₓ y P_y</label><label><input type="checkbox" id="cn" checked> Normal N</label><label><input type="checkbox" id="cr" checked> Rozamiento F_r</label></div>`+buttons+
+ `<div class="leg"><span><i style="background:#ff5a5a"></i>P</span><span><i style="background:#ffb020"></i>Pₓ, P_y</span><span><i style="background:#4ea1ff"></i>N</span><span><i style="background:#c77dff"></i>F_r</span></div>`));
+ const S=stage(root,[0.5,4.5,12],[0,2,0]);ground(S.scene,40);const g=9.8,Lw=9;
+ let wedge;const box=new THREE.Mesh(new THREE.BoxGeometry(1.2,0.8,1.2),mat(0xf2b134,{roughness:.5}));box.castShadow=true;S.scene.add(box);
+ const aP=arrow(S.scene,0xd0302a,'P'),aPx=arrow(S.scene,0xe08a00,'Px'),aPy=arrow(S.scene,0xe08a00,'Py'),aN=arrow(S.scene,0x1f6fe0,'N'),aF=arrow(S.scene,0x9b3fe0,'Fr');
+ let s=0,v=0;
+ function build(){if(wedge){S.scene.remove(wedge);wedge.geometry.dispose()}const a=+q('al').value*Math.PI/180,H=Lw*Math.tan(a);
+  const sh=new THREE.Shape();sh.moveTo(-Lw/2,0);sh.lineTo(Lw/2,0);sh.lineTo(-Lw/2,Math.max(H,0.01));sh.lineTo(-Lw/2,0);
+  wedge=new THREE.Mesh(new THREE.ExtrudeGeometry(sh,{depth:2.4,bevelEnabled:false}),mat(0x7d8fb3,{roughness:.8}));wedge.position.z=-1.2;wedge.castShadow=wedge.receiveShadow=true;S.scene.add(wedge)}
+ function upd(){const a=+q('al').value*Math.PI/180,mu=+q('mu').value,m=+q('m').value,P=m*g,Px=P*Math.sin(a),Py=P*Math.cos(a),N=Py,Frmax=mu*N;
+  const slides=Px>Frmax,Fr=slides?Frmax:Px,acc=slides?(Px-Fr)/m:0,H=Lw*Math.tan(a),Lp=Lw/Math.cos(a);
+  const dir=new THREE.Vector3(Math.cos(a),-Math.sin(a),0),nrm=new THREE.Vector3(Math.sin(a),Math.cos(a),0);
+  const top=new THREE.Vector3(-Lw/2,H,0),pos=top.clone().addScaledVector(dir,0.8+s).addScaledVector(nrm,0.4);
+  box.position.copy(pos);box.rotation.z=-a;const k=0.045;
+  aP.set(pos,new THREE.Vector3(0,-P*k,0));aPx.set(pos,dir.clone().multiplyScalar(Px*k));aPy.set(pos,nrm.clone().multiplyScalar(-Py*k));
+  aN.set(pos,nrm.clone().multiplyScalar(N*k));aF.set(pos.clone().addScaledVector(nrm,-0.35),dir.clone().multiplyScalar(-Fr*k));
+  if(!q('cp').checked)aP.show(false);if(!q('cc').checked){aPx.show(false);aPy.show(false)}if(!q('cn').checked)aN.show(false);if(!q('cr').checked)aF.show(false);
+  q('hud').innerHTML=`P = m·g = ${fmt(P,1)} N<br>Pₓ = P·sin α = ${fmt(Px,1)} N<br>N = P_y = P·cos α = ${fmt(N,1)} N<br>F_r máx = μ·N = ${fmt(Frmax,1)} N<br>${slides?`<b>Desliza: a = (Pₓ − F_r)/m = ${fmt(acc,2)} m/s²</b>`:'<b>No desliza: Pₓ ≤ μ·N</b>'}<br>v = ${fmt(v,2)} m/s`;
+  return{acc,Lp}}
+ const pr=playReset(q,()=>{},()=>{s=0;v=0;upd()});bindSliders(q,['al','mu','m'],()=>{s=0;v=0;pr.stop();build();upd()});['cp','cc','cn','cr'].forEach(id=>q(id).onchange=upd);build();upd();
+ S.onStep(dt=>{if(!pr.run)return;const {acc,Lp}=upd();v+=acc*dt;s+=v*dt*0.6;if(s>Lp-2){s=Lp-2;pr.stop()}upd()});return S},
+
+/* 7. Muelles, tensión y fuerza centrípeta */
+root=>{const q=ui(root,shell('si duplicas la masa colgada, ¿cuánto más se estira el muelle? ¿Y si duplicas k?',
+ slider('m','Masa colgada',0.1,3,0.1,1,'kg')+slider('k','Constante del muelle k',20,200,10,100,'N/m'),
+ `<div class="chk"><label><input type="checkbox" id="cf" checked> Fuerzas (peso y elástica)</label></div>`+buttons));
+ const S=stage(root,[3,3.5,7.5],[0,3.4,0]);ground(S.scene,30);const g=9.8;
+ const beam=new THREE.Mesh(new THREE.BoxGeometry(4,0.25,1),mat(0x6b7a99));beam.position.y=6.2;beam.castShadow=true;S.scene.add(beam);
+ const post=new THREE.Mesh(new THREE.BoxGeometry(0.25,6.2,0.25),mat(0x6b7a99));post.position.set(-1.9,3.1,0);S.scene.add(post);
+ const springMat=new THREE.MeshStandardMaterial({color:0xcfd8e8,metalness:.8,roughness:.25});let spring;
+ const mass=new THREE.Mesh(new THREE.BoxGeometry(0.9,0.9,0.9),mat(0xe5484d,{roughness:.35}));mass.castShadow=true;S.scene.add(mass);
+ const zero=new THREE.Mesh(new THREE.BoxGeometry(1.6,0.03,0.03),new THREE.MeshBasicMaterial({color:0xc77700}));S.scene.add(zero);
+ const aW=arrow(S.scene,0xd0302a,'P'),aE=arrow(S.scene,0x18a058,'Fe');const L0=1.5,sc=6;let y=0,vy=0;
+ function setSpring(len){if(spring){S.scene.remove(spring);spring.geometry.dispose()}const pts=[];const turns=14;
+  for(let k=0;k<=400;k++){const u=k/400;pts.push(new THREE.Vector3(0.3*Math.cos(u*turns*2*Math.PI),6.1-u*len,0.3*Math.sin(u*turns*2*Math.PI)))}
+  spring=new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts),400,0.04,6),springMat);spring.castShadow=true;S.scene.add(spring)}
+ function upd(){const m=+q('m').value,k=+q('k').value,dx=m*g/k;const len=L0+y*sc;setSpring(len);mass.position.set(0,6.1-len-0.45,0);
+  zero.position.set(0.9,6.1-L0,0);const Fe=k*y;
+  aW.set(new THREE.Vector3(0.7,mass.position.y,0),new THREE.Vector3(0,-m*g*0.12,0));aE.set(new THREE.Vector3(-0.7,mass.position.y,0),new THREE.Vector3(0,Fe*0.12,0));
+  if(!q('cf').checked){aW.show(false);aE.show(false)}
+  q('hud').innerHTML=`Peso P = m·g = ${fmt(m*g,2)} N<br>F elástica = k·Δx = ${fmt(Fe,2)} N<br>Δx actual = ${fmt(y*100,1)} cm<br><b>Equilibrio: Δx = m·g/k = ${fmt(dx*100,1)} cm</b><br><span style="opacity:.8">Línea amarilla: longitud natural</span>`}
+ const pr=playReset(q,()=>{},()=>{y=0;vy=0;upd()});bindSliders(q,['m','k'],()=>{upd()});q('cf').onchange=upd;upd();
+ S.onStep(dt=>{if(!pr.run)return;const m=+q('m').value,k=+q('k').value;for(let i=0;i<4;i++){const a=g-(k/m)*y-1.2*vy;vy+=a*dt/4;y+=vy*dt/4}upd()});return S},
+
+/* 8. Energía */
+root=>{const q=ui(root,shell('sin rozamiento, si sueltas la bola desde 4 m, ¿hasta qué altura sube por el otro lado? ¿Y con rozamiento?',
+ slider('h','Altura inicial',1,6,0.5,4,'m')+slider('mu','Rozamiento μ',0,0.3,0.02,0,'')+slider('m','Masa',1,10,1,2,'kg'),
+ buttons+`<canvas class="graph" id="g" style="height:150px"></canvas><div class="leg"><span><i style="background:#4ea1ff"></i>E. cinética</span><span><i style="background:#3fd27f"></i>E. potencial</span><span><i style="background:#ff8a3d"></i>Calor (rozamiento)</span><span><i style="background:#ccc"></i>E. mecánica</span></div>`));
+ const S=stage(root,[0,5.5,14],[0,2.5,0]);ground(S.scene,40);const g=9.8,K=0.18,XM=Math.sqrt(6.5/K);
+ const f=x=>K*x*x,df=x=>2*K*x;
+ const pts=[];for(let k=0;k<=200;k++){const x=-XM+2*XM*k/200;pts.push(new THREE.Vector3(x,f(x),0))}
+ const track=new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts),300,0.12,10),mat(0x9fb3d9,{metalness:.6,roughness:.25}));track.castShadow=true;S.scene.add(track);
+ const rail2=track.clone();rail2.position.z=0.7;S.scene.add(rail2);track.position.z=-0.7;
+ const ball=new THREE.Mesh(new THREE.SphereGeometry(0.55,32,16),mat(0xff7a1a,{roughness:.3}));ball.castShadow=true;S.scene.add(ball);
+ const mk=new THREE.Mesh(new THREE.BoxGeometry(2*XM,0.03,0.03),new THREE.MeshBasicMaterial({color:0xc77700}));S.scene.add(mk);
+ let x,vs,heat;
+ function reset(){x=-Math.sqrt(+q('h').value/K);vs=0;heat=0;upd()}
+ function upd(){const m=+q('m').value,h0=+q('h').value,y=f(x),th=Math.atan(df(x)),n=new THREE.Vector3(-Math.sin(th),Math.cos(th),0);
+  ball.position.set(x,y,0).addScaledVector(n,0.65);mk.position.set(0,h0,0);
+  const Ec=0.5*m*vs*vs,Ep=m*g*y,E0=m*g*h0;
+  q('hud').innerHTML=`altura = ${fmt(y,2)} m<br>v = ${fmt(Math.abs(vs),2)} m/s<br>Ec = ½mv² = ${fmt(Ec,0)} J<br>Ep = mgh = ${fmt(Ep,0)} J<br>Em = ${fmt(Ec+Ep,0)} J · calor = ${fmt(heat,0)} J`;
+  const cv=q('g'),r=Math.min(devicePixelRatio,2),W=cv.clientWidth,H=cv.clientHeight;cv.width=W*r;cv.height=H*r;const c=cv.getContext('2d');c.scale(r,r);
+  const bars=[['Ec',Ec,'#4ea1ff'],['Ep',Ep,'#3fd27f'],['Calor',heat,'#ff8a3d'],['Em',Ec+Ep,'#cccccc']],bw=(W-40)/4;
+  c.font='14px system-ui';c.fillStyle=getComputedStyle(document.documentElement).getPropertyValue('--muted');
+  bars.forEach((b,i)=>{const hh=(H-36)*Math.max(0,b[1])/E0;c.fillStyle=b[2];c.fillRect(20+i*bw+8,H-20-hh,bw-16,hh);c.fillStyle=getComputedStyle(document.documentElement).getPropertyValue('--muted');c.fillText(b[0],20+i*bw+8,H-6)});
+  c.strokeStyle='#ffd24a';c.setLineDash([4,4]);c.beginPath();c.moveTo(20,16);c.lineTo(W-20,16);c.stroke();c.setLineDash([]);c.fillText('energía inicial',W-110,12)}
+ const pr=playReset(q,()=>{},reset);bindSliders(q,['h','mu','m'],()=>{pr.stop();reset()});reset();
+ S.onStep(dt=>{if(!pr.run)return;const m=+q('m').value,mu=+q('mu').value;const N=8;
+  for(let i=0;i<N;i++){const h=dt/N,th=Math.atan(df(x));let a=-g*Math.sin(th);const fr=mu*g*Math.cos(th);
+   if(Math.abs(vs)>1e-3)a-=Math.sign(vs)*fr;else if(Math.abs(g*Math.sin(th))<=fr){vs=0;continue}
+   const vn=vs+a*h;const ds=(vs+vn)/2*h;heat+=mu*m*g*Math.cos(th)*Math.abs(ds);vs=vn;x+=ds*Math.cos(th);x=Math.max(-XM,Math.min(XM,x))}
+  upd()});return S}
+];
+
+</script>
+<script>
+const T=[
+{id:"basic",name:"Conceptos básicos",lesson:`
+<h3>Movimiento y sistema de referencia</h3>
+<p>Un cuerpo se mueve si cambia de posición con el tiempo respecto a un <b>sistema de referencia</b> (frame of reference).</p>
+<h3>Trayectoria y desplazamiento</h3>
+<p><b>Trayectoria (path)</b>: la línea que dibuja el cuerpo. <b>Desplazamiento (displacement)</b>: vector en línea recta del punto inicial al final. Si das una vuelta completa a la pista, recorres mucho pero tu desplazamiento es 0.</p>
+<h3>Rapidez y velocidad</h3>
+<p><b>Rapidez (speed)</b>: escalar, solo un número. <b>Velocidad (velocity)</b>: vector, con módulo, dirección y sentido. El signo de v indica el sentido.</p>
+<p>Velocidad media: <span class="f">v = Δx / Δt</span> &nbsp; Aceleración: <span class="f">a = Δv / Δt</span> (m/s²).</p>
+<div class="warn">Antes de operar, todo al Sistema Internacional: m, s, kg, m/s. De km/h a m/s se divide entre 3,6.</div>`,
+qs:[
+{q:"Un coche va a 72 km/h. ¿Cuánto es en m/s?",o:["20 m/s","259,2 m/s","7,2 m/s","72 m/s"],a:0,e:"72 ÷ 3,6 = 20 m/s."},
+{q:"Das una vuelta completa a una pista de 400 m. ¿Cuál es tu desplazamiento?",o:["400 m","0 m","200 m","No se puede saber"],a:1,e:"Acabas en el mismo punto donde empezaste: el desplazamiento (de inicio a fin en línea recta) es 0. La trayectoria sí mide 400 m."},
+{q:"¿Qué diferencia hay entre rapidez (speed) y velocidad (velocity)?",o:["Ninguna","La velocidad es un vector y la rapidez un escalar","La rapidez es un vector","La velocidad no tiene unidades"],a:1,e:"La velocidad tiene módulo, dirección y sentido. La rapidez es solo un número."},
+{q:"Un guepardo parte del reposo con a = 10 m/s². ¿Qué velocidad tiene a los 1,1 s?",o:["9,1 m/s","11 m/s","10 m/s","110 m/s"],a:1,e:"v = v₀ + a·t = 0 + 10·1,1 = 11 m/s (39,6 km/h)."},
+{q:"¿Qué indica una velocidad negativa?",o:["Que el cuerpo está frenando","Que el cuerpo se mueve en sentido contrario al eje positivo","Que hay un error","Que está parado"],a:1,e:"El signo de la velocidad indica el sentido del movimiento, no que frene."}
+]},
+{id:"ulm",name:"MRU",lesson:`
+<p><b>MRU (ULM)</b>: trayectoria recta y velocidad constante, así que a = 0.</p>
+<div class="box"><span class="f">x = x₀ + v·t</span></div>
+<p>Gráfica x–t: <b>recta</b>, y su pendiente es la velocidad. Gráfica v–t: <b>línea horizontal</b>.</p>
+<h3>Leer una gráfica x–t</h3>
+<ul><li>Donde corta el eje x está x₀.</li><li>Tramo horizontal: el cuerpo está parado.</li><li>Pendiente negativa: vuelve hacia atrás.</li></ul>
+<h3>Encuentros</h3>
+<p>1) Un mismo origen y un mismo reloj para los dos. 2) Una ecuación para cada uno (si va hacia el origen, v negativa). 3) Se igualan las posiciones: x₁ = x₂.</p>
+<div class="box">Madrid–Barcelona, 600 km. Un tren sale de Madrid a 120 km/h y otro de Barcelona a 80 km/h.<br>x₁ = 120t ; x₂ = 600 − 80t → 120t = 600 − 80t → t = 3 h, x = 360 km de Madrid.</div>`,
+qs:[
+{q:"En un MRU, ¿cuánto vale la aceleración?",o:["9,8 m/s²","0","Depende de la velocidad","1 m/s²"],a:1,e:"La velocidad es constante, así que no hay aceleración."},
+{q:"¿Qué forma tiene la gráfica x–t de un MRU?",o:["Parábola","Recta","Línea horizontal siempre","Circunferencia"],a:1,e:"x = x₀ + v·t es una recta. Su pendiente es la velocidad."},
+{q:"Un ciclista sale de x₀ = 50 m con v = 5 m/s. ¿Dónde está a los 10 s?",o:["50 m","100 m","500 m","55 m"],a:1,e:"x = 50 + 5·10 = 100 m."},
+{q:"Dos coches salen a la vez de dos pueblos separados 300 km, uno hacia el otro, a 90 y 60 km/h. ¿Cuándo se cruzan?",o:["2 h","3,3 h","5 h","1,5 h"],a:0,e:"x₁ = 90t ; x₂ = 300 − 60t → 150t = 300 → t = 2 h."},
+{q:"En una gráfica x–t hay un tramo horizontal. ¿Qué significa?",o:["Velocidad máxima","El cuerpo está parado","Acelera","Va hacia atrás"],a:1,e:"La posición no cambia con el tiempo: v = 0."},
+{q:"Un tren sale una hora después que otro, desde el mismo sitio. ¿Qué se pone en su ecuación?",o:["t + 1","t − 1","t · 1","Nada cambia"],a:1,e:"Su tiempo en movimiento es una hora menor: x = v·(t − 1)."}
+]},
+{id:"ualm",name:"MRUA",lesson:`
+<p><b>MRUA (UALM)</b>: trayectoria recta y aceleración constante.</p>
+<div class="box"><span class="f">x = x₀ + v₀t + ½at²</span> &nbsp; <span class="f">v = v₀ + at</span> &nbsp; <span class="f">v² = v₀² + 2aΔx</span></div>
+<p>Gráfica x–t: <b>parábola</b>. Gráfica v–t: <b>recta inclinada</b>, y su pendiente es la aceleración.</p>
+<p>Si frena, a es negativa. Se para cuando v = 0.</p>
+<p>La fórmula <span class="f">v² = v₀² + 2aΔx</span> sirve cuando no te dan el tiempo ni te lo piden.</p>
+<div class="box">Una moto arranca con a = 2 m/s² y la adelanta un coche a 15 m/s.<br>Moto: x = t². Coche: x = 15t. Se igualan: t² = 15t → t = 15 s (t = 0 es la salida). x = 225 m. La moto va a 30 m/s.</div>
+<div class="warn">Si uno sale más tarde, en su ecuación se pone (t − retraso). Al resolver la de 2.º grado, descarta los tiempos negativos o anteriores a su salida.</div>`,
+qs:[
+{q:"Un coche parte del reposo con a = 2 m/s². ¿Cuánto tarda en llegar a 90 km/h?",o:["45 s","12,5 s","25 s","180 s"],a:1,e:"90 km/h = 25 m/s. t = (25 − 0) / 2 = 12,5 s."},
+{q:"Un coche a 20 m/s frena con a = −4 m/s². ¿Qué distancia recorre hasta parar?",o:["50 m","5 m","80 m","100 m"],a:0,e:"0 = 20² − 2·4·Δx → Δx = 400 / 8 = 50 m."},
+{q:"¿Qué forma tiene la gráfica v–t de un MRUA?",o:["Parábola","Recta inclinada","Horizontal","Hipérbola"],a:1,e:"v = v₀ + at es una recta. Su pendiente es a."},
+{q:"Desde el reposo, con a = 3 m/s², ¿qué distancia recorre en 4 s?",o:["12 m","24 m","48 m","6 m"],a:1,e:"x = ½·3·4² = 24 m."},
+{q:"Al resolver un encuentro sale t = 19 s y t = 0,8 s, pero uno de los móviles sale en t = 4 s. ¿Qué haces?",o:["Me quedo con los dos","Me quedo con t = 19 s","Me quedo con t = 0,8 s","Los sumo"],a:1,e:"En t = 0,8 s el segundo móvil aún no había salido: esa solución no tiene sentido físico."},
+{q:"Si la aceleración es negativa y la velocidad positiva, el cuerpo…",o:["acelera","frena","va hacia atrás","está parado"],a:1,e:"La aceleración va contra la velocidad, así que el módulo de v disminuye: frena."}
+]},
+{id:"fall",name:"Caída libre",lesson:`
+<p>Es un MRUA con <b>a = −g = −9,8 m/s²</b> si tomamos hacia arriba como positivo.</p>
+<div class="box"><span class="f">y = y₀ + v₀t − 4,9t²</span> &nbsp; <span class="f">v = v₀ − 9,8t</span></div>
+<ul><li><b>Se deja caer (dropped)</b>: v₀ = 0.</li><li><b>Se lanza hacia arriba (thrown upwards)</b>: v₀ positiva.</li><li><b>Altura máxima</b>: cuando v = 0.</li><li><b>Llega al suelo</b>: cuando y = 0 (sale una ecuación de 2.º grado; el tiempo negativo se descarta).</li><li>Velocidad negativa: está bajando.</li><li>A una misma altura pasa dos veces, con la misma velocidad y distinto signo.</li></ul>
+<div class="box">Lanzada desde 1 m a 30 m/s: en la altura máxima 0 = 30 − 9,8t → t = 3,06 s; y = 46,9 m.</div>`,
+qs:[
+{q:"Se deja caer una manzana. ¿Cuánto vale su velocidad inicial?",o:["9,8 m/s","0","Depende de la altura","1 m/s"],a:1,e:"Dejar caer (dropped) significa que no se lanza: v₀ = 0."},
+{q:"Se lanza una pelota hacia arriba a 19,6 m/s. ¿Cuánto tarda en llegar a la altura máxima?",o:["1 s","2 s","19,6 s","4 s"],a:1,e:"En la altura máxima v = 0: 0 = 19,6 − 9,8t → t = 2 s."},
+{q:"Con la misma pelota (19,6 m/s desde el suelo), ¿cuál es la altura máxima?",o:["19,6 m","39,2 m","9,8 m","4,9 m"],a:0,e:"y = 19,6·2 − 4,9·2² = 39,2 − 19,6 = 19,6 m."},
+{q:"Al llegar al suelo sale v = −15 m/s. ¿Qué significa el signo?",o:["Hay un error","Que va hacia abajo","Que frena","Que sube"],a:1,e:"Con hacia arriba positivo, una velocidad negativa indica que se mueve hacia abajo."},
+{q:"Se deja caer un objeto desde 20 m. ¿Cuánto tarda en llegar al suelo?",o:["2,02 s","4,08 s","1 s","20 s"],a:0,e:"0 = 20 − 4,9t² → t = √(20/4,9) ≈ 2,02 s."},
+{q:"¿En qué momento se calcula la altura máxima?",o:["Cuando y = 0","Cuando v = 0","Cuando a = 0","Cuando t = 0"],a:1,e:"En el punto más alto, el cuerpo se detiene un instante: v = 0. La aceleración sigue siendo −9,8."}
+]},
+{id:"ucm",name:"MCU",lesson:`
+<p><b>MCU (UCM)</b>: trayectoria circular con velocidad angular ω constante. Los ángulos van en radianes: 1 vuelta = 2π rad = 360°.</p>
+<div class="box">
+<span class="f">T = 1/f</span> &nbsp; <span class="f">ω = 2πf = 2π/T</span> &nbsp; <span class="f">v = ω·r</span><br><br>
+<span class="f">aₙ = v²/r = ω²·r</span> &nbsp; <span class="f">aₜ = 0</span> &nbsp; <span class="f">φ = φ₀ + ω·t</span></div>
+<ul><li><b>Periodo T</b>: tiempo de una vuelta (s). <b>Frecuencia f</b>: vueltas por segundo (Hz).</li><li>De rpm a rad/s: multiplica por 2π/60.</li><li><b>Velocidad lineal v</b>: tangente a la circunferencia.</li><li><b>Aceleración normal (centrípeta)</b>: apunta al centro y cambia la dirección. La <b>tangencial</b> vale 0 en un MCU porque el módulo de v no cambia.</li><li>Para el ángulo final, quita las vueltas completas.</li></ul>
+<div class="warn">El radio siempre en metros: 30 cm = 0,3 m.</div>`,
+qs:[
+{q:"Una rueda gira a 60 rpm. ¿Cuál es su ω en rad/s?",o:["60 rad/s","2π ≈ 6,28 rad/s","1 rad/s","π rad/s"],a:1,e:"60 rpm = 1 vuelta por segundo = 2π rad/s."},
+{q:"Si f = 4 Hz, ¿cuánto vale el periodo?",o:["4 s","0,25 s","8π s","2 s"],a:1,e:"T = 1/f = 1/4 = 0,25 s."},
+{q:"ω = 10 rad/s y r = 50 cm. ¿Cuál es la velocidad lineal?",o:["500 m/s","5 m/s","0,5 m/s","20 m/s"],a:1,e:"v = ω·r = 10·0,5 = 5 m/s (radio en metros)."},
+{q:"En un MCU, ¿cuánto vale la aceleración tangencial?",o:["ω²r","0","v²/r","g"],a:1,e:"El módulo de la velocidad no cambia, así que aₜ = 0. Solo hay aceleración normal."},
+{q:"¿Hacia dónde apunta la aceleración normal?",o:["Tangente a la trayectoria","Hacia el centro","Hacia fuera","Hacia abajo"],a:1,e:"La aceleración normal o centrípeta apunta siempre al centro de la circunferencia."},
+{q:"ω = 4π rad/s. Empieza en 30° con la vertical. ¿Qué ángulo forma a los 5 s?",o:["30°","20π°","120°","0°"],a:0,e:"Gira 4π·5 = 20π rad, que son 10 vueltas exactas: vuelve a estar a 30°."},
+{q:"Con r = 0,2 m y ω = 5 rad/s, ¿cuál es aₙ?",o:["5 m/s²","1 m/s²","25 m/s²","0,2 m/s²"],a:0,e:"aₙ = ω²·r = 25·0,2 = 5 m/s²."}
+]},
+{id:"forces",name:"Fuerzas y Newton",lesson:`
+<p>Una <b>fuerza</b> produce deformaciones o cambios en el movimiento. Se mide en newtons (N) con un <b>dinamómetro</b>. Es un vector: módulo, dirección, sentido y punto de aplicación.</p>
+<h3>Sumar fuerzas</h3>
+<p>Mismo sentido: se suman. Sentidos opuestos: se restan. Si son perpendiculares: <span class="f">F = √(Fx² + Fy²)</span>. Una fuerza inclinada se descompone: <span class="f">Fx = F·cos α</span> <span class="f">Fy = F·sin α</span>.</p>
+<h3>Leyes de Newton</h3>
+<ul><li><b>1.ª, inercia</b>: si la fuerza neta es 0, sigue en reposo o con MRU.</li><li><b>2.ª, fundamental</b>: <span class="f">ΣF = m·a</span>.</li><li><b>3.ª, acción–reacción</b>: fuerzas iguales y opuestas sobre cuerpos distintos.</li></ul>
+<h3>Fuerzas</h3>
+<ul><li><b>Peso</b> <span class="f">P = m·g</span>, hacia abajo.</li><li><b>Normal</b> N: perpendicular a la superficie. Se saca del eje perpendicular, donde las fuerzas suman 0.</li><li><b>Rozamiento</b> <span class="f">Fr = μ·N</span>, contra el movimiento.</li><li><b>Elástica (Hooke)</b> <span class="f">F = k·Δx</span>.</li><li><b>Tensión</b> T: la fuerza de una cuerda. Se saca de ΣF = m·a.</li><li><b>Centrípeta</b> <span class="f">Fc = m·v²/r</span>, hacia el centro. Es la resultante de las otras, no una fuerza más.</li></ul>
+<div class="box"><b>Método</b>: 1) Dibuja todas las fuerzas. 2) Un eje en la dirección del movimiento. 3) En el eje perpendicular las fuerzas suman 0: de ahí sale N. 4) En el eje del movimiento: ΣF = m·a.</div>`,
+qs:[
+{q:"Un cuerpo se mueve con velocidad constante en línea recta. ¿Cuánto vale la fuerza neta?",o:["Es grande","0","Igual al peso","Depende de la masa"],a:1,e:"Primera ley (inercia): MRU o reposo si la fuerza neta es 0."},
+{q:"Sobre 4 kg actúan 20 N a la derecha y 8 N a la izquierda. ¿Cuál es la aceleración?",o:["7 m/s²","3 m/s²","5 m/s²","2 m/s²"],a:1,e:"F neta = 20 − 8 = 12 N; a = 12 / 4 = 3 m/s² hacia la derecha."},
+{q:"Dos fuerzas perpendiculares de 3 N y 4 N. ¿Cuál es la resultante?",o:["7 N","1 N","5 N","12 N"],a:2,e:"F = √(3² + 4²) = √25 = 5 N."},
+{q:"¿Qué dice la tercera ley de Newton?",o:["F = m·a","Toda acción tiene una reacción igual y opuesta","Los cuerpos tienden a pararse","El peso es m·g"],a:1,e:"Acción–reacción: actúan sobre cuerpos distintos, por eso no se anulan."},
+{q:"¿Cuánto pesa una masa de 10 kg?",o:["10 N","98 N","9,8 N","1 N"],a:1,e:"P = m·g = 10·9,8 = 98 N."},
+{q:"Una caja de 10 kg en el suelo horizontal, μ = 0,3. ¿Cuál es la fuerza de rozamiento máxima?",o:["3 N","29,4 N","98 N","0,3 N"],a:1,e:"N = P = 98 N; Fr = 0,3·98 = 29,4 N."},
+{q:"Tiras de una caja con una cuerda inclinada hacia arriba. La normal…",o:["es mayor que el peso","es menor que el peso","es igual al peso","es 0"],a:1,e:"La componente vertical de la fuerza ayuda a levantar: N = P − F·sin α."}
+]},
+{id:"cases",name:"Planos, muelles y cuerdas",lesson:`
+<h3>Plano horizontal con fuerza inclinada</h3>
+<div class="box">5 kg, F = 20 N a 20°, μ = 0,2.<br>N = mg − F·sin20° = 49 − 6,84 = 42,2 N → Fr = 8,43 N<br>a = (F·cos20° − Fr)/m = (18,8 − 8,43)/5 = 2,07 m/s²</div>
+<h3>Plano inclinado (ángulo α)</h3>
+<p>El peso se descompone: <span class="f">Px = mg·sin α</span> (paralela, lo hace bajar) y <span class="f">Py = mg·cos α</span> (perpendicular). Además <span class="f">N = mg·cos α</span>.</p>
+<p>Bajando con rozamiento: <span class="f">a = (Px − Fr)/m</span>. Sin rozamiento: <span class="f">a = g·sin α</span>. Longitud del plano: <span class="f">L = h / sin α</span>.</p>
+<h3>Muelles</h3>
+<p><span class="f">F = k·Δx</span>. Colgando en equilibrio: k·Δx = m·g. En un plano inclinado sin rozamiento: k·Δx = m·g·sin α.</p>
+<h3>Cuerdas (sin polea)</h3>
+<p>Subir a velocidad constante: T = P. Subir acelerando: <span class="f">T = m(g + a)</span>.</p>
+<h3>Fuerza centrípeta</h3>
+<p>Bola girando con una cuerda en círculo horizontal: <span class="f">T = m·v²/r</span>. Pared de la muerte: la normal es la centrípeta y el rozamiento sujeta el peso. No cae si μ·v²/r ≥ g.</p>`,
+qs:[
+{q:"En un plano inclinado sin rozamiento de 30°, ¿cuál es la aceleración?",o:["9,8 m/s²","4,9 m/s²","8,5 m/s²","0"],a:1,e:"a = g·sin 30° = 9,8·0,5 = 4,9 m/s²."},
+{q:"En un plano inclinado, la normal vale…",o:["m·g","m·g·sin α","m·g·cos α","0"],a:2,e:"La normal compensa la componente perpendicular del peso: N = mg·cos α."},
+{q:"Al colgar 2 kg, un muelle se estira 10 cm. ¿Cuál es k?",o:["0,2 N/m","19,6 N/m","196 N/m","20 N/m"],a:2,e:"k = mg/Δx = 19,6 / 0,1 = 196 N/m (Δx en metros)."},
+{q:"Subes 10 kg con una cuerda a velocidad constante. ¿Cuánto vale la tensión?",o:["0","98 N","10 N","108 N"],a:1,e:"Velocidad constante: a = 0, así que T = P = 98 N."},
+{q:"Subes los mismos 10 kg con a = 2 m/s². ¿Cuál es la tensión?",o:["98 N","118 N","78 N","20 N"],a:1,e:"T − P = m·a → T = 98 + 10·2 = 118 N."},
+{q:"Una bola de 0,5 kg gira con una cuerda, v = 4 m/s, r = 2 m. ¿Cuál es la tensión?",o:["4 N","1 N","8 N","2 N"],a:0,e:"T = m·v²/r = 0,5·16/2 = 4 N."},
+{q:"Un plano inclinado mide 6 m de largo y forma 30°. ¿A qué altura empieza?",o:["6 m","3 m","5,2 m","12 m"],a:1,e:"h = L·sin 30° = 6·0,5 = 3 m."}
+]},
+{id:"energy",name:"Energía y calor",lesson:`
+<div class="box"><span class="f">Ec = ½mv²</span> &nbsp; <span class="f">Ep = mgh</span> &nbsp; <span class="f">Em = Ec + Ep</span> &nbsp; <span class="f">W = F·d·cos α</span></div>
+<ul><li>La energía se mide en <b>julios (J)</b>. Es un escalar.</li><li><b>Fuerzas internas</b> (siempre actúan: peso, elástica, eléctrica) y <b>externas</b> (rozamiento, normal, una persona).</li><li><b>Conservación</b>: sin fuerzas externas que trabajen, Em inicial = Em final. Al caer desde h: <span class="f">v = √(2gh)</span>.</li><li>Con rozamiento: <span class="f">W_roz = Em final − Em inicial</span> (sale negativo).</li></ul>
+<h3>Calor</h3>
+<ul><li>Cambiar la temperatura: <span class="f">Q = m·c·ΔT</span> (c, calor específico).</li><li>Cambiar de estado: <span class="f">Q = m·L</span> (L, calor latente). Mientras cambia de estado, <b>la temperatura no varía</b>.</li><li>Mezclas: <span class="f">Q cedido + Q absorbido = 0</span>, y se despeja la temperatura final.</li><li>Al calentarse, los cuerpos se dilatan; al enfriarse, se contraen.</li></ul>
+<div class="box">Hielo de −20 °C a agua a 15 °C (1 kg): 41 800 J (calentar el hielo) + 334 000 J (fundir) + 62 700 J (calentar el agua) = 438 500 J.</div>`,
+qs:[
+{q:"¿Cuál es la energía cinética de 2 kg a 3 m/s?",o:["6 J","9 J","18 J","3 J"],a:1,e:"Ec = ½·2·3² = 9 J."},
+{q:"Se deja caer un cuerpo desde 5 m. ¿Con qué velocidad llega al suelo (sin rozamiento)?",o:["9,9 m/s","49 m/s","5 m/s","98 m/s"],a:0,e:"v = √(2·9,8·5) = √98 ≈ 9,9 m/s. La masa no influye."},
+{q:"Un niño de 30 kg baja un tobogán de 2 m y llega a 5 m/s. ¿Cuál es el trabajo del rozamiento?",o:["−213 J","213 J","375 J","−588 J"],a:0,e:"Em inicial = 30·9,8·2 = 588 J; Em final = ½·30·25 = 375 J; W = 375 − 588 = −213 J."},
+{q:"Mientras el hielo se funde a 0 °C, la temperatura…",o:["sube","baja","no cambia","sube y baja"],a:2,e:"En un cambio de estado todo el calor se usa en cambiar el estado: la temperatura se mantiene."},
+{q:"¿Qué calor hace falta para calentar 2 kg de agua de 20 °C a 30 °C? (c = 4180 J/kg·K)",o:["8360 J","83 600 J","41 800 J","836 J"],a:1,e:"Q = 2·4180·10 = 83 600 J."},
+{q:"Mezclas 1 kg de agua a 20 °C con 1 kg a 60 °C. ¿Qué temperatura final alcanzan?",o:["40 °C","80 °C","30 °C","50 °C"],a:0,e:"Misma masa y mismo líquido: es la media, 40 °C."},
+{q:"Sin rozamiento, cuando un cuerpo cae, la energía mecánica…",o:["aumenta","disminuye","se conserva","es cero"],a:2,e:"La potencial se transforma en cinética, pero la suma se mantiene."}
+]}
+];
+let st={};try{st=JSON.parse(localStorage.getItem('fis4')||'{}')}catch(e){}
+function save(){try{localStorage.setItem('fis4',JSON.stringify(st))}catch(e){}}
+let cur=0,view='lesson';
+const total=T.reduce((s,t)=>s+t.qs.length,0);
+function prog(){let ok=0;for(const k in st)if(st[k]===true)ok++;
+document.getElementById('pbar').style.width=(100*ok/total)+'%';
+document.getElementById('ptext').textContent=`Preguntas acertadas: ${ok} de ${total}`;}
+function nav(){document.getElementById('nav').innerHTML=T.map((t,i)=>{const n=t.qs.filter((q,j)=>st[t.id+j]===true).length;
+return `<button class="${i===cur?'on':''}" onclick="go(${i})">${i+1}. ${t.name}<span class="dot">${n}/${t.qs.length}</span></button>`}).join('');}
+function go(i){cur=i;view='lesson';render();scrollTo(0,0)}
+function setView(v){view=v;render()}
+function render(){nav();prog();const t=T[cur];
+let h=`<div class="tabs"><button class="${view==='lesson'?'on':''}" onclick="setView('lesson')">Lección</button><button class="${view==='sim'?'on':''}" onclick="setView('sim')">Simulación</button><button class="${view==='quiz'?'on':''}" onclick="setView('quiz')">Preguntas</button></div>`;
+if(view==='sim'){h+=`<div class="card"><h2>${cur+1}. ${t.name}: simulación</h2><div id="simroot"></div></div>`}
+else if(view==='lesson'){h+=`<div class="card"><h2>${cur+1}. ${t.name}</h2>${t.lesson}<div class="row" style="margin-top:12px"><span class="muted">Cuando la tengas clara, ponte a prueba.</span><span><button class="btn sec" onclick="setView('sim')">Ver la simulación</button> <button class="btn" onclick="setView('quiz')">Ir a las preguntas</button></span></div></div>`}
+else{h+=t.qs.map((q,j)=>{const key=t.id+j,ans=st['a_'+key];
+return `<div class="card"><div class="q">${j+1}. ${q.q}</div>${q.o.map((o,k)=>{let c='';if(ans!==undefined){if(k===q.a)c='ok';else if(k===ans)c='bad'}
+return `<button class="opt ${c}" ${ans!==undefined?'disabled':''} onclick="pick('${t.id}',${j},${k})">${o}</button>`}).join('')}
+${ans!==undefined?`<div class="exp"><b>${ans===q.a?'Correcto.':'No es correcta.'}</b> ${q.e}</div>`:''}</div>`}).join('');
+h+=`<div class="row"><button class="btn sec" onclick="reset()">Repetir este tema</button>${cur<T.length-1?`<button class="btn" onclick="go(${cur+1})">Siguiente tema</button>`:''}</div>`}
+stopSim();document.getElementById('main').innerHTML=h;if(view==='sim')startSim(cur)}
+function pick(id,j,k){const t=T.find(x=>x.id===id);st['a_'+id+j]=k;st[id+j]=(k===t.qs[j].a);save();render()}
+function reset(){const t=T[cur];t.qs.forEach((q,j)=>{delete st['a_'+t.id+j];delete st[t.id+j]});save();render()}
+render();
+</script>
+</body>
+</html>
