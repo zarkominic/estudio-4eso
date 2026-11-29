@@ -183,6 +183,8 @@ const CURRICULO = {
       generadores:[] },
     { id:"len-lectura-adversario", trimestre:2, bloque:"Literatura", titulo:"Lectura: El adversario (Carrère)",
       saber:"Lectura guiada de una novela de no ficción.", entra:["Argumento","Personajes","Temas","Narrador y estructura"], generadores:[] },
+    { id:"len-lectura-becquer", trimestre:2, bloque:"Literatura", titulo:"Lectura: Rimas y Leyendas (Bécquer)",
+      saber:"Romanticismo: lírica y prosa de Bécquer.", entra:["Rimas VII, XI, XXI, XXIII, XXXVIII, XLI, LIII","El monte de las ánimas","Los ojos verdes","El rayo de luna","Maese Pérez, el organista","La ajorca de oro"], generadores:[] },
   ],
 
   /* ══════════════ INGLÉS (4º ESO, nivel B2+) ══════════════ */

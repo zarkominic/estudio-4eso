@@ -9,6 +9,8 @@ LIBROS = {
       resumen="Gregor Samsa amanece convertido en un insecto monstruoso. Test de lectura para el examen."),
   "len-lectura-quiroga": dict(titulo="Cuentos de amor de locura y de muerte", autor="Horacio Quiroga", anio="1917",
       resumen="El almohadón de plumas, A la deriva, La gallina degollada y el resto del libro. Test de lectura."),
+  "len-lectura-becquer": dict(titulo="Rimas y Leyendas", autor="Gustavo Adolfo Bécquer", anio="1871",
+      resumen="Rimas VII, XI, XXI, XXIII, XXXVIII, XLI y LIII y cinco leyendas: texto completo, resumen y test."),
   "len-lectura-adversario": dict(titulo="El adversario", autor="Emmanuel Carrère", anio="2000",
       resumen="Jean-Claude Romand y dieciocho años de mentira. Resumen del libro y test de lectura."),
 }
@@ -27,7 +29,8 @@ def montar(id):
     datos = json.dumps(dict(id=id, titulo=m["titulo"], autor=m["autor"], preguntas=pregs), ensure_ascii=False, separators=(",",":")).replace("</", "<\\/")
     t = html.escape(m["titulo"])
     rf = RAIZ/"libros-fuente"/f"{id}.resumen.html"
-    res = f'<details class="caja idea resumen-libro" open><summary><b>Resumen del libro</b></summary>\n{rf.read_text(encoding="utf-8")}\n</details>\n  <h2>Test</h2>' if rf.exists() else ""
+    cf = RAIZ/"libros-fuente"/f"{id}.cuerpo.html"
+    res = cf.read_text(encoding="utf-8")+'\n  <h2 id="test">Test</h2>' if cf.exists() else f'<details class="caja idea resumen-libro" open><summary><b>Resumen del libro</b></summary>\n{rf.read_text(encoding="utf-8")}\n</details>\n  <h2>Test</h2>' if rf.exists() else ""
     pag = f'''<!DOCTYPE html>
 <html lang="es">
 <head>
