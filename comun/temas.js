@@ -93,7 +93,7 @@ const TEMAS = [
     estado:"listo" },
   { id:"len-lectura-becquer", asignatura:"Lengua y Literatura", titulo:"Lectura: Rimas y Leyendas (Bécquer)",
     resumen:"Las 7 rimas y las 5 leyendas obligatorias completas, con resumen de cada una y 240 preguntas (20 por rima y por leyenda).",
-    estado:"en camino" },
+    estado:"listo" },
   { id:"mat-b-ecuaciones", asignatura:"Matemáticas", titulo:"Ecuaciones de segundo grado y otras",
     resumen:"La fórmula y el discriminante, incompletas sin fórmula, bicuadradas, con radicales, con fracciones y problemas.",
     estado:"listo" },

@@ -1,0 +1,3122 @@
+[
+{
+"id": "r07-01",
+"cat": "Rima VII",
+"q": "¿Dónde está el arpa al comienzo de la Rima VII?",
+"o": [
+"En el ángulo oscuro de un salón",
+"En el balcón de la amada, junto a las flores",
+"En el altar de una iglesia",
+"En el jardín junto a las tapias"
+],
+"a": 0,
+"w": "El primer verso lo dice: «Del salón en el ángulo oscuro»."
+},
+{
+"id": "r07-02",
+"cat": "Rima VII",
+"q": "¿Cómo describe el poeta el arpa en la primera estrofa?",
+"o": [
+"Brillante y recién afinada",
+"Silenciosa y cubierta de polvo",
+"Rota y sin ninguna cuerda que pueda sonar",
+"Sonando sola por la noche"
+],
+"a": 1,
+"w": "El verso 3 la presenta «Silenciosa y cubierta de polvo»: lleva tiempo sin tocarse."
+},
+{
+"id": "r07-03",
+"cat": "Rima VII",
+"q": "Según el verso 2, ¿qué le ha pasado probablemente al arpa?",
+"o": [
+"La han vendido en una subasta",
+"Se la han robado al poeta mientras dormía",
+"Su dueño quizá la ha olvidado",
+"Un músico la toca a diario"
+],
+"a": 2,
+"w": "«De su dueño tal vez olvidada»: el «tal vez» indica una suposición del poeta."
+},
+{
+"id": "r07-04",
+"cat": "Rima VII",
+"q": "¿Qué «dormía» en las cuerdas del arpa según la segunda estrofa?",
+"o": [
+"Un pájaro que hizo su nido",
+"El recuerdo de la amada que lo abandonó",
+"El polvo de muchos años",
+"Mucha música (muchas notas)"
+],
+"a": 3,
+"w": "«¡Cuánta nota dormía en sus cuerdas»: la música está latente, esperando."
+},
+{
+"id": "r07-05",
+"cat": "Rima VII",
+"q": "¿Qué espera la música dormida del arpa?",
+"o": [
+"La mano que sepa arrancarla",
+"Que el dueño vuelva a casa",
+"Que llegue la primavera y entre la luz",
+"Que alguien limpie el polvo"
+],
+"a": 0,
+"w": "«Esperando la mano de nieve / Que sabe arrancarla»: solo una mano capaz despierta la música."
+},
+{
+"id": "r07-06",
+"cat": "Rima VII",
+"q": "En la tercera estrofa, ¿con qué compara el poeta la música dormida?",
+"o": [
+"Con el amor olvidado de la mujer",
+"Con el genio dormido en el alma",
+"Con la fe perdida del creyente",
+"Con la juventud que ya se fue"
+],
+"a": 1,
+"w": "«¡cuántas veces el genio / Así duerme en el fondo del alma»: aplica la imagen del arpa al talento humano."
+},
+{
+"id": "r07-07",
+"cat": "Rima VII",
+"q": "¿Cuál es el tema de la Rima VII?",
+"o": [
+"El dolor por la muerte de un músico al que admiraba",
+"La nostalgia de un amor de juventud ya terminado",
+"La inspiración o el genio latente que espera ser despertado",
+"La crítica a quienes descuidan los instrumentos"
+],
+"a": 2,
+"w": "El arpa dormida simboliza el genio o la poesía que necesita una voz que lo despierte."
+},
+{
+"id": "r07-08",
+"cat": "Rima VII",
+"q": "¿A qué grupo temático de las Rimas pertenece la VII?",
+"o": [
+"El amor ilusionado y feliz",
+"El desengaño amoroso",
+"El dolor y la muerte",
+"La poesía y el poeta"
+],
+"a": 3,
+"w": "Las primeras rimas (aprox. I-XI) reflexionan sobre la poesía y la inspiración, y la VII trata del genio dormido."
+},
+{
+"id": "r07-09",
+"cat": "Rima VII",
+"q": "¿Qué figura hay en «Como el pájaro duerme en las ramas»?",
+"o": [
+"Símil o comparación",
+"Hipérbole",
+"Antítesis",
+"Interrogación retórica"
+],
+"a": 0,
+"w": "Compara la nota dormida con el pájaro dormido mediante el nexo «como»."
+},
+{
+"id": "r07-10",
+"cat": "Rima VII",
+"q": "¿Qué figura predomina en «¡Cuánta nota dormía en sus cuerdas»?",
+"o": [
+"Hipérbaton",
+"Personificación",
+"Antítesis",
+"Polisíndeton (repetición de «y»)"
+],
+"a": 1,
+"w": "Atribuye a las notas una acción humana (dormir)."
+},
+{
+"id": "r07-11",
+"cat": "Rima VII",
+"q": "«La mano de nieve» es una metáfora. ¿Qué sugiere?",
+"o": [
+"Una mano fría y sin vida",
+"Una mano cubierta de polvo",
+"Una mano blanca y delicada",
+"Una mano vieja y temblorosa"
+],
+"a": 2,
+"w": "La nieve sustituye a la blancura y delicadeza de la mano que toca el arpa."
+},
+{
+"id": "r07-12",
+"cat": "Rima VII",
+"q": "¿A qué remite «como Lázaro» y «¡Levántate y anda!»?",
+"o": [
+"Alusión mitológica al músico Orfeo bajando al infierno",
+"Alusión histórica a un poeta sevillano del Siglo de Oro",
+"Alusión a un personaje de una leyenda del propio Bécquer",
+"Alusión bíblica a la resurrección de Lázaro por Jesús"
+],
+"a": 3,
+"w": "En el Evangelio Jesús devuelve la vida a Lázaro; aquí la voz despierta al genio dormido."
+},
+{
+"id": "r07-13",
+"cat": "Rima VII",
+"q": "¿Qué figura sintáctica aparece en «Del salón en el ángulo oscuro»?",
+"o": [
+"Hipérbaton",
+"Anáfora",
+"Polisíndeton",
+"Paralelismo"
+],
+"a": 0,
+"w": "El orden lógico sería «en el ángulo oscuro del salón»; se altera el orden de los complementos."
+},
+{
+"id": "r07-14",
+"cat": "Rima VII",
+"q": "¿Cuántas sílabas métricas tiene «Del salón en el ángulo oscuro»?",
+"o": [
+"11 (endecasílabo)",
+"10 (decasílabo)",
+"9 (eneasílabo)",
+"8 (octosílabo)"
+],
+"a": 1,
+"w": "Del-sa-lón-en-el-án-gu-loos-cu-ro = 10, con sinalefa «lo os» y final llano."
+},
+{
+"id": "r07-15",
+"cat": "Rima VII",
+"q": "¿Cuántas sílabas métricas tiene «Veíase el arpa»?",
+"o": [
+"5 (pentasílabo)",
+"7 (heptasílabo)",
+"6 (hexasílabo)",
+"4 (tetrasílabo)"
+],
+"a": 2,
+"w": "Ve-í-a-seel-ar-pa = 6: hiato en «í-a» y sinalefa «se el»; final llano."
+},
+{
+"id": "r07-16",
+"cat": "Rima VII",
+"q": "¿Cuántas sílabas métricas tiene «Que le diga: «¡Levántate y anda!»»?",
+"o": [
+"9 (eneasílabo)",
+"11 (endecasílabo)",
+"12 (dodecasílabo)",
+"10 (decasílabo)"
+],
+"a": 3,
+"w": "Que-le-di-ga-le-ván-ta-tey-an-da = 10, con sinalefa «te y an»."
+},
+{
+"id": "r07-17",
+"cat": "Rima VII",
+"q": "¿Cómo es la rima de la Rima VII?",
+"o": [
+"Asonante en á-a en los versos pares; impares libres",
+"Consonante en todos los versos, con esquema ABAB en cada estrofa",
+"Asonante en é-o en los versos impares solamente",
+"No tiene rima: es verso libre por completo"
+],
+"a": 0,
+"w": "Riman en á-a olvidada, arpa, ramas, arrancarla, alma, anda; los impares no riman."
+},
+{
+"id": "r07-18",
+"cat": "Rima VII",
+"q": "¿Cómo se organiza la Rima VII?",
+"o": [
+"Una pregunta inicial y dos respuestas de la amada",
+"Dos estrofas de imagen (el arpa) y una de reflexión (el genio)",
+"Tres estrofas paralelas con un estribillo igual",
+"Un diálogo entre el poeta y el arpa abandonada"
+],
+"a": 1,
+"w": "Las estrofas 1-2 describen el arpa; la 3 («¡Ay! pensé») aplica la imagen al genio humano."
+},
+{
+"id": "r07-19",
+"cat": "Rima VII",
+"q": "¿Qué valor tiene «¡Ay! pensé» al inicio de la tercera estrofa?",
+"o": [
+"Introduce la voz de la amada que responde al poeta",
+"Señala que el arpa empieza por fin a sonar",
+"Marca el paso de la descripción a la reflexión del yo",
+"Indica que el poeta se despierta de un sueño"
+],
+"a": 2,
+"w": "La interjección y el verbo de pensamiento abren la reflexión personal del poeta."
+},
+{
+"id": "r07-20",
+"cat": "Rima VII",
+"q": "¿Qué rasgo romántico destaca en la Rima VII?",
+"o": [
+"La defensa de la razón y de las normas clásicas del arte",
+"La descripción realista y objetiva de la vida burguesa",
+"La sátira de las costumbres de la nobleza madrileña",
+"La idea del genio y la inspiración como fuerza misteriosa"
+],
+"a": 3,
+"w": "El Romanticismo concibe el genio como algo misterioso que duerme en el alma y necesita despertar."
+},
+{
+"id": "r11-01",
+"cat": "Rima XI",
+"q": "¿Cómo se presenta la primera mujer de la Rima XI?",
+"o": [
+"Pálida, rubia y llena de ternura",
+"Ardiente, morena y símbolo de la pasión",
+"Incorpórea, hecha de niebla y luz",
+"Triste, enferma, pálida y cerca de la muerte"
+],
+"a": 1,
+"w": "Primera estrofa: «Yo soy ardiente, yo soy morena, / Yo soy el símbolo de la pasión»."
+},
+{
+"id": "r11-02",
+"cat": "Rima XI",
+"q": "¿Qué ofrece la segunda mujer al poeta?",
+"o": [
+"Pasión ardiente y ansia de goces",
+"Un amor imposible e intangible",
+"Dichas sin fin y un tesoro de ternura",
+"Riquezas, joyas y una vida llena de lujos"
+],
+"a": 2,
+"w": "«Puedo brindarte dichas sin fin; / Yo de ternura guardo un tesoro»."
+},
+{
+"id": "r11-03",
+"cat": "Rima XI",
+"q": "¿Cómo es físicamente la segunda mujer?",
+"o": [
+"Morena, ardiente y de mirada apasionada",
+"De ojos verdes y pelo negro",
+"Invisible, sin ningún cuerpo",
+"De frente pálida y trenzas de oro"
+],
+"a": 3,
+"w": "«Mi frente es pálida; mis trenzas de oro»: es rubia y pálida."
+},
+{
+"id": "r11-04",
+"cat": "Rima XI",
+"q": "¿Cómo se define la tercera mujer?",
+"o": [
+"Como un sueño, un imposible",
+"Como el símbolo de la pasión",
+"Como un tesoro de ternura",
+"Como la dueña de un arpa"
+],
+"a": 0,
+"w": "«Yo soy un sueño, un imposible, / Vano fantasma de niebla y luz»."
+},
+{
+"id": "r11-05",
+"cat": "Rima XI",
+"q": "¿Qué responde el poeta a las dos primeras mujeres?",
+"o": [
+"Que las quiere a las dos por igual",
+"Que no las busca ni las llama a ellas",
+"Que volverá a buscarlas más tarde",
+"Que prefiere a la morena antes que a la rubia"
+],
+"a": 1,
+"w": "«No es a ti; no» y «No; no es a ti»: las rechaza a ambas."
+},
+{
+"id": "r11-06",
+"cat": "Rima XI",
+"q": "¿A quién llama finalmente el poeta con «¡Oh, ven; ven tú!»?",
+"o": [
+"A la mujer morena y apasionada",
+"A la mujer rubia de trenzas de oro",
+"A la mujer ideal e intangible",
+"A la musa que duerme en el arpa"
+],
+"a": 2,
+"w": "Responde así justo después de que la tercera diga «No puedo amarte»."
+},
+{
+"id": "r11-07",
+"cat": "Rima XI",
+"q": "¿Cuál es el tema de la Rima XI?",
+"o": [
+"La alegría de un amor correspondido y feliz",
+"Los celos entre dos mujeres por el poeta",
+"El rencor del poeta hacia la mujer que lo dejó",
+"La búsqueda de un ideal amoroso inalcanzable"
+],
+"a": 3,
+"w": "El poeta rechaza los amores reales y elige el imposible: el ideal romántico."
+},
+{
+"id": "r11-08",
+"cat": "Rima XI",
+"q": "¿Qué técnica estructura la Rima XI?",
+"o": [
+"Diálogo: cada mujer habla y el poeta contesta",
+"Monólogo del poeta dirigido a la amada que ha muerto",
+"Narración en tercera persona de una historia",
+"Descripción de un paisaje sin personajes"
+],
+"a": 0,
+"w": "Cada estrofa tiene la voz de una mujer y la respuesta breve del poeta, marcada con rayas."
+},
+{
+"id": "r11-09",
+"cat": "Rima XI",
+"q": "¿Qué figura se repite en «Yo soy ardiente, yo soy morena, / Yo soy el símbolo»?",
+"o": [
+"Símil",
+"Anáfora",
+"Hipérbaton",
+"Encabalgamiento"
+],
+"a": 1,
+"w": "Repite «Yo soy» al inicio de varios grupos sintácticos."
+},
+{
+"id": "r11-10",
+"cat": "Rima XI",
+"q": "¿Qué figura hay en «Vano fantasma de niebla y luz»?",
+"o": [
+"Anáfora",
+"Alusión bíblica",
+"Antítesis",
+"Interrogación retórica"
+],
+"a": 2,
+"w": "Une términos opuestos, oscuridad (niebla) y claridad (luz), para describir lo inasible."
+},
+{
+"id": "r11-11",
+"cat": "Rima XI",
+"q": "¿Qué figura hay en «Yo de ternura guardo un tesoro»?",
+"o": [
+"Personificación de un objeto",
+"Hipérbole numérica",
+"Símil (la ternura comparada con un tesoro)",
+"Metáfora (la ternura como tesoro)"
+],
+"a": 3,
+"w": "Identifica la ternura con un tesoro, algo valioso que se guarda."
+},
+{
+"id": "r11-12",
+"cat": "Rima XI",
+"q": "¿Qué recurso aparece en «¿A mí me buscas?» y «¿A mí me llamas?»?",
+"o": [
+"Paralelismo en las preguntas de las mujeres",
+"Antítesis entre dos preguntas",
+"Gradación descendente de intensidad",
+"Hipérbole sobre el amor desmedido del poeta"
+],
+"a": 0,
+"w": "Ambas preguntas repiten la misma estructura sintáctica al final de las estrofas 1 y 2."
+},
+{
+"id": "r11-13",
+"cat": "Rima XI",
+"q": "¿Cuántas sílabas tiene «Yo soy ardiente, yo soy morena»?",
+"o": [
+"11 (endecasílabo)",
+"10 (decasílabo)",
+"9 (eneasílabo)",
+"8 (octosílabo)"
+],
+"a": 1,
+"w": "Yo-so-yar-dien-te-yo-soy-mo-re-na = 10, con sinalefa «soy ar» y final llano."
+},
+{
+"id": "r11-14",
+"cat": "Rima XI",
+"q": "¿Cuántas sílabas tiene «De ansia de goces mi alma está llena»?",
+"o": [
+"11 (endecasílabo)",
+"12 (dodecasílabo)",
+"10 (decasílabo)",
+"9 (eneasílabo)"
+],
+"a": 2,
+"w": "Dean-sia-de-go-ces-mial-maes-tá-lle-na = 10, con sinalefas «de an», «mi al», «ma es»."
+},
+{
+"id": "r11-15",
+"cat": "Rima XI",
+"q": "¿Cómo riman los versos impares (morena/llena, oro/tesoro)?",
+"o": [
+"En rima asonante en é-a",
+"No riman entre sí",
+"Riman con los versos pares",
+"En rima consonante"
+],
+"a": 3,
+"w": "Coinciden vocales y consonantes desde la tónica: -ena/-ena, -oro/-oro, -ible/-ible."
+},
+{
+"id": "r11-16",
+"cat": "Rima XI",
+"q": "¿Cómo terminan los versos pares (pasión, no, fin, ti, luz, tú)?",
+"o": [
+"En palabra aguda, con rima asonante",
+"En palabra esdrújula, sin rima",
+"En palabra llana, con rima consonante",
+"En palabra aguda, con rima consonante"
+],
+"a": 0,
+"w": "Son agudos y riman solo en vocal: pasión/no (ó), fin/ti (í), luz/tú (ú)."
+},
+{
+"id": "r11-17",
+"cat": "Rima XI",
+"q": "¿Qué representa cada una de las tres mujeres?",
+"o": [
+"La infancia, la madurez y la vejez",
+"La pasión, la ternura y el ideal imposible",
+"La poesía, la música y la pintura románticas",
+"La riqueza, la fama y el poder"
+],
+"a": 1,
+"w": "Morena = pasión; rubia = ternura y dicha; la tercera = sueño inalcanzable."
+},
+{
+"id": "r11-18",
+"cat": "Rima XI",
+"q": "¿Por qué la Rima XI es muy romántica?",
+"o": [
+"Defiende un amor práctico basado en el equilibrio",
+"Censura las pasiones como contrarias a la razón",
+"Prefiere un ideal inalcanzable antes que la realidad",
+"Describe con detalle la vida cotidiana de su época"
+],
+"a": 2,
+"w": "El romántico persigue lo absoluto y vive insatisfecho con lo real."
+},
+{
+"id": "r11-19",
+"cat": "Rima XI",
+"q": "¿Qué contraste cierra la Rima XI?",
+"o": [
+"Ella dice «ven» y él contesta que no la busca",
+"Él pregunta qué es poesía y ella calla",
+"Él promete volver y ella promete esperarle",
+"Ella dice «No puedo amarte» y él responde «¡ven tú!»"
+],
+"a": 3,
+"w": "La paradoja final: el poeta desea justo a quien no puede corresponderle."
+},
+{
+"id": "r11-20",
+"cat": "Rima XI",
+"q": "¿En qué grupo de las Rimas se sitúa la XI por su numeración?",
+"o": [
+"En el primero, sobre la poesía y el ideal",
+"En el segundo, sobre el amor feliz",
+"En el tercero, sobre el desengaño amoroso y el olvido",
+"En el cuarto, sobre la muerte"
+],
+"a": 0,
+"w": "Cierra el grupo inicial (I-XI): la mujer ideal es inseparable del ideal poético."
+},
+{
+"id": "r21-01",
+"cat": "Rima XXI",
+"q": "¿Qué hace la amada mientras pregunta «¿Qué es poesía?»?",
+"o": [
+"Lee en voz alta un libro de versos",
+"Llora en silencio junto a la ventana del salón",
+"Clava su pupila azul en la del poeta",
+"Toca un arpa olvidada en el salón"
+],
+"a": 2,
+"w": "«dices mientras clavas / En mi pupila tu pupila azul»."
+},
+{
+"id": "r21-02",
+"cat": "Rima XXI",
+"q": "¿De qué color son los ojos de la amada?",
+"o": [
+"Verdes",
+"Negros",
+"No se dice",
+"Azules"
+],
+"a": 3,
+"w": "«tu pupila azul»."
+},
+{
+"id": "r21-03",
+"cat": "Rima XXI",
+"q": "¿Qué responde el poeta a la pregunta de la amada?",
+"o": [
+"Que la poesía es ella",
+"Que la poesía es el arpa",
+"Que la poesía no existe",
+"Que la poesía es el dolor"
+],
+"a": 0,
+"w": "Verso final: «Poesía... eres tú»."
+},
+{
+"id": "r21-04",
+"cat": "Rima XXI",
+"q": "¿Qué expresa la pregunta «¿Y tú me lo preguntas?»?",
+"o": [
+"Enfado porque ella no le escucha cuando habla",
+"Asombro: ella misma es la respuesta",
+"Duda sobre si ella lo ama",
+"Ignorancia del poeta sobre el tema"
+],
+"a": 1,
+"w": "El poeta se sorprende de que pregunte quien encarna la poesía."
+},
+{
+"id": "r21-05",
+"cat": "Rima XXI",
+"q": "¿Cuál es el tema de la Rima XXI?",
+"o": [
+"La dificultad de escribir versos sin inspiración",
+"El desengaño tras el abandono de la amada",
+"La identificación de la mujer amada con la poesía",
+"La muerte de la amada y el recuerdo de sus ojos"
+],
+"a": 2,
+"w": "La rima concluye que la poesía es la propia amada."
+},
+{
+"id": "r21-06",
+"cat": "Rima XXI",
+"q": "¿A qué grupo temático pertenece la Rima XXI?",
+"o": [
+"Desengaño amoroso",
+"Dolor y muerte",
+"Crítica social",
+"Amor ilusionado"
+],
+"a": 3,
+"w": "Está en el grupo del amor esperanzado (aprox. XII-XXIX), aunque une amor y poesía."
+},
+{
+"id": "r21-07",
+"cat": "Rima XXI",
+"q": "¿Qué figura hay en «Poesía... eres tú»?",
+"o": [
+"Metáfora",
+"Símil",
+"Hipérbaton",
+"Antítesis"
+],
+"a": 0,
+"w": "Identifica directamente a la amada con la poesía, sin nexo comparativo."
+},
+{
+"id": "r21-08",
+"cat": "Rima XXI",
+"q": "¿Qué figura hay en la repetición de «¿Qué es poesía?» en los versos 1 y 3?",
+"o": [
+"Encabalgamiento",
+"Anáfora",
+"Personificación",
+"Gradación"
+],
+"a": 1,
+"w": "La misma expresión se repite al principio de dos versos."
+},
+{
+"id": "r21-09",
+"cat": "Rima XXI",
+"q": "¿Qué figura aparece en «En mi pupila tu pupila azul»?",
+"o": [
+"Anáfora de «pupila» al inicio de dos versos seguidos",
+"Hipérbole sobre el tamaño de los ojos",
+"Repetición de «pupila» en estructura cruzada",
+"Alusión bíblica a la creación"
+],
+"a": 2,
+"w": "Mi pupila / tu pupila: repetición con posesivos opuestos que une las miradas."
+},
+{
+"id": "r21-10",
+"cat": "Rima XXI",
+"q": "¿Qué recurso une los versos 1 y 2 («clavas / En mi pupila»)?",
+"o": [
+"Estribillo",
+"Elipsis del verbo",
+"Epanadiplosis",
+"Encabalgamiento"
+],
+"a": 3,
+"w": "La frase «clavas en mi pupila» queda partida entre dos versos."
+},
+{
+"id": "r21-11",
+"cat": "Rima XXI",
+"q": "¿Cuántas sílabas tiene «¿Qué es poesía? dices mientras clavas»?",
+"o": [
+"11 (endecasílabo)",
+"10 (decasílabo)",
+"12 (dodecasílabo, hiato en «qué es»)",
+"9 (eneasílabo)"
+],
+"a": 0,
+"w": "Quées-po-e-sí-a-di-ces-mien-tras-cla-vas = 11, con sinalefa «qué es» y final llano."
+},
+{
+"id": "r21-12",
+"cat": "Rima XXI",
+"q": "¿Cuántas sílabas tiene «En mi pupila tu pupila azul»?",
+"o": [
+"10 (decasílabo, sin sumar por aguda)",
+"11 (endecasílabo)",
+"12 (dodecasílabo)",
+"9 (eneasílabo)"
+],
+"a": 1,
+"w": "En-mi-pu-pi-la-tu-pu-pi-laa-zul = 10 fónicas + 1 por final agudo = 11."
+},
+{
+"id": "r21-13",
+"cat": "Rima XXI",
+"q": "¿Cuántas sílabas tiene «Poesía... eres tú»?",
+"o": [
+"6 (hexasílabo)",
+"8 (octosílabo, sin sinalefa «a e»)",
+"7 (heptasílabo)",
+"5 (pentasílabo)"
+],
+"a": 2,
+"w": "Po-e-sí-ae-res-tú = 6 fónicas (sinalefa «a e») + 1 por final agudo = 7."
+},
+{
+"id": "r21-14",
+"cat": "Rima XXI",
+"q": "¿Cuántas sílabas tiene «¿Qué es poesía? ¿Y tú me lo preguntas?»?",
+"o": [
+"12 (dodecasílabo)",
+"10 (decasílabo)",
+"13 (tridecasílabo)",
+"11 (endecasílabo)"
+],
+"a": 3,
+"w": "Quées-po-e-sí-ay-tú-me-lo-pre-gun-tas = 11, con sinalefas «qué es» y «a y»."
+},
+{
+"id": "r21-15",
+"cat": "Rima XXI",
+"q": "¿Qué palabras riman en la Rima XXI?",
+"o": [
+"Azul y tú, en asonante aguda en ú",
+"Clavas y preguntas, en consonante",
+"Poesía y pupila, en asonante í-a",
+"Todas las palabras finales, en consonante"
+],
+"a": 0,
+"w": "Solo riman los pares: azul/tú, en ú; los impares quedan libres."
+},
+{
+"id": "r21-16",
+"cat": "Rima XXI",
+"q": "¿Qué combinación métrica tiene la Rima XXI?",
+"o": [
+"Cuatro octosílabos con rima asonante",
+"Tres endecasílabos y un heptasílabo final",
+"Cuatro endecasílabos con rima consonante alterna",
+"Dos alejandrinos y dos pentasílabos"
+],
+"a": 1,
+"w": "Versos de 11, 11, 11 y 7 sílabas: el verso corto da fuerza a la respuesta."
+},
+{
+"id": "r21-17",
+"cat": "Rima XXI",
+"q": "¿Qué función tienen los puntos suspensivos en «Poesía... eres tú»?",
+"o": [
+"Indican que el poeta no termina la frase",
+"Señalan que la amada le interrumpe",
+"Crean una pausa que realza la respuesta",
+"Marcan que se ha perdido parte del texto"
+],
+"a": 2,
+"w": "La pausa crea expectación antes de la revelación final."
+},
+{
+"id": "r21-18",
+"cat": "Rima XXI",
+"q": "¿Qué tipo de interrogaciones abren la Rima XXI?",
+"o": [
+"Ambas son preguntas retóricas del poeta",
+"Ambas son preguntas reales de la amada",
+"Son preguntas que nadie llega a responder",
+"La de la amada es real; la del poeta, retórica"
+],
+"a": 3,
+"w": "Ella pregunta de verdad; «¿Y tú me lo preguntas?» no busca respuesta, expresa asombro."
+},
+{
+"id": "r21-19",
+"cat": "Rima XXI",
+"q": "¿Qué rasgo becqueriano muestra esta rima?",
+"o": [
+"Brevedad y sencillez aparente con gran intensidad",
+"Extensión narrativa y lenguaje muy ornamentado",
+"Tono humorístico y vocabulario coloquial",
+"Descripción detallada de un paisaje exterior"
+],
+"a": 0,
+"w": "En cuatro versos sencillos condensa una idea profunda sobre poesía y amor."
+},
+{
+"id": "r21-20",
+"cat": "Rima XXI",
+"q": "¿Qué idea romántica de la poesía transmite la Rima XXI?",
+"o": [
+"La poesía es un juego técnico de normas y reglas fijas",
+"La poesía está en la vida y el sentimiento, no solo en los versos",
+"La poesía debe enseñar moral y corregir costumbres",
+"La poesía solo existe en los libros de los clásicos"
+],
+"a": 1,
+"w": "Identificar poesía con la amada sitúa la poesía en la emoción vivida."
+},
+{
+"id": "r23-01",
+"cat": "Rima XXIII",
+"q": "¿Qué daría el poeta «por una mirada»?",
+"o": [
+"Un cielo",
+"Un tesoro",
+"Su vida",
+"Un mundo"
+],
+"a": 3,
+"w": "Verso 1: «Por una mirada, un mundo»."
+},
+{
+"id": "r23-02",
+"cat": "Rima XXIII",
+"q": "¿Qué daría el poeta «por una sonrisa»?",
+"o": [
+"Un cielo",
+"Un mundo",
+"Un beso",
+"Su alma entera"
+],
+"a": 0,
+"w": "Verso 2: «Por una sonrisa, un cielo»."
+},
+{
+"id": "r23-03",
+"cat": "Rima XXIII",
+"q": "¿Qué dice el poeta que daría por un beso?",
+"o": [
+"Daría su vida entera",
+"No sabe qué daría",
+"Daría un mundo y un cielo",
+"No daría nada"
+],
+"a": 1,
+"w": "«¡yo no sé / Qué te diera por un beso!»: no encuentra nada a la altura."
+},
+{
+"id": "r23-04",
+"cat": "Rima XXIII",
+"q": "¿Cuál es el tema de la Rima XXIII?",
+"o": [
+"La tristeza del poeta porque la amada no le besa",
+"La reflexión sobre qué es la poesía verdadera",
+"El valor inmenso que el enamorado da a cada gesto de la amada",
+"El desengaño por un amor que se olvidó"
+],
+"a": 2,
+"w": "Exagera lo que daría por mirada, sonrisa y beso: amor ilusionado."
+},
+{
+"id": "r23-05",
+"cat": "Rima XXIII",
+"q": "¿A qué grupo temático pertenece la Rima XXIII?",
+"o": [
+"Poesía y el poeta",
+"Desengaño amoroso",
+"Dolor y muerte",
+"Amor ilusionado"
+],
+"a": 3,
+"w": "Expresa el entusiasmo de un amor esperanzado."
+},
+{
+"id": "r23-06",
+"cat": "Rima XXIII",
+"q": "¿Qué figura se repite en «Por una mirada... / Por una sonrisa... / Por un beso»?",
+"o": [
+"Anáfora",
+"Epíteto",
+"Hipérbaton",
+"Encabalgamiento"
+],
+"a": 0,
+"w": "«Por» se repite al inicio de los versos 1, 2 y 3."
+},
+{
+"id": "r23-07",
+"cat": "Rima XXIII",
+"q": "¿Qué figura hay en «Por una mirada, un mundo»?",
+"o": [
+"Antítesis",
+"Hipérbole",
+"Personificación",
+"Alusión bíblica"
+],
+"a": 1,
+"w": "Dar un mundo por una mirada es una exageración deliberada."
+},
+{
+"id": "r23-08",
+"cat": "Rima XXIII",
+"q": "¿Qué recurso hay en los versos 1 y 2 al omitir el verbo «daría»?",
+"o": [
+"Polisíndeton",
+"Símil",
+"Elipsis",
+"Apóstrofe"
+],
+"a": 2,
+"w": "Se sobrentiende «(daría) un mundo», «(daría) un cielo»."
+},
+{
+"id": "r23-09",
+"cat": "Rima XXIII",
+"q": "¿Qué figura organiza mirada → sonrisa → beso?",
+"o": [
+"Antítesis",
+"Gradación descendente",
+"Metonimia",
+"Gradación ascendente"
+],
+"a": 3,
+"w": "Los gestos aumentan en intimidad e intensidad hasta llegar al beso."
+},
+{
+"id": "r23-10",
+"cat": "Rima XXIII",
+"q": "¿Qué figura relaciona los versos 1 y 2 entre sí?",
+"o": [
+"Paralelismo",
+"Encabalgamiento",
+"Quiasmo",
+"Interrogación retórica"
+],
+"a": 0,
+"w": "Ambos tienen la misma estructura: «Por una + sustantivo, un + sustantivo»."
+},
+{
+"id": "r23-11",
+"cat": "Rima XXIII",
+"q": "¿Cuántas sílabas tiene «Por una mirada, un mundo»?",
+"o": [
+"7 (heptasílabo)",
+"8 (octosílabo)",
+"9 (eneasílabo)",
+"10 (decasílabo)"
+],
+"a": 1,
+"w": "Por-u-na-mi-ra-daun-mun-do = 8, con sinalefa «da un» y final llano."
+},
+{
+"id": "r23-12",
+"cat": "Rima XXIII",
+"q": "¿Cuántas sílabas tiene «Por una sonrisa, un cielo»?",
+"o": [
+"9 (eneasílabo)",
+"7 (heptasílabo)",
+"8 (octosílabo)",
+"6 (hexasílabo)"
+],
+"a": 2,
+"w": "Por-u-na-son-ri-saun-cie-lo = 8, con sinalefa «sa un»."
+},
+{
+"id": "r23-13",
+"cat": "Rima XXIII",
+"q": "¿Cuántas sílabas tiene «Por un beso... ¡yo no sé»?",
+"o": [
+"7 (sin sumar nada)",
+"6 (restando por esdrújula)",
+"9 (con una sinalefa)",
+"8 (7 + 1 por final agudo)"
+],
+"a": 3,
+"w": "Por-un-be-so-yo-no-sé = 7 fónicas; «sé» es aguda, se suma 1: 8."
+},
+{
+"id": "r23-14",
+"cat": "Rima XXIII",
+"q": "¿Cuántas sílabas tiene «Qué te diera por un beso!»?",
+"o": [
+"8 (octosílabo)",
+"9 (eneasílabo)",
+"7 (heptasílabo)",
+"10 (decasílabo)"
+],
+"a": 0,
+"w": "Qué-te-die-ra-por-un-be-so = 8; «die» es diptongo."
+},
+{
+"id": "r23-15",
+"cat": "Rima XXIII",
+"q": "¿Cómo es la rima de la Rima XXIII?",
+"o": [
+"Consonante en todos los versos (ABAB)",
+"Asonante en é-o en los versos pares",
+"Asonante en á-a en los impares",
+"No tiene ninguna rima"
+],
+"a": 1,
+"w": "Riman cielo y beso en é-o; los impares (mundo, sé) quedan libres."
+},
+{
+"id": "r23-16",
+"cat": "Rima XXIII",
+"q": "¿Qué estrofa forma la Rima XXIII?",
+"o": [
+"Redondilla de octosílabos con rima consonante abba",
+"Cuarteto de endecasílabos ABBA",
+"Cuarteta asonantada de octosílabos (copla)",
+"Serventesio de endecasílabos ABAB"
+],
+"a": 2,
+"w": "Cuatro octosílabos con rima asonante en los pares: copla, de tono popular."
+},
+{
+"id": "r23-17",
+"cat": "Rima XXIII",
+"q": "¿Qué recurso une los versos 3 y 4 («¡yo no sé / Qué te diera»)?",
+"o": [
+"Anáfora",
+"Estribillo",
+"Polisíndeton (repetición de «y»)",
+"Encabalgamiento"
+],
+"a": 3,
+"w": "La oración «yo no sé qué te diera» queda partida entre los dos versos."
+},
+{
+"id": "r23-18",
+"cat": "Rima XXIII",
+"q": "¿Qué efecto tiene la ruptura del paralelismo en el verso 3?",
+"o": [
+"Destaca que el beso vale más que cualquier cosa",
+"Indica que el poeta se ha cansado de amar",
+"Señala que la amada ya no le mira",
+"Introduce un tono burlón y humorístico"
+],
+"a": 0,
+"w": "Tras «mundo» y «cielo» espera un término mayor; al no hallarlo, el beso queda por encima de todo."
+},
+{
+"id": "r23-19",
+"cat": "Rima XXIII",
+"q": "¿A qué tradición recuerda la métrica de la Rima XXIII?",
+"o": [
+"Al soneto renacentista italiano",
+"A la lírica popular de coplas y cantares",
+"A la poesía épica medieval culta del mester de clerecía",
+"Al verso libre de las vanguardias"
+],
+"a": 1,
+"w": "El octosílabo con asonancia en pares es el metro popular; Bécquer admiraba los cantares."
+},
+{
+"id": "r23-20",
+"cat": "Rima XXIII",
+"q": "¿Qué rasgo romántico refleja la Rima XXIII?",
+"o": [
+"El equilibrio y la contención propios de lo clásico",
+"La observación objetiva de la realidad social",
+"La exaltación del sentimiento por encima de la medida",
+"La enseñanza moral para corregir al lector"
+],
+"a": 2,
+"w": "La hipérbole muestra un sentimiento desbordado, típico del Romanticismo."
+},
+{
+"id": "r38-01",
+"cat": "Rima XXXVIII",
+"q": "Según el verso 1, ¿adónde van los suspiros?",
+"o": [
+"Al aire",
+"Al mar",
+"Al cielo",
+"Al olvido"
+],
+"a": 0,
+"w": "«Los suspiros son aire, y van al aire»."
+},
+{
+"id": "r38-02",
+"cat": "Rima XXXVIII",
+"q": "Según el verso 2, ¿adónde van las lágrimas?",
+"o": [
+"Al aire",
+"Al mar",
+"A la tierra",
+"Al río"
+],
+"a": 1,
+"w": "«Las lágrimas son agua, y van al mar»."
+},
+{
+"id": "r38-03",
+"cat": "Rima XXXVIII",
+"q": "¿A quién se dirige el poeta en el verso 3?",
+"o": [
+"A Dios",
+"A los lectores",
+"A una mujer",
+"A sí mismo"
+],
+"a": 2,
+"w": "«Dime, mujer»: interpela a la mujer."
+},
+{
+"id": "r38-04",
+"cat": "Rima XXXVIII",
+"q": "¿Qué pregunta el poeta al final de la Rima XXXVIII?",
+"o": [
+"Por qué llora la mujer amada",
+"Qué es la poesía verdadera",
+"Cuándo volverán las golondrinas a su balcón",
+"Adónde va el amor cuando se olvida"
+],
+"a": 3,
+"w": "«cuando el amor se olvida, / ¿Sabes tú adónde va?»."
+},
+{
+"id": "r38-05",
+"cat": "Rima XXXVIII",
+"q": "¿Cuál es el tema de la Rima XXXVIII?",
+"o": [
+"El destino incierto del amor olvidado",
+"La belleza del mar y del aire en la naturaleza",
+"La alegría de un amor recién nacido",
+"La búsqueda de la inspiración poética"
+],
+"a": 0,
+"w": "Contrasta el destino claro de suspiros y lágrimas con el misterio del amor olvidado."
+},
+{
+"id": "r38-06",
+"cat": "Rima XXXVIII",
+"q": "¿A qué grupo temático pertenece la Rima XXXVIII?",
+"o": [
+"Amor ilusionado",
+"Desengaño amoroso",
+"Poesía y el poeta",
+"Celebración de la naturaleza"
+],
+"a": 1,
+"w": "Habla del amor olvidado: grupo del desengaño (aprox. XXX-LI)."
+},
+{
+"id": "r38-07",
+"cat": "Rima XXXVIII",
+"q": "¿Qué figura relaciona los versos 1 y 2?",
+"o": [
+"Gradación ascendente",
+"Hipérbaton",
+"Paralelismo",
+"Elipsis"
+],
+"a": 2,
+"w": "Misma estructura: «Los/Las + sustantivo + son + elemento, y van al + lugar»."
+},
+{
+"id": "r38-08",
+"cat": "Rima XXXVIII",
+"q": "¿Qué figura hay en la pregunta final?",
+"o": [
+"Exclamación retórica de dolor",
+"Hipérbole",
+"Símil",
+"Interrogación retórica"
+],
+"a": 3,
+"w": "No espera respuesta; expresa amargura e incertidumbre."
+},
+{
+"id": "r38-09",
+"cat": "Rima XXXVIII",
+"q": "¿Qué figura es «Dime, mujer»?",
+"o": [
+"Apóstrofe",
+"Anáfora",
+"Personificación",
+"Metáfora"
+],
+"a": 0,
+"w": "El poeta se dirige directamente a la mujer."
+},
+{
+"id": "r38-10",
+"cat": "Rima XXXVIII",
+"q": "¿Qué figura es «el amor se olvida» con el amor como sujeto que «va»?",
+"o": [
+"Hipérbole sobre el poder del olvido",
+"Personificación del amor",
+"Antítesis amor-mujer",
+"Alusión mitológica"
+],
+"a": 1,
+"w": "El amor se presenta como algo que se desplaza a un lugar, como un ser."
+},
+{
+"id": "r38-11",
+"cat": "Rima XXXVIII",
+"q": "¿Qué recurso hay en «son aire, y van al aire»?",
+"o": [
+"Anáfora al inicio del verso",
+"Antítesis entre aire y agua",
+"Repetición de la palabra «aire»",
+"Encabalgamiento con el verso 2"
+],
+"a": 2,
+"w": "«Aire» se repite dentro del verso, y lo mismo ocurre con la idea agua/mar."
+},
+{
+"id": "r38-12",
+"cat": "Rima XXXVIII",
+"q": "¿Cuántas sílabas tiene «Los suspiros son aire, y van al aire»?",
+"o": [
+"12 (dodecasílabo)",
+"10 (decasílabo)",
+"13 (tridecasílabo)",
+"11 (endecasílabo)"
+],
+"a": 3,
+"w": "Los-sus-pi-ros-son-ai-rey-van-al-ai-re = 11; «ai» es diptongo y «re y» sinalefa."
+},
+{
+"id": "r38-13",
+"cat": "Rima XXXVIII",
+"q": "¿Cuántas sílabas tiene «Las lágrimas son agua, y van al mar»?",
+"o": [
+"11 (10 + 1 por final agudo)",
+"10 (sin sumar por ser aguda)",
+"12 (con hiato en «son a»)",
+"9 (con sinalefa «mas son»)"
+],
+"a": 0,
+"w": "Las-lá-gri-mas-son-a-guay-van-al-mar = 10; «mar» es aguda: 11."
+},
+{
+"id": "r38-14",
+"cat": "Rima XXXVIII",
+"q": "¿Cuántas sílabas tiene «Dime, mujer: cuando el amor se olvida»?",
+"o": [
+"10 (decasílabo)",
+"11 (endecasílabo)",
+"12 (dodecasílabo, sin sinalefas)",
+"9 (eneasílabo)"
+],
+"a": 1,
+"w": "Di-me-mu-jer-cuan-doel-a-mor-seol-vi-da = 11, con sinalefas «do el» y «se ol»."
+},
+{
+"id": "r38-15",
+"cat": "Rima XXXVIII",
+"q": "¿Cuántas sílabas tiene «¿Sabes tú adónde va?»?",
+"o": [
+"6 (sin sumar nada)",
+"8 (con hiato en «tú a» y suma por aguda)",
+"7 (6 + 1 por final agudo)",
+"5 (con dos sinalefas)"
+],
+"a": 2,
+"w": "Sa-bes-túa-dón-de-va = 6 con sinalefa «tú a»; «va» es aguda: 7."
+},
+{
+"id": "r38-16",
+"cat": "Rima XXXVIII",
+"q": "¿Cómo es la rima de la Rima XXXVIII?",
+"o": [
+"Consonante en todos los versos",
+"Asonante en é-a en los impares",
+"Rima consonante en -aire",
+"Asonante aguda en á en los versos pares"
+],
+"a": 3,
+"w": "Riman mar y va en á; aire y olvida quedan libres."
+},
+{
+"id": "r38-17",
+"cat": "Rima XXXVIII",
+"q": "¿Qué combinación de versos tiene la Rima XXXVIII?",
+"o": [
+"Tres endecasílabos y un heptasílabo",
+"Cuatro octosílabos",
+"Cuatro endecasílabos",
+"Dos heptasílabos y dos endecasílabos"
+],
+"a": 0,
+"w": "11-11-11-7, igual que la Rima XXI: el verso corto final concentra la pregunta."
+},
+{
+"id": "r38-18",
+"cat": "Rima XXXVIII",
+"q": "¿Cómo se divide la Rima XXXVIII en dos partes?",
+"o": [
+"Una pregunta de la mujer y la respuesta del poeta",
+"Dos afirmaciones paralelas y una pregunta sin respuesta",
+"Una descripción del mar y otra del cielo",
+"Un recuerdo feliz y una promesa de futuro"
+],
+"a": 1,
+"w": "Versos 1-2: certezas sobre suspiros y lágrimas; versos 3-4: la duda sobre el amor."
+},
+{
+"id": "r38-19",
+"cat": "Rima XXXVIII",
+"q": "¿Qué contraste plantea la rima?",
+"o": [
+"El aire es ligero y el agua es pesada",
+"La mujer olvida y el poeta nunca ama",
+"Lo material tiene destino; el amor olvidado, no",
+"El mar es alegre y el aire es triste"
+],
+"a": 2,
+"w": "Suspiros y lágrimas vuelven a su elemento; del amor no se sabe adónde va."
+},
+{
+"id": "r38-20",
+"cat": "Rima XXXVIII",
+"q": "¿Qué rasgo romántico muestra la Rima XXXVIII?",
+"o": [
+"Explica el amor con razones científicas y precisas",
+"Celebra la vida social y las fiestas de la época",
+"Imita las normas del teatro clásico francés",
+"Expresa la angustia y el misterio ante el sentimiento perdido"
+],
+"a": 3,
+"w": "La pregunta sin respuesta refleja la inquietud y el subjetivismo románticos."
+},
+{
+"id": "r41-01",
+"cat": "Rima XLI",
+"q": "¿Con qué se identifica a la amada en la primera estrofa?",
+"o": [
+"Con la torre",
+"Con el huracán",
+"Con el Océano y su vaivén",
+"Con la roca"
+],
+"a": 1,
+"w": "«Tú eras el huracán, y yo la alta / Torre»."
+},
+{
+"id": "r41-02",
+"cat": "Rima XLI",
+"q": "¿Con qué se identifica el poeta en la segunda estrofa?",
+"o": [
+"Con el Océano",
+"Con un huracán que todo lo arrastra",
+"Con una roca firme",
+"Con una senda"
+],
+"a": 2,
+"w": "«yo la enhiesta / Roca que firme aguarda su vaivén»."
+},
+{
+"id": "r41-03",
+"cat": "Rima XLI",
+"q": "¿Qué hace la torre en la primera estrofa?",
+"o": [
+"Se derrumba ante el viento",
+"Huye del huracán",
+"Protege a la amada de la tormenta",
+"Desafía el poder del huracán"
+],
+"a": 3,
+"w": "«Torre que desafía su poder»."
+},
+{
+"id": "r41-04",
+"cat": "Rima XLI",
+"q": "¿Qué alternativa plantea la primera estrofa?",
+"o": [
+"Que ella se estrellara o lo abatiera a él",
+"Que ella huyera o se quedara con él",
+"Que ambos se perdonaran o se olvidaran",
+"Que él se rindiera o se marchara lejos"
+],
+"a": 0,
+"w": "«¡Tenías que estrellarte o abatirme!»: uno de los dos debía caer."
+},
+{
+"id": "r41-05",
+"cat": "Rima XLI",
+"q": "¿Cómo son los amantes según la tercera estrofa?",
+"o": [
+"Ella tierna; él humilde",
+"Ella hermosa; él altivo",
+"Ella pálida; él ardiente",
+"Ella altiva; él hermoso"
+],
+"a": 1,
+"w": "«Hermosa tú, yo altivo»."
+},
+{
+"id": "r41-06",
+"cat": "Rima XLI",
+"q": "¿A qué están acostumbrados los amantes?",
+"o": [
+"Los dos a perdonarse siempre",
+"Uno a llorar, el otro a reír",
+"Uno a arrollar, el otro a no ceder",
+"Los dos a callar sus sentimientos"
+],
+"a": 2,
+"w": "«acostumbrados / Uno a arrollar, el otro a no ceder»."
+},
+{
+"id": "r41-07",
+"cat": "Rima XLI",
+"q": "¿Cuál es el tema de la Rima XLI?",
+"o": [
+"La alegría de un amor capaz de superar obstáculos",
+"La búsqueda de una mujer ideal que no existe",
+"La fuerza de la naturaleza frente al ser humano",
+"La imposibilidad del amor entre dos caracteres opuestos"
+],
+"a": 3,
+"w": "Dos temperamentos fuertes chocan y el amor resulta imposible."
+},
+{
+"id": "r41-08",
+"cat": "Rima XLI",
+"q": "¿A qué grupo temático pertenece la Rima XLI?",
+"o": [
+"Desengaño amoroso",
+"Amor ilusionado y esperanzado",
+"Poesía y el poeta",
+"Muerte y más allá"
+],
+"a": 0,
+"w": "Narra un amor fracasado: grupo del desengaño (aprox. XXX-LI)."
+},
+{
+"id": "r41-09",
+"cat": "Rima XLI",
+"q": "¿Qué recurso es «¡No pudo ser!», al final de cada estrofa?",
+"o": [
+"Anáfora",
+"Estribillo",
+"Hipérbaton (orden alterado)",
+"Símil"
+],
+"a": 1,
+"w": "Un verso que se repite igual al final de cada estrofa."
+},
+{
+"id": "r41-10",
+"cat": "Rima XLI",
+"q": "¿Qué figura hay en «Tú eras el huracán»?",
+"o": [
+"Símil",
+"Hipérbaton",
+"Metáfora",
+"Interrogación retórica"
+],
+"a": 2,
+"w": "Identifica a la amada con el huracán sin nexo comparativo."
+},
+{
+"id": "r41-11",
+"cat": "Rima XLI",
+"q": "¿Qué figura relaciona las estrofas 1 y 2?",
+"o": [
+"Gradación descendente",
+"Quiasmo",
+"Elipsis",
+"Paralelismo"
+],
+"a": 3,
+"w": "Repiten la estructura «Tú eras el..., y yo la...» + «¡Tenías que...!» + estribillo."
+},
+{
+"id": "r41-12",
+"cat": "Rima XLI",
+"q": "¿Qué figura hay en «Hermosa tú, yo altivo»?",
+"o": [
+"Antítesis y estructura cruzada",
+"Anáfora de un pronombre",
+"Hipérbole de la belleza",
+"Personificación de la torre"
+],
+"a": 0,
+"w": "Contrapone los dos caracteres, con orden adjetivo-pronombre / pronombre-adjetivo."
+},
+{
+"id": "r41-13",
+"cat": "Rima XLI",
+"q": "¿Qué recurso hay entre «yo la alta / Torre»?",
+"o": [
+"Estribillo",
+"Encabalgamiento",
+"Anáfora",
+"Epanadiplosis (repetir inicio al final)"
+],
+"a": 1,
+"w": "El sintagma «la alta torre» queda partido entre dos versos."
+},
+{
+"id": "r41-14",
+"cat": "Rima XLI",
+"q": "¿Qué valor tiene «La senda estrecha, inevitable el choque...»?",
+"o": [
+"Describe un camino real por el que pasean",
+"Anuncia que pronto se reconciliarán",
+"Resume metafóricamente que el choque era inevitable",
+"Expresa que el poeta ha encontrado su camino"
+],
+"a": 2,
+"w": "No hay sitio para ambos en la senda: el conflicto es inevitable; además omite el verbo (elipsis)."
+},
+{
+"id": "r41-15",
+"cat": "Rima XLI",
+"q": "¿Cuántas sílabas tiene «Torre que desafía su poder»?",
+"o": [
+"10 (sin sumar nada)",
+"12 (con hiato en «fí-a» y suma por aguda)",
+"9 (con dos sinalefas)",
+"11 (10 + 1 por final agudo)"
+],
+"a": 3,
+"w": "To-rre-que-de-sa-fí-a-su-po-der = 10 (hiato «fí-a»); «poder» es aguda: 11."
+},
+{
+"id": "r41-16",
+"cat": "Rima XLI",
+"q": "¿Cuántas sílabas tiene «Roca que firme aguarda su vaivén»?",
+"o": [
+"11 (10 + 1 por final agudo)",
+"10 (sin sumar nada)",
+"12 (con hiato en «me a»)",
+"9 (con dos sinalefas)"
+],
+"a": 0,
+"w": "Ro-ca-que-fir-mea-guar-da-su-vai-vén = 10 con sinalefa «me a»; aguda: 11."
+},
+{
+"id": "r41-17",
+"cat": "Rima XLI",
+"q": "¿Cuántas sílabas tiene «¡No pudo ser!»?",
+"o": [
+"4 (sin sumar por ser aguda)",
+"5 (4 + 1 por final agudo)",
+"6 (con hiato en «no pu»)",
+"3 (restando por ser llana)"
+],
+"a": 1,
+"w": "No-pu-do-ser = 4; «ser» es aguda: 5 (pentasílabo)."
+},
+{
+"id": "r41-18",
+"cat": "Rima XLI",
+"q": "¿Cómo es la rima de la Rima XLI?",
+"o": [
+"Consonante ABAB en todas las estrofas",
+"Asonante en á-a en los impares",
+"Asonante aguda en é en los versos pares",
+"No hay rima, solo estribillo"
+],
+"a": 2,
+"w": "Poder, ser, vaivén, ceder riman en é; los impares (alta, abatirme...) son libres."
+},
+{
+"id": "r41-19",
+"cat": "Rima XLI",
+"q": "¿Qué combinación métrica tiene cada estrofa?",
+"o": [
+"Tres decasílabos y un hexasílabo",
+"Cuatro octosílabos",
+"Dos alejandrinos y dos heptasílabos",
+"Tres endecasílabos y un pentasílabo"
+],
+"a": 3,
+"w": "Tres versos de 11 sílabas y el estribillo de 5."
+},
+{
+"id": "r41-20",
+"cat": "Rima XLI",
+"q": "¿Qué rasgo romántico tienen las imágenes de la Rima XLI?",
+"o": [
+"Usan fuerzas desatadas de la naturaleza para expresar pasiones",
+"Describen una naturaleza ordenada y tranquila, propia de un jardín",
+"Presentan un paisaje urbano y realista del Madrid de la época",
+"Evitan la naturaleza y se centran en objetos de la vida doméstica"
+],
+"a": 0,
+"w": "Huracán, Océano, torre y roca: naturaleza violenta que refleja el choque emocional."
+},
+{
+"id": "r53-01",
+"cat": "Rima LIII",
+"q": "¿Qué harán las golondrinas en la primera estrofa?",
+"o": [
+"Abandonar para siempre la ciudad",
+"Posarse en las ramas del jardín",
+"Colgar sus nidos en el balcón de la amada",
+"Cantar al amanecer bajo la lluvia"
+],
+"a": 2,
+"w": "«Volverán las oscuras golondrinas / En tu balcón sus nidos a colgar»."
+},
+{
+"id": "r53-02",
+"cat": "Rima LIII",
+"q": "¿Qué harán las golondrinas con el ala en sus cristales?",
+"o": [
+"Los romperán con el pico",
+"Los limpiarán",
+"Los evitarán",
+"Llamarán jugando"
+],
+"a": 3,
+"w": "«con el ala a sus cristales / Jugando llamarán»."
+},
+{
+"id": "r53-03",
+"cat": "Rima LIII",
+"q": "¿Qué golondrinas «no volverán»?",
+"o": [
+"Las que aprendieron los nombres de los amantes",
+"Las que hicieron nidos en otro balcón",
+"Las que se perdieron durante el invierno",
+"Las que el poeta vio de niño"
+],
+"a": 0,
+"w": "«Aquellas que aprendieron nuestros nombres... / Esas... ¡no volverán!»."
+},
+{
+"id": "r53-04",
+"cat": "Rima LIII",
+"q": "¿Qué harán las madreselvas según la tercera estrofa?",
+"o": [
+"Secarse con el frío del invierno",
+"Escalar las tapias del jardín",
+"Cubrir los cristales del balcón",
+"Caer deshojadas con el rocío"
+],
+"a": 1,
+"w": "«Volverán las tupidas madreselvas / De tu jardín las tapias a escalar»."
+},
+{
+"id": "r53-05",
+"cat": "Rima LIII",
+"q": "¿Cómo eran las madreselvas que «no volverán»?",
+"o": [
+"Secas y sin ninguna flor",
+"Plantadas por la amada de niña",
+"Cuajadas de rocío que veían temblar",
+"Arrancadas por el viento"
+],
+"a": 2,
+"w": "«aquéllas, cuajadas de rocío, / Cuyas gotas mirábamos temblar»."
+},
+{
+"id": "r53-06",
+"cat": "Rima LIII",
+"q": "¿Qué le dice el poeta a la amada en la última estrofa?",
+"o": [
+"Que volverá a buscarla en primavera",
+"Que la ha olvidado por completo",
+"Que ella nunca supo amar",
+"Que nadie la querrá como él la quiso"
+],
+"a": 3,
+"w": "«Como yo te he querido... desengáñate, / Así no te querrán!»."
+},
+{
+"id": "r53-07",
+"cat": "Rima LIII",
+"q": "¿Cuál es el tema de la Rima LIII?",
+"o": [
+"El amor perdido es único e irrepetible, aunque la naturaleza se renueve",
+"La llegada de la primavera y la belleza del jardín familiar",
+"La migración de las golondrinas y el paso de las estaciones",
+"La esperanza de recuperar el amor de la juventud"
+],
+"a": 0,
+"w": "Todo vuelve (aves, flores, palabras de amor), pero no ese amor."
+},
+{
+"id": "r53-08",
+"cat": "Rima LIII",
+"q": "¿Cómo se organiza la Rima LIII?",
+"o": [
+"Seis estrofas independientes, sin relación entre sí",
+"Tres pares de estrofas: lo que volverá / lo que no",
+"Un diálogo entre tres mujeres y el poeta enamorado",
+"Una pregunta de la amada y su respuesta, repetidas"
+],
+"a": 1,
+"w": "Golondrinas, madreselvas y amor: cada par opone lo que vuelve a lo que no vuelve."
+},
+{
+"id": "r53-09",
+"cat": "Rima LIII",
+"q": "¿Qué figura se repite al inicio de las estrofas 1, 3 y 5?",
+"o": [
+"Hipérbaton",
+"Elipsis",
+"Anáfora",
+"Metonimia"
+],
+"a": 2,
+"w": "Las estrofas impares empiezan con el mismo verbo."
+},
+{
+"id": "r53-10",
+"cat": "Rima LIII",
+"q": "¿Qué figura hay en «Aquellas que aprendieron nuestros nombres»?",
+"o": [
+"Antítesis",
+"Hipérbole sobre los nombres",
+"Alusión bíblica",
+"Personificación"
+],
+"a": 3,
+"w": "Atribuye a las golondrinas la capacidad humana de aprender nombres."
+},
+{
+"id": "r53-11",
+"cat": "Rima LIII",
+"q": "¿Qué figura hay en «Y caer, como lágrimas del día»?",
+"o": [
+"Símil",
+"Anáfora",
+"Estribillo",
+"Interrogación"
+],
+"a": 0,
+"w": "Compara las gotas de rocío con lágrimas mediante «como»."
+},
+{
+"id": "r53-12",
+"cat": "Rima LIII",
+"q": "¿Qué figura sintáctica hay en «En tu balcón sus nidos a colgar»?",
+"o": [
+"Polisíndeton",
+"Hipérbaton",
+"Anáfora",
+"Encabalgamiento"
+],
+"a": 1,
+"w": "Orden lógico: «a colgar sus nidos en tu balcón»."
+},
+{
+"id": "r53-13",
+"cat": "Rima LIII",
+"q": "¿Qué figura hay en «Pero mudo y absorto y de rodillas»?",
+"o": [
+"Asíndeton (supresión de nexos)",
+"Elipsis",
+"Polisíndeton",
+"Quiasmo"
+],
+"a": 2,
+"w": "Repite la conjunción «y» para acumular las actitudes del amante."
+},
+{
+"id": "r53-14",
+"cat": "Rima LIII",
+"q": "¿Qué compara «Como se adora a Dios ante su altar»?",
+"o": [
+"La belleza de la amada con una iglesia",
+"El jardín con un templo",
+"Las golondrinas con los ángeles",
+"El amor del poeta con la adoración religiosa"
+],
+"a": 3,
+"w": "Su amor fue tan absoluto como la devoción a Dios: símil hiperbólico."
+},
+{
+"id": "r53-15",
+"cat": "Rima LIII",
+"q": "¿Cuántas sílabas tiene «Volverán las oscuras golondrinas»?",
+"o": [
+"11 (endecasílabo)",
+"12 (dodecasílabo)",
+"10 (decasílabo)",
+"13 (tridecasílabo)"
+],
+"a": 0,
+"w": "Vol-ve-rán-las-os-cu-ras-go-lon-dri-nas = 11, sin sinalefas; final llano."
+},
+{
+"id": "r53-16",
+"cat": "Rima LIII",
+"q": "¿Cuántas sílabas tiene «En tu balcón sus nidos a colgar»?",
+"o": [
+"10 (sin sumar nada)",
+"11 (10 + 1 por final agudo)",
+"12 (con hiato en «dos a» y suma por aguda)",
+"9 (con dos sinalefas)"
+],
+"a": 1,
+"w": "En-tu-bal-cón-sus-ni-dos-a-col-gar = 10; «colgar» es aguda: 11."
+},
+{
+"id": "r53-17",
+"cat": "Rima LIII",
+"q": "¿Cuántas sílabas tiene «Esas... ¡no volverán!»?",
+"o": [
+"6 (sin sumar por ser aguda)",
+"8 (con hiato en «no vol»)",
+"7 (6 + 1 por final agudo)",
+"5 (con sinalefa «sas no»)"
+],
+"a": 2,
+"w": "E-sas-no-vol-ve-rán = 6; aguda: 7 (heptasílabo)."
+},
+{
+"id": "r53-18",
+"cat": "Rima LIII",
+"q": "¿Cómo es la rima de la Rima LIII?",
+"o": [
+"Consonante en todos los versos",
+"Asonante en í-a en los impares",
+"No tiene rima, es verso blanco",
+"Asonante aguda en á en los versos pares"
+],
+"a": 3,
+"w": "Colgar, llamarán, contemplar, volverán, escalar, abrirán... riman en á; impares libres."
+},
+{
+"id": "r53-19",
+"cat": "Rima LIII",
+"q": "¿Qué estructura métrica tiene cada estrofa?",
+"o": [
+"Tres endecasílabos y un heptasílabo",
+"Cuatro octosílabos con rima en los pares",
+"Tres decasílabos y un pentasílabo",
+"Cuatro alejandrinos"
+],
+"a": 0,
+"w": "11-11-11-7: el verso corto final («¡no volverán!») cierra con fuerza."
+},
+{
+"id": "r53-20",
+"cat": "Rima LIII",
+"q": "¿Qué relación tiene la Rima LIII con el desengaño?",
+"o": [
+"Celebra un amor que acaba de empezar",
+"Expresa la amargura de un amor perdido para siempre",
+"Reflexiona sobre la creación poética",
+"Narra una leyenda medieval con fantasmas"
+],
+"a": 1,
+"w": "Aunque por número está en el último grupo, su tono es de desengaño y nostalgia."
+},
+{
+"id": "l1-01",
+"cat": "El monte de las ánimas",
+"q": "¿Qué despierta al narrador en la introducción de la leyenda?",
+"o": [
+"Los gritos de una mujer en la calle",
+"El doble de las campanas en la noche de difuntos",
+"Un trueno lejano durante una tormenta de invierno",
+"Los aullidos de los lobos bajo su balcón"
+],
+"a": 1,
+"w": "El narrador dice: «La noche de difuntos me despertó a no sé qué hora el doble de las campanas»."
+},
+{
+"id": "l1-02",
+"cat": "El monte de las ánimas",
+"q": "¿Dónde dice el narrador que oyó la tradición que va a contar?",
+"o": [
+"En Sevilla, en el atrio de un convento",
+"En Madrid, en la redacción de un periódico",
+"En Toledo, a un sacristán de la catedral",
+"En Soria, en el mismo lugar donde ocurrió"
+],
+"a": 3,
+"w": "«Esta tradición que oí hace poco en Soria» y «Yo la oí en el mismo lugar en que acaeció»."
+},
+{
+"id": "l1-03",
+"cat": "El monte de las ánimas",
+"q": "¿Con qué expresión cierra el narrador su introducción?",
+"o": [
+"«Crea el lector lo que más le plazca»",
+"«Dios nos libre de semejante noche»",
+"«Así me lo contaron y así lo cuento»",
+"«Ahí va, como el caballo de copas»"
+],
+"a": 3,
+"w": "La introducción acaba: «Sea de ello lo que quiera, ahí va, como el caballo de copas»."
+},
+{
+"id": "l1-04",
+"cat": "El monte de las ánimas",
+"q": "¿Qué relación familiar hay entre Alonso y Beatriz?",
+"o": [
+"Son hermanos",
+"Son prometidos desde niños",
+"Son primos",
+"Son tío y sobrina"
+],
+"a": 2,
+"w": "Alonso la llama siempre «hermosa prima»."
+},
+{
+"id": "l1-05",
+"cat": "El monte de las ánimas",
+"q": "¿Por qué quieren los cazadores volver a la ciudad en la parte I?",
+"o": [
+"Han perdido a los perros entre las breñas",
+"El rey los ha llamado de urgencia a su palacio de Soria",
+"Ha empezado a nevar sobre el Moncayo",
+"Es día de Todos los Santos y se acerca la noche"
+],
+"a": 3,
+"w": "Alonso: «La noche se acerca, es día de Todos los Santos y estamos en el monte de las Animas»."
+},
+{
+"id": "l1-06",
+"cat": "El monte de las ánimas",
+"q": "Según Alonso, ¿quiénes se enfrentaron en el monte en la historia antigua?",
+"o": [
+"Los cazadores y los pastores de Soria",
+"Los monjes de la Peña y los caballeros templarios",
+"Los templarios y los nobles de la ciudad",
+"Los árabes y los caballeros de Castilla"
+],
+"a": 2,
+"w": "Fermentó un odio «entre los caballeros de la nueva y poderosa Orden y los hidalgos de la ciudad»."
+},
+{
+"id": "l1-07",
+"cat": "El monte de las ánimas",
+"q": "¿Cómo llamaban los nobles de Soria a los templarios?",
+"o": [
+"Monjes de la espada",
+"Frailes de la guerra",
+"Caballeros del puente viejo",
+"Clérigos con espuelas"
+],
+"a": 3,
+"w": "Organizaron la batida «a pesar de las severas prohibiciones de los clérigos con espuelas, como llamaban a sus enemigos»."
+},
+{
+"id": "l1-08",
+"cat": "El monte de las ánimas",
+"q": "¿Qué ocurre, según la tradición, cada noche de difuntos en el monte?",
+"o": [
+"Los lobos bajan en manada del Moncayo y entran en la ciudad",
+"El río se desborda y arrastra las tumbas del atrio",
+"Los templarios encienden hogueras en la capilla",
+"La campana dobla sola y las ánimas corren en una cacería"
+],
+"a": 3,
+"w": "«Se oye doblar sola la campana de la capilla, y las ánimas de los muertos [...] corren como en una cacería fantástica»."
+},
+{
+"id": "l1-09",
+"cat": "El monte de las ánimas",
+"q": "¿Qué regalo ofrece Alonso a Beatriz en el palacio?",
+"o": [
+"Una banda azul bordada por su madre",
+"Un anillo de oro con el escudo de los Alcudiel",
+"El joyel que sujetaba la pluma de su gorra",
+"La piel de un lobo cazado en el monte"
+],
+"a": 2,
+"w": "«El joyel que sujetaba la pluma de mi gorra cautivó tu atención [...] ¿Lo quieres?»."
+},
+{
+"id": "l1-10",
+"cat": "El monte de las ánimas",
+"q": "¿Qué objeto dice Beatriz que ha perdido en el monte?",
+"o": [
+"La banda azul que llevó a la cacería",
+"El joyel que le acababa de dar Alonso",
+"El velo que le regaló su madre",
+"Un libro de oraciones con cierre de oro"
+],
+"a": 0,
+"w": "«¿Te acuerdas de la banda azul que llevé hoy a la cacería [...]? Pues... ¡se ha perdido!»."
+},
+{
+"id": "l1-11",
+"cat": "El monte de las ánimas",
+"q": "¿Qué sobrenombre dice Alonso que le dan en la ciudad y en Castilla?",
+"o": [
+"El primogénito valiente",
+"El rey de los cazadores",
+"El caballero de las Ánimas",
+"El señor del Moncayo"
+],
+"a": 1,
+"w": "«En la ciudad, en toda Castilla, me llaman el rey de los cazadores»."
+},
+{
+"id": "l1-12",
+"cat": "El monte de las ánimas",
+"q": "¿Qué frase de Beatriz, dicha con ironía, empuja a Alonso a ir al monte?",
+"o": [
+"«Esa banda vale más que todas tus cacerías»",
+"«¡Una noche tan oscura [...] y cuajado el camino de lobos!»",
+"«Si me amaras de verdad, ya estarías buscándola en el monte»",
+"«Los caballeros de Castilla no conocen el miedo»"
+],
+"a": 1,
+"w": "Beatriz la «recargó de un modo tan especial» que Alonso comprendió «toda su amarga ironía»."
+},
+{
+"id": "l1-13",
+"cat": "El monte de las ánimas",
+"q": "¿Qué rasgo del carácter de Beatriz destaca el texto?",
+"o": [
+"Su fría indiferencia y su orgullo",
+"Su alegría y su amor por la caza",
+"Su timidez y su profunda devoción religiosa",
+"Su miedo constante a lo sobrenatural"
+],
+"a": 0,
+"w": "Hace «un gesto de fría indiferencia» y luego muestra «una radiante expresión de orgullo satisfecho»."
+},
+{
+"id": "l1-14",
+"cat": "El monte de las ánimas",
+"q": "¿De dónde procede Beatriz, según Alonso?",
+"o": [
+"De Francia, donde ha vivido en la corte",
+"De Sevilla, donde vive su familia",
+"De Toledo, donde tiene su señorío",
+"De Aragón, al otro lado de las sierras del Moncayo"
+],
+"a": 0,
+"w": "Alonso habla de «la pompa de la corte francesa, donde hasta aquí has vivido»."
+},
+{
+"id": "l1-15",
+"cat": "El monte de las ánimas",
+"q": "¿Qué encuentra Beatriz sobre el reclinatorio al amanecer?",
+"o": [
+"Huellas de pies descarnados en la alfombra",
+"La banda azul, sangrienta y desgarrada",
+"El joyel de Alonso, roto en pedazos",
+"Un sudario manchado de tierra y nieve"
+],
+"a": 1,
+"w": "«Sobre el reclinatorio había visto sangrienta y desgarrada la banda azul que perdiera en el monte»."
+},
+{
+"id": "l1-16",
+"cat": "El monte de las ánimas",
+"q": "¿Cómo muere Alonso?",
+"o": [
+"Atravesado por la espada de un templario",
+"Despeñado desde las rocas de San Saturio",
+"Devorado por los lobos en el monte",
+"Ahogado al cruzar el Duero de noche con su caballo"
+],
+"a": 2,
+"w": "Apareció «devorado por los lobos entre las malezas del Monte de las Animas»."
+},
+{
+"id": "l1-17",
+"cat": "El monte de las ánimas",
+"q": "¿Cómo termina Beatriz en la parte III?",
+"o": [
+"Se vuelve loca y entra en un convento de Soria",
+"Muere de horror agarrada a una columna del lecho",
+"Sale al monte a buscar el cuerpo de Alonso",
+"Huye a Francia al día siguiente"
+],
+"a": 1,
+"w": "La encontraron «asida con ambas manos a una de las columnas de ébano del lecho [...] muerta; ¡muerta de horror!»."
+},
+{
+"id": "l1-18",
+"cat": "El monte de las ánimas",
+"q": "¿Qué cuenta el cazador extraviado en la parte IV?",
+"o": [
+"Que vio a Beatriz perseguida por los esqueletos alrededor de la tumba de Alonso",
+"Que vio a Alonso, vivo, cabalgando por el monte con la banda azul en la mano",
+"Que oyó a los templarios rezar en la capilla restaurada",
+"Que encontró la tumba de Alonso cubierta de flores blancas"
+],
+"a": 0,
+"w": "Vio a caballeros esqueletos «perseguir como a una fiera a una mujer hermosa, pálida y desmelenada [...] alrededor de la tumba de Alonso»."
+},
+{
+"id": "l1-19",
+"cat": "El monte de las ánimas",
+"q": "¿Cómo se organiza el relato principal de la leyenda?",
+"o": [
+"Una introducción del narrador y cuatro partes numeradas",
+"Un prólogo largo y dos partes: la cacería y la noche en el palacio",
+"Una sola narración continua, sin divisiones",
+"Siete capítulos con título propio"
+],
+"a": 0,
+"w": "Tras la introducción vienen las partes I, II, III y IV."
+},
+{
+"id": "l1-20",
+"cat": "El monte de las ánimas",
+"q": "¿Qué tema y rasgo romántico predomina en el desenlace?",
+"o": [
+"La crítica burlona de las supersticiones populares",
+"La exaltación de la vida sencilla del campo",
+"El castigo sobrenatural de la crueldad y el orgullo",
+"La victoria del amor sobre la muerte"
+],
+"a": 2,
+"w": "Beatriz, que envió a Alonso al monte por capricho, muere de horror y las ánimas la persiguen eternamente."
+},
+{
+"id": "l2-01",
+"cat": "Los ojos verdes",
+"q": "¿Qué dice el narrador en la introducción sobre el título de la leyenda?",
+"o": [
+"Que lo eligió su editor sin consultarle nada",
+"Que hacía tiempo que quería escribir algo con ese título",
+"Que se lo sugirió un lector del periódico en una carta",
+"Que lo tomó de una vieja canción de Soria"
+],
+"a": 1,
+"w": "«Hace mucho tiempo que tenía ganas de escribir cualquier cosa con este título»."
+},
+{
+"id": "l2-02",
+"cat": "Los ojos verdes",
+"q": "¿Cómo llama el narrador a su leyenda en la introducción?",
+"o": [
+"Tradición oída a un viejo montero",
+"Relato verídico de un suceso antiguo",
+"Boceto de un cuadro que pintará algún día",
+"Poema en prosa sobre un amor de juventud perdido"
+],
+"a": 2,
+"w": "«En este que pudiéramos llamar boceto de un cuadro que pintaré algún día»."
+},
+{
+"id": "l2-03",
+"cat": "Los ojos verdes",
+"q": "¿Quién es Iñigo?",
+"o": [
+"El montero mayor de los marqueses de Almenar",
+"El padre de Fernando de Argensola",
+"El viejo capellán del castillo de Almenar",
+"Un pastor que vive en el Moncayo"
+],
+"a": 0,
+"w": "«Iñigo, el montero mayor de los marqueses de Almenar»."
+},
+{
+"id": "l2-04",
+"cat": "Los ojos verdes",
+"q": "¿Quién es el protagonista de la leyenda?",
+"o": [
+"Alonso de Alcudiel, el rey de los cazadores",
+"Pedro Alfonso de Orellana, un toledano",
+"Fernando de Argensola, primogénito de Almenar",
+"Manrique, un joven poeta soriano"
+],
+"a": 2,
+"w": "«El héroe de la fiesta, Fernando de Argensola, el primogénito de Almenar»."
+},
+{
+"id": "l2-05",
+"cat": "Los ojos verdes",
+"q": "¿Qué animal persiguen los cazadores al comienzo?",
+"o": [
+"Un ciervo herido por Fernando",
+"Un jabalí que ha matado a un perro",
+"Un lobo bajado de las nieves",
+"Un oso escondido en las carrascas"
+],
+"a": 0,
+"w": "«Herido va el ciervo... herido va»; es «la primera que cae por mi mano»."
+},
+{
+"id": "l2-06",
+"cat": "Los ojos verdes",
+"q": "¿Por qué Iñigo no quiere seguir a la presa?",
+"o": [
+"Porque el coto pertenece a los templarios",
+"Porque se ha hecho de noche y hay lobos en todo el monte",
+"Porque el caballo de Fernando está cojo",
+"Porque en la fuente de los Álamos habita un espíritu del mal"
+],
+"a": 3,
+"w": "«La fuente de los Alamos, en cuyas aguas habita un espíritu del mal»."
+},
+{
+"id": "l2-07",
+"cat": "Los ojos verdes",
+"q": "¿Cómo se llama el caballo de Fernando?",
+"o": [
+"Saeta",
+"Lucero",
+"Relámpago",
+"Huracanado"
+],
+"a": 2,
+"w": "«¡Sus! ¡Relámpago! ¡sus, caballo mío!»."
+},
+{
+"id": "l2-08",
+"cat": "Los ojos verdes",
+"q": "¿Qué promete Fernando a su caballo si alcanza al ciervo?",
+"o": [
+"Engarzar los diamantes de su joyel en su serreta de oro",
+"Darle descanso y avena durante todo el invierno",
+"No volver a montarlo nunca más en una cacería",
+"Ponerle una silla nueva de cuero con el escudo de Almenar"
+],
+"a": 0,
+"w": "«Si lo alcanzas, mando engarzar los diamantes de mi joyel en tu serreta de oro»."
+},
+{
+"id": "l2-09",
+"cat": "Los ojos verdes",
+"q": "¿A qué santo invoca Iñigo como patrón de Soria?",
+"o": [
+"San Nicolás de Bari",
+"San Saturio",
+"San Juan",
+"San Felipe"
+],
+"a": 1,
+"w": "«¡Pero por San Saturio, patrón de Soria!»."
+},
+{
+"id": "l2-10",
+"cat": "Los ojos verdes",
+"q": "¿Qué cambio nota Iñigo en Fernando al comienzo de la parte II?",
+"o": [
+"Se ha prometido con una dama de la corte",
+"Va solo al monte y vuelve pálido y sin caza",
+"Caza más que nunca y no descansa ni de noche",
+"Ha dejado de salir del castillo por miedo"
+],
+"a": 1,
+"w": "«Ya no váis a los montes precedido de la ruidosa jauría [...] en balde busco en la bandolera los despojos de la caza»."
+},
+{
+"id": "l2-11",
+"cat": "Los ojos verdes",
+"q": "¿Qué hace Fernando con el cuchillo mientras Iñigo le habla?",
+"o": [
+"Saca astillas de su escaño de ébano",
+"Afila una a una las puntas de sus venablos",
+"Talla una figura de mujer en madera",
+"Corta las cuerdas de su ballesta"
+],
+"a": 0,
+"w": "«Sacaba maquinalmente astillas de su escaño de ébano con el cuchillo de monte»."
+},
+{
+"id": "l2-12",
+"cat": "Los ojos verdes",
+"q": "¿Qué vio Fernando en el fondo de la fuente el día que saltó sobre ella?",
+"o": [
+"El ciervo herido ya muerto",
+"El reflejo de un castillo",
+"Una corona de oro hundida",
+"Unos ojos de mujer"
+],
+"a": 3,
+"w": "«Creí haber visto brillar en su fondo una cosa extraña... muy extraña... los ojos de mujer»."
+},
+{
+"id": "l2-13",
+"cat": "Los ojos verdes",
+"q": "¿Quién termina la frase de Fernando gritando «¡Verdes!»?",
+"o": [
+"La mujer de la fuente",
+"El narrador de la leyenda",
+"Uno de los pajes del castillo",
+"Iñigo, con profundo terror"
+],
+"a": 3,
+"w": "«¡Verdes! exclamó Iñigo con un acento de profundo terror»."
+},
+{
+"id": "l2-14",
+"cat": "Los ojos verdes",
+"q": "¿Cómo sabe Iñigo de qué color tiene los ojos el espíritu de la fuente?",
+"o": [
+"Se lo dijo un cazador antes de morir",
+"Se lo contaron sus padres al prohibirle ir allí",
+"Lo leyó en un viejo libro del capellán del castillo",
+"La vio con sus propios ojos de joven"
+],
+"a": 1,
+"w": "«Mis padres, al prohibirme llegar hasta esos lugares, me dijeron mil veces que el espíritu [...] tiene los ojos de ese color»."
+},
+{
+"id": "l2-15",
+"cat": "Los ojos verdes",
+"q": "¿Cómo es físicamente la mujer de la fuente?",
+"o": [
+"Anciana, de cabellos blancos y ojos verdes",
+"Morena, de pelo negro y largo y ojos azules",
+"Pálida, de cabellos de oro y ojos como esmeraldas",
+"Pelirroja, de piel oscura y ojos grises"
+],
+"a": 2,
+"w": "«Hermosa y pálida, como una estatua de alabastro [...] sus pupilas como dos esmeraldas sujetas en una joya de oro»."
+},
+{
+"id": "l2-16",
+"cat": "Los ojos verdes",
+"q": "¿Qué responde Fernando cuando ella le sugiere que podría ser un demonio?",
+"o": [
+"Que pediría ayuda al capellán",
+"Que huiría de ella para siempre",
+"Que no cree en demonios ni espíritus",
+"Que la amaría igual aunque lo fuese"
+],
+"a": 3,
+"w": "«Si lo fueses... te amaría... te amaría como te amo ahora»."
+},
+{
+"id": "l2-17",
+"cat": "Los ojos verdes",
+"q": "¿Cómo se define a sí misma la mujer de los ojos verdes?",
+"o": [
+"Como un espíritu puro que vive en el fondo de las aguas",
+"Como el alma en pena de una dama ahogada en el lago",
+"Como la hija de un noble que vive en el monte",
+"Como una bruja condenada por un templario"
+],
+"a": 0,
+"w": "«Yo, que desciendo hasta un mortal, siendo un espíritu puro [...] Yo vivo en el fondo de estas aguas»."
+},
+{
+"id": "l2-18",
+"cat": "Los ojos verdes",
+"q": "¿Qué le promete ella a Fernando en el lago?",
+"o": [
+"Casarse con él en la capilla del castillo",
+"Un lecho de esmeraldas y corales y una felicidad sin nombre",
+"La vida eterna y el poder sobre el Moncayo",
+"Riquezas de oro y plata para él y para todo su señorío"
+],
+"a": 1,
+"w": "«Ellas nos darán un lecho de esmeraldas y corales... y yo te daré una felicidad sin nombre»."
+},
+{
+"id": "l2-19",
+"cat": "Los ojos verdes",
+"q": "¿Cómo termina Fernando?",
+"o": [
+"Vuelve loco al castillo de Almenar",
+"Huye y se hace monje en Soria",
+"Cae al lago tras un beso frío y se hunde",
+"Mata a la mujer con su venablo de caza"
+],
+"a": 2,
+"w": "«Sintió [...] un beso de nieve... y vaciló... y perdió pie, y cayó al agua»."
+},
+{
+"id": "l2-20",
+"cat": "Los ojos verdes",
+"q": "¿Qué rasgo romántico representa la mujer de los ojos verdes?",
+"o": [
+"La dama piadosa y devota que redime al caballero pecador",
+"La esposa fiel que espera a su marido",
+"La campesina humilde que vence al noble",
+"La mujer fatal e inalcanzable que conduce a la muerte"
+],
+"a": 3,
+"w": "Ella atrae a Fernando «al borde del abismo» y lo arrastra al agua: amor imposible con un ser sobrenatural."
+},
+{
+"id": "l3-01",
+"cat": "El rayo de luna",
+"q": "¿Qué duda expresa el narrador al comienzo?",
+"o": [
+"Si los lectores creerán en los espíritus",
+"Si recuerda bien el nombre y el linaje del protagonista de la historia",
+"Si es una historia que parece cuento o un cuento que parece historia",
+"Si debe publicar o no una leyenda tan triste"
+],
+"a": 2,
+"w": "«Yo no sé si esto es una historia que parece cuento o un cuento que parece historia»."
+},
+{
+"id": "l3-02",
+"cat": "El rayo de luna",
+"q": "Según la introducción, ¿qué hay en el fondo de la leyenda?",
+"o": [
+"Un recuerdo de su infancia",
+"Una advertencia religiosa",
+"Una crítica a la nobleza",
+"Una verdad muy triste"
+],
+"a": 3,
+"w": "«En su fondo hay una verdad, una verdad muy triste»."
+},
+{
+"id": "l3-03",
+"cat": "El rayo de luna",
+"q": "¿Cómo se llama el protagonista?",
+"o": [
+"Manrique",
+"Pedro",
+"Alonso",
+"Fernando"
+],
+"a": 0,
+"w": "«¿Dónde está Manrique? ¿Dónde está vuestro señor?»."
+},
+{
+"id": "l3-04",
+"cat": "El rayo de luna",
+"q": "¿Qué rasgo define sobre todo a Manrique?",
+"o": [
+"Ama la caza y recorre el monte con su jauría",
+"Ama la soledad y vive entre sueños de poeta",
+"Ama la guerra y busca la gloria en combate",
+"Ama el lujo y frecuenta la corte del rey"
+],
+"a": 1,
+"w": "«Manrique amaba la soledad [...] porque Manrique era poeta»."
+},
+{
+"id": "l3-05",
+"cat": "El rayo de luna",
+"q": "¿Dónde dicen los servidores que puede estar Manrique?",
+"o": [
+"En el patio del castillo, domando potros salvajes",
+"En el claustro de la Peña, junto a una tumba",
+"En la plaza de Soria, con sus amigos",
+"En la iglesia mayor, oyendo misa"
+],
+"a": 1,
+"w": "«Acaso estará en el claustro del monasterio de la Peña, sentado al borde de una tumba»."
+},
+{
+"id": "l3-06",
+"cat": "El rayo de luna",
+"q": "¿Quién le ha dicho a Manrique que las estrellas podrían ser mundos?",
+"o": [
+"Un trovador provenzal",
+"El escudero de su castillo",
+"Su madre",
+"El prior de la Peña"
+],
+"a": 3,
+"w": "«Si es verdad, como el prior de la Peña me ha dicho, que es posible que esos puntos de luz sean mundos»."
+},
+{
+"id": "l3-07",
+"cat": "El rayo de luna",
+"q": "¿Dónde ve Manrique por primera vez algo blanco que cree un vestido?",
+"o": [
+"En la orilla del lago de la fuente de los Álamos",
+"En la escalinata de la ermita de San Saturio",
+"En la ventana de un caserón del barrio de San Juan",
+"En una alameda de las ruinas de los Templarios"
+],
+"a": 3,
+"w": "Al entrar «en una oscura alameda que conducía desde el derruido claustro a la margen del Duero»."
+},
+{
+"id": "l3-08",
+"cat": "El rayo de luna",
+"q": "¿En qué estación y momento ocurre la primera aparición?",
+"o": [
+"Una tarde de otoño, al ponerse el sol",
+"Una noche de verano, a medianoche, con luna",
+"Una mañana de invierno, con niebla",
+"Una noche de difuntos, con nieve y viento"
+],
+"a": 1,
+"w": "«Era de noche; una noche de verano [...] La medianoche tocaba a su punto»."
+},
+{
+"id": "l3-09",
+"cat": "El rayo de luna",
+"q": "Desde las rocas de San Saturio, ¿qué cree ver Manrique?",
+"o": [
+"Una mujer que baila junto a la ermita",
+"Un caballo blanco que galopa por el puente hacia Soria",
+"Una luz que se enciende en la ciudad",
+"Una barca con una forma blanca que cruza el Duero"
+],
+"a": 3,
+"w": "«Una barca que se dirigía a todo remo a la orilla opuesta. En aquella barca había creído distinguir una forma blanca»."
+},
+{
+"id": "l3-10",
+"cat": "El rayo de luna",
+"q": "¿Qué le hace creer a Manrique que ha encontrado la casa de la mujer?",
+"o": [
+"Un pañuelo blanco caído ante la puerta",
+"Una luz tras unas colgaduras de seda rosa",
+"Un escudo con una luna sobre el arco",
+"Una canción que sale de una ventana abierta"
+],
+"a": 1,
+"w": "«Se veía un rayo de luz templada y suave, que, pasando a través de unas ligeras colgaduras de seda color de rosa...»."
+},
+{
+"id": "l3-11",
+"cat": "El rayo de luna",
+"q": "¿Quién vive en realidad en el caserón, según el escudero?",
+"o": [
+"Un montero mayor del rey, herido en la guerra",
+"Una viuda noble con su hija soltera",
+"Un trovador provenzal que estaba de paso por Soria",
+"Un arcediano de la Colegiata de Soria"
+],
+"a": 0,
+"w": "Vive «don Alonso de Valdecuellos, montero mayor de nuestro señor el rey, que, herido en la guerra contra moros...»."
+},
+{
+"id": "l3-12",
+"cat": "El rayo de luna",
+"q": "¿Por qué hay luz toda la noche en aquel aposento?",
+"o": [
+"Porque allí se reza por las ánimas cada noche",
+"Porque una dama joven escribe cartas de amor hasta el alba",
+"Porque el señor, enfermo, deja su lámpara encendida",
+"Porque los criados velan a un difunto"
+],
+"a": 2,
+"w": "«Allí duerme mi señor don Alonso, que, como se halla enfermo, mantiene encendida su lámpara hasta que amanece»."
+},
+{
+"id": "l3-13",
+"cat": "El rayo de luna",
+"q": "¿Cómo imagina Manrique a la mujer desconocida?",
+"o": [
+"Baja, de ojos verdes y cabellos rubios y rizados",
+"Pálida, de ojos grises y pelo rojizo",
+"Alta, de ojos azules y cabellos negros",
+"Morena, de ojos negros y pelo corto"
+],
+"a": 2,
+"w": "«Azules deben de ser [...] y sus cabellos, negros, muy negros [...] ella es alta, alta y esbelta»."
+},
+{
+"id": "l3-14",
+"cat": "El rayo de luna",
+"q": "¿Qué NO cuenta Manrique entre sus intentos inútiles de encontrarla?",
+"o": [
+"Preguntar por ella al prior de la Peña",
+"Dar agua bendita a una vieja en San Nicolás",
+"Seguir la litera del arcediano tras maitines",
+"Gastar doblas de oro con dueñas y escuderos"
+],
+"a": 0,
+"w": "Menciona las doblas de oro, el agua bendita en San Nicolás y la litera del arcediano; no al prior."
+},
+{
+"id": "l3-15",
+"cat": "El rayo de luna",
+"q": "¿Cuánto tiempo pasa hasta que Manrique vuelve a ver la forma blanca?",
+"o": [
+"Dos meses",
+"Un año",
+"Tres días",
+"Una semana"
+],
+"a": 0,
+"w": "«Dos meses habían transcurrido desde que el escudero [...] desengañó al iluso Manrique»."
+},
+{
+"id": "l3-16",
+"cat": "El rayo de luna",
+"q": "¿Qué era en realidad la «cosa blanca» que perseguía?",
+"o": [
+"Un rayo de luna entre las ramas de los árboles",
+"El reflejo de una antorcha en el agua",
+"El velo de una monja que paseaba de noche",
+"La niebla blanca que subía desde las aguas del río Duero"
+],
+"a": 0,
+"w": "«Era un rayo de luna, un rayo de luna que penetraba a intervalos por entre la verde bóveda de los árboles»."
+},
+{
+"id": "l3-17",
+"cat": "El rayo de luna",
+"q": "¿Cómo reacciona Manrique al descubrir la verdad?",
+"o": [
+"Con un grito de rabia contra la luna y el cielo",
+"Con una oración al cielo",
+"Con una carcajada estridente y horrible",
+"Con un llanto silencioso y largo"
+],
+"a": 2,
+"w": "«Prorrumpe, al fin, en una carcajada, en una carcajada sonora, estridente, horrible»."
+},
+{
+"id": "l3-18",
+"cat": "El rayo de luna",
+"q": "¿Qué responde Manrique años después cuando le hablan del amor y la gloria?",
+"o": [
+"Que son cosas de trovadores",
+"Que son un rayo de luna",
+"Que son sueños de la juventud",
+"Que son regalos del cielo"
+],
+"a": 1,
+"w": "«¡El amor!... El amor es un rayo de luna» y «La gloria es un rayo de luna»."
+},
+{
+"id": "l3-19",
+"cat": "El rayo de luna",
+"q": "¿Qué opina el narrador sobre la locura final de Manrique?",
+"o": [
+"Que se curaría con el tiempo y la guerra",
+"Que la causó un hechizo de las ruinas templarias",
+"Que en realidad había recuperado el juicio",
+"Que era el castigo por despreciar a Dios"
+],
+"a": 2,
+"w": "«Manrique estaba loco [...] A mí, por el contrario, se me figura que lo que había hecho era recuperar el juicio»."
+},
+{
+"id": "l3-20",
+"cat": "El rayo de luna",
+"q": "¿Qué tema central desarrolla esta leyenda?",
+"o": [
+"La venganza de los muertos en una noche santa",
+"El castigo de un sacrilegio en un templo",
+"La fidelidad de un viejo músico a su instrumento",
+"El choque entre el ideal soñado y la realidad"
+],
+"a": 3,
+"w": "Manrique persigue una mujer ideal que resulta ser solo un rayo de luna: el desengaño del idealismo."
+},
+{
+"id": "l4-01",
+"cat": "Maese Pérez, el organista",
+"q": "¿Dónde y cuándo oyó el narrador esta tradición?",
+"o": [
+"En el atrio de Santa Inés, esperando la Misa del Gallo",
+"En la catedral de Sevilla, durante una procesión de Semana Santa",
+"En el claustro de San Felipe, tras unas vísperas",
+"En una taberna de Triana, una noche de invierno"
+],
+"a": 0,
+"w": "«En Sevilla, en el mismo atrio de Santa Inés, y mientras esperaba que comenzase la Misa del Gallo, oí esta tradición»."
+},
+{
+"id": "l4-02",
+"cat": "Maese Pérez, el organista",
+"q": "¿Quién le contó la tradición al narrador?",
+"o": [
+"Una novicia de Santa Inés",
+"El viejo sacristán de San Román",
+"Una demandadera del convento",
+"El organista de la catedral"
+],
+"a": 2,
+"w": "«Oí esta tradición a una demandadera del convento»."
+},
+{
+"id": "l4-03",
+"cat": "Maese Pérez, el organista",
+"q": "Según la demandadera, ¿por qué el órgano ya no suena como antes?",
+"o": [
+"Porque un incendio destruyó sus tubos y fuelles",
+"Porque el órgano de maese Pérez se cayó a pedazos de viejo",
+"Porque la hija de maese Pérez lo vendió",
+"Porque el arzobispo se lo llevó a la catedral"
+],
+"a": 1,
+"w": "«Se cayó a pedazos de puro viejo, hace una porción de años»."
+},
+{
+"id": "l4-04",
+"cat": "Maese Pérez, el organista",
+"q": "¿Qué discapacidad tiene maese Pérez?",
+"o": [
+"Es sordo desde joven",
+"Es cojo por una caída",
+"Es mudo desde su nacimiento",
+"Es ciego de nacimiento"
+],
+"a": 3,
+"w": "«El pobre señor es ciego de nacimiento»."
+},
+{
+"id": "l4-05",
+"cat": "Maese Pérez, el organista",
+"q": "¿Qué edad dice tener maese Pérez?",
+"o": [
+"Cincuenta y nueve años",
+"Sesenta y cinco años",
+"Ochenta y dos años",
+"Setenta y seis años"
+],
+"a": 3,
+"w": "«Ya cuento setenta y seis años; por muy larga que sea mi vida, pronto veré a Dios»."
+},
+{
+"id": "l4-06",
+"cat": "Maese Pérez, el organista",
+"q": "¿Qué responde maese Pérez cuando le preguntan cuánto daría por ver?",
+"o": [
+"Que tiene esperanzas, porque pronto verá a Dios",
+"Que daría su órgano y toda su fortuna sin dudar",
+"Que no daría nada, pues la música le basta",
+"Que prefiere no ver la maldad del mundo"
+],
+"a": 0,
+"w": "«Esperanzas de ver?—Sí, y muy pronto [...] pronto veré a Dios»."
+},
+{
+"id": "l4-07",
+"cat": "Maese Pérez, el organista",
+"q": "¿Qué familia tiene maese Pérez?",
+"o": [
+"Ningún pariente vivo",
+"Un hermano organista",
+"Solo una hija",
+"Una esposa y dos hijos"
+],
+"a": 2,
+"w": "«Sin más parientes que su hija ni más amigo que su órgano»."
+},
+{
+"id": "l4-08",
+"cat": "Maese Pérez, el organista",
+"q": "¿Qué conflicto casi provoca una pelea en el atrio en la parte I?",
+"o": [
+"La rivalidad entre las gentes de los duques de Alcalá y Medinasidonia",
+"Un robo de joyas a la condesa de Villapineda",
+"Una riña entre el marqués de Moscoso y un flamenco",
+"Una disputa entre las monjas de Santa Inés y el arzobispo"
+],
+"a": 0,
+"w": "«Las gentes del duque de Alcalá doblan la esquina [...] a las del de Medinasidonia»."
+},
+{
+"id": "l4-09",
+"cat": "Maese Pérez, el organista",
+"q": "¿Quién detiene la pelea en el atrio?",
+"o": [
+"El asistente con su vara",
+"La llegada del obispo",
+"Maese Pérez, que sale desde la tribuna",
+"Los caballeros veinticuatros"
+],
+"a": 1,
+"w": "«¡Hachas encendidas! ¡Literas! Es el señor obispo [...] media Sevilla hubiera ya ardido»."
+},
+{
+"id": "l4-10",
+"cat": "Maese Pérez, el organista",
+"q": "¿Quién se ofrece a tocar cuando se dice que maese Pérez está enfermo?",
+"o": [
+"Un organista envidioso, bisojo y mal trazado",
+"El maestro de capilla de la catedral",
+"La hija de maese Pérez, que es profesora",
+"Un trovador que había venido a la misa"
+],
+"a": 0,
+"w": "«Un hombre mal trazado, seco, huesudo y bisojo [...] un organista envidioso; enemigo del de Santa Inés»."
+},
+{
+"id": "l4-11",
+"cat": "Maese Pérez, el organista",
+"q": "¿Cómo llega maese Pérez a la iglesia la primera Nochebuena?",
+"o": [
+"En la litera dorada del arzobispo de Sevilla",
+"Del brazo de su hija, a pie",
+"Sobre una mula, guiado por un criado",
+"Llevado en un sillón a hombros de los fieles"
+],
+"a": 3,
+"w": "Entraba «conducido en un sillón, que todos se disputaban el honor de llevar en sus hombros»."
+},
+{
+"id": "l4-12",
+"cat": "Maese Pérez, el organista",
+"q": "¿En qué momento de la misa toca maese Pérez su música prodigiosa?",
+"o": [
+"Al empezar el introito",
+"Al terminar la misa del todo",
+"Al elevar el sacerdote la Sagrada Forma",
+"Durante el sermón"
+],
+"a": 2,
+"w": "Llegó «el instante solemne en que el sacerdote [...] toma la Sagrada Forma y comienza a elevarla»."
+},
+{
+"id": "l4-13",
+"cat": "Maese Pérez, el organista",
+"q": "¿Cómo muere maese Pérez?",
+"o": [
+"Muere en el convento meses después",
+"Cae de boca sobre las teclas mientras toca",
+"Se desploma en el atrio al salir de la misa del Gallo",
+"Muere en su lecho rodeado de médicos"
+],
+"a": 1,
+"w": "Lo vieron «caído de boca sobre las teclas de su viejo instrumento»."
+},
+{
+"id": "l4-14",
+"cat": "Maese Pérez, el organista",
+"q": "¿Qué ocurre la segunda Nochebuena cuando toca el organista envidioso?",
+"o": [
+"El arzobispo suspende la misa",
+"El pueblo lo echa de la tribuna a empujones",
+"Suena una música prodigiosa tras la algarabía del pueblo",
+"El órgano se rompe y no suena"
+],
+"a": 2,
+"w": "Tras la algarabía, «el segundo acorde, ámplio, valiente, magnífico» llenó la iglesia."
+},
+{
+"id": "l4-15",
+"cat": "Maese Pérez, el organista",
+"q": "¿Qué le dice el organista al arzobispo tras la segunda misa?",
+"o": [
+"Que solo ha tocado gracias a su talento",
+"Que por todo el oro no volvería a tocar ese órgano",
+"Que el órgano es el mejor de toda Sevilla",
+"Que desea quedarse para siempre como organista de Santa Inés"
+],
+"a": 1,
+"w": "«Por todo el oro de la tierra no volvería a tocar este órgano»."
+},
+{
+"id": "l4-16",
+"cat": "Maese Pérez, el organista",
+"q": "¿Cómo se llama la vecina a quien habla la mujer charlatana en la parte III?",
+"o": [
+"Doña Beatriz",
+"Doña Inés",
+"Doña Baltasara",
+"Doña María"
+],
+"a": 2,
+"w": "«Buenas noches, mi señora doña Baltasara»."
+},
+{
+"id": "l4-17",
+"cat": "Maese Pérez, el organista",
+"q": "¿Qué hizo la hija de maese Pérez tras la muerte de su padre?",
+"o": [
+"Entró como novicia en el convento",
+"Vendió el órgano a otra parroquia",
+"Se casó con el rico marqués de Moscoso",
+"Se marchó a vivir a Madrid"
+],
+"a": 0,
+"w": "«Después de la muerte de su padre entró en el convento de novicia»."
+},
+{
+"id": "l4-18",
+"cat": "Maese Pérez, el organista",
+"q": "¿Qué vio la hija la noche anterior a la tercera Misa del Gallo?",
+"o": [
+"Al organista envidioso rompiendo los tubos",
+"A los ángeles cantando sobre el altar mayor",
+"A la Virgen del Amparo llorando en el coro de las monjas",
+"A su padre tocando el órgano en la iglesia oscura"
+],
+"a": 3,
+"w": "«Vi un hombre que [...] recorría con una mano las teclas del órgano [...] ¡Era mi padre!»."
+},
+{
+"id": "l4-19",
+"cat": "Maese Pérez, el organista",
+"q": "¿Qué ve todo el mundo al subir a la tribuna en la última misa?",
+"o": [
+"Una luz blanca y temblorosa encima de los tubos",
+"A la hija desmayada sobre las teclas",
+"A maese Pérez sentado en el banquillo",
+"El órgano sonando solo, sin nadie tocándolo"
+],
+"a": 3,
+"w": "«El órgano estaba solo, y no obstante, el órgano seguía sonando»."
+},
+{
+"id": "l4-20",
+"cat": "Maese Pérez, el organista",
+"q": "¿Cuántos años abarca la historia narrada en las partes I a IV?",
+"o": [
+"Dos Semanas Santas seguidas",
+"Tres Nochebuenas seguidas",
+"Una sola Nochebuena",
+"Diez años de la vida del organista"
+],
+"a": 1,
+"w": "Parte I-II: primera Misa del Gallo; III: «desde un año a otro»; IV: «Había trascurrido un año más»."
+},
+{
+"id": "l5-01",
+"cat": "La ajorca de oro",
+"q": "¿Cómo se llama la protagonista femenina?",
+"o": [
+"Baltasara de Orellana",
+"Beatriz de Bórges",
+"María Antúnez",
+"Inés de Valdecuellos"
+],
+"a": 2,
+"w": "«Ella se llamaba María Antúnez»."
+},
+{
+"id": "l5-02",
+"cat": "La ajorca de oro",
+"q": "¿Cómo se llama el protagonista masculino?",
+"o": [
+"Fernando de Argensola",
+"Pedro Alfonso de Orellana",
+"Manrique de la Peña",
+"Alonso de Valdecuellos"
+],
+"a": 1,
+"w": "«Él Pedro Alfonso de Orellana»."
+},
+{
+"id": "l5-03",
+"cat": "La ajorca de oro",
+"q": "¿De dónde son los dos protagonistas?",
+"o": [
+"De Toledo",
+"De Sevilla, junto al río",
+"De Soria",
+"De Madrid"
+],
+"a": 0,
+"w": "«Los dos eran toledanos»."
+},
+{
+"id": "l5-04",
+"cat": "La ajorca de oro",
+"q": "¿Cómo describe el narrador la hermosura de María?",
+"o": [
+"Una gracia sencilla de muchacha humilde",
+"Una hermosura diabólica que inspira el vértigo",
+"Una belleza angelical, dulce, tranquila y serena",
+"Una belleza fría de estatua de alabastro"
+],
+"a": 1,
+"w": "«Hermosura diabólica, que tal vez presta el demonio a algunos seres para hacerlos sus instrumentos»."
+},
+{
+"id": "l5-05",
+"cat": "La ajorca de oro",
+"q": "¿Cómo se presenta el narrador en la parte I?",
+"o": [
+"Como un sacerdote que oyó la confesión",
+"Como un testigo que conoció a los amantes",
+"Como un cronista verídico que no añadirá nada",
+"Como un poeta que inventa toda la historia a su gusto"
+],
+"a": 2,
+"w": "«Yo, en mi calidad de cronista verídico, no añadiré ni una sola palabra de mi cosecha»."
+},
+{
+"id": "l5-06",
+"cat": "La ajorca de oro",
+"q": "¿Dónde encuentra Pedro a María llorando?",
+"o": [
+"En un mirador sobre el Tajo",
+"En la puerta de su casa",
+"En el claustro de la catedral",
+"En la orilla del Duero"
+],
+"a": 0,
+"w": "Apoyó el codo «en el pretil árabe desde donde la hermosa miraba pasar la corriente del río»; «el Tajo se retorcía gimiendo al pie del mirador»."
+},
+{
+"id": "l5-07",
+"cat": "La ajorca de oro",
+"q": "¿Qué fiesta se celebraba cuando María vio la ajorca?",
+"o": [
+"La Misa del Gallo",
+"La fiesta de San Saturio",
+"El día de Todos los Santos",
+"La fiesta de la Virgen"
+],
+"a": 3,
+"w": "«Ayer estuve en el templo. Se celebraba la fiesta de la Virgen»."
+},
+{
+"id": "l5-08",
+"cat": "La ajorca de oro",
+"q": "¿Dónde lleva la imagen de la Virgen la ajorca de oro?",
+"o": [
+"En la mano derecha, como un anillo de pedrería",
+"En la corona, sobre la frente",
+"En el cuello, como un collar",
+"En uno de los brazos en que sostiene al Niño"
+],
+"a": 3,
+"w": "«La ajorca de oro que tiene la Madre de Dios en uno de los brazos en que descansa su divino Hijo»."
+},
+{
+"id": "l5-09",
+"cat": "La ajorca de oro",
+"q": "¿Qué ve María en sueños?",
+"o": [
+"A la Virgen que le regala la ajorca",
+"Una mujer morena que se burla de ella con la joya",
+"Un demonio que le ofrece mil joyas a cambio de su alma",
+"A Pedro muerto al pie del altar"
+],
+"a": 1,
+"w": "«Una mujer morena y hermosa, que llevaba la joya [...] que me miraba y se reía mofándose de mí»."
+},
+{
+"id": "l5-10",
+"cat": "La ajorca de oro",
+"q": "¿A qué Virgen pertenece la ajorca?",
+"o": [
+"A la Virgen de la Peña del monasterio de Soria",
+"A la Virgen del Amparo de Santa Inés",
+"A la Virgen del Sagrario de la catedral",
+"A la Virgen del Rosario de San Román"
+],
+"a": 2,
+"w": "«—¿Qué Virgen tiene esa presea? —La del Sagrario, murmuró María»."
+},
+{
+"id": "l5-11",
+"cat": "La ajorca de oro",
+"q": "¿Por qué Pedro se espanta al saber de qué Virgen se trata?",
+"o": [
+"Porque es la patrona de Toledo, su ciudad",
+"Porque su familia la donó a la catedral hace siglos",
+"Porque la custodian soldados día y noche",
+"Porque la joya está maldita desde antiguo"
+],
+"a": 0,
+"w": "«A la Virgen del Sagrario, a nuestra Santa Patrona, yo... yo que he nacido en Toledo, ¡imposible!»."
+},
+{
+"id": "l5-12",
+"cat": "La ajorca de oro",
+"q": "¿Qué dice Pedro que haría si la joya la tuviera otro?",
+"o": [
+"Pedirla al arzobispo como regalo de bodas",
+"Mandar hacer otra igual a un orfebre de la ciudad imperial",
+"Comprarla con toda la fortuna de su familia",
+"Arrancarla aunque le costara la vida o la condenación"
+],
+"a": 3,
+"w": "«Yo se la arrancaría para ti, aunque me costase la vida o la condenación»."
+},
+{
+"id": "l5-13",
+"cat": "La ajorca de oro",
+"q": "¿Con qué imagen describe el narrador la catedral de Toledo en la parte III?",
+"o": [
+"Un mar de oro y plata sin orillas",
+"Un bosque de gigantes palmeras de granito",
+"Una gruta oscura llena de reliquias",
+"Una montaña de mármol blanco bajo la luna"
+],
+"a": 1,
+"w": "«Figuráos un bosque de gigantes palmeras de granito»."
+},
+{
+"id": "l5-14",
+"cat": "La ajorca de oro",
+"q": "¿Qué se celebraba en la catedral el día en que Pedro entra a robar?",
+"o": [
+"La Misa del Gallo de Nochebuena",
+"El último día de la octava de la Virgen",
+"La noche de difuntos",
+"La procesión del Corpus Christi"
+],
+"a": 1,
+"w": "«Se celebraba en la catedral de Toledo el último de la magnífica octava de la Virgen»."
+},
+{
+"id": "l5-15",
+"cat": "La ajorca de oro",
+"q": "¿Qué explica el narrador sobre la decisión de Pedro de robar la joya?",
+"o": [
+"Que Pedro perdió una apuesta con ella",
+"Que María lo amenazó con dejarlo",
+"Que un demonio disfrazado lo engañó aquella misma noche",
+"Que nunca pudo saberse qué pasó entre los amantes"
+],
+"a": 3,
+"w": "«¿Qué había pasado entre los dos amantes [...]? Nunca pudo saberse»."
+},
+{
+"id": "l5-16",
+"cat": "La ajorca de oro",
+"q": "¿Qué le impide andar a Pedro al subir a la capilla mayor?",
+"o": [
+"Un sacristán lo descubre y le grita",
+"Las rejas de la capilla están cerradas",
+"Siente que una mano fría lo sujeta sobre las losas sepulcrales",
+"Un perro guardián le cierra el paso"
+],
+"a": 2,
+"w": "«Creyó que una mano fría y descarnada le sujetaba en aquel punto con una fuerza invencible»."
+},
+{
+"id": "l5-17",
+"cat": "La ajorca de oro",
+"q": "¿Qué hace Pedro para no ver la sonrisa de la Virgen al robar?",
+"o": [
+"Se cubre con la capa",
+"Apaga la lámpara de oro",
+"Cierra los ojos",
+"Vuelve la cara a la pared"
+],
+"a": 2,
+"w": "«Cerró los ojos para no verla, extendió la mano [...] y le arrancó la ajorca de oro»."
+},
+{
+"id": "l5-18",
+"cat": "La ajorca de oro",
+"q": "¿Qué ve Pedro al abrir los ojos con la joya en la mano?",
+"o": [
+"A la Virgen llorando lágrimas de sangre",
+"A los sacerdotes del coro cantando la Salve, Regina",
+"A María esperándolo junto a la verja",
+"Las estatuas bajadas de sus huecos mirándolo"
+],
+"a": 3,
+"w": "«La catedral estaba llena de estatuas [...] habían descendido de sus huecos [...] y le miraban con sus ojos sin pupila»."
+},
+{
+"id": "l5-19",
+"cat": "La ajorca de oro",
+"q": "¿Cómo termina Pedro?",
+"o": [
+"Loco, gritando «¡Suya, suya!» con la joya",
+"Preso por los guardias del arzobispo de Toledo",
+"Fugado de Toledo con María",
+"Muerto al pie del altar mayor"
+],
+"a": 0,
+"w": "«Tenía aún la ajorca de oro entre sus manos [...] —¡Suya, suya! El infeliz estaba loco»."
+},
+{
+"id": "l5-20",
+"cat": "La ajorca de oro",
+"q": "¿Qué tema central trata esta leyenda?",
+"o": [
+"El sacrilegio castigado por lo sobrenatural",
+"La búsqueda inútil de un ideal inalcanzable",
+"El amor fiel que supera la pobreza",
+"La envidia entre artistas rivales"
+],
+"a": 0,
+"w": "Pedro roba una joya sagrada a la Virgen y la catedral cobra vida para castigarlo con la locura."
+}
+]
